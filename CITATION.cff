@@ -12,6 +12,11 @@ version: "1.0"
 date-released: "2026-11-29"
 license: CC-BY-4.0
 repository-code: "https://github.com/solfird/moe-expert-merge"
+doi: "10.5281/zenodo.24653655"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24653654"
+    description: "All versions of this report"
 keywords:
   - mixture of experts
   - expert pruning
@@ -30,5 +35,6 @@ preferred-citation:
   institution:
     name: Solfird AI
   number: "Solfird AI Technical Report 2026-05"
+  doi: "10.5281/zenodo.24653655"
   year: 2026
   month: 11

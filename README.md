@@ -7,7 +7,7 @@
 
 Solfird AI Technical Report 2026-05 · November 2026 · Julien Simon
 
-[Report (PDF, 18 pages)](moe-expert-merge.pdf) · [GitHub](https://github.com/solfird/moe-expert-merge) · version 1.0
+[Report (PDF, 18 pages)](moe-expert-merge.pdf) · [GitHub](https://github.com/solfird/moe-expert-merge) · DOI [10.5281/zenodo.24653655](https://doi.org/10.5281/zenodo.24653655) (all versions: [10.5281/zenodo.24653654](https://doi.org/10.5281/zenodo.24653654)) · version 1.0
 
 ## The result
 
@@ -158,6 +158,7 @@ repository, and its release notes say what changed.
   number      = {2026-05},
   year        = {2026},
   month       = nov,
+  doi         = {10.5281/zenodo.24653655},
   url         = {https://github.com/solfird/moe-expert-merge},
 }
 ```
