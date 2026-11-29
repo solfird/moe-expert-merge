@@ -1,0 +1,73 @@
+layer 0 checked
+layer 1 checked
+layer 2 checked
+NOTE layer 3: 1 probe tokens have router logits within 1e-05 at the 8th place; 0 pairs unsure
+layer 3 checked
+NOTE layer 4: 3 probe tokens have router logits within 1e-05 at the 8th place; 3 pairs unsure
+layer 4 checked
+layer 5 checked
+NOTE layer 6: 2 probe tokens have router logits within 1e-05 at the 8th place; 1 pairs unsure
+layer 6 checked
+layer 7 checked
+layer 8 checked
+layer 9 checked
+NOTE layer 10: 1 probe tokens have router logits within 1e-05 at the 8th place; 0 pairs unsure
+layer 10 checked
+layer 11 checked
+layer 12 checked
+layer 13 checked
+NOTE layer 14: 1 probe tokens have router logits within 1e-05 at the 8th place; 8 pairs unsure
+layer 14 checked
+NOTE layer 15: 1 probe tokens have router logits within 1e-05 at the 8th place; 3 pairs unsure
+layer 15 checked
+layer 16 checked
+layer 17 checked
+layer 18 checked
+NOTE layer 19: 1 probe tokens have router logits within 1e-05 at the 8th place; 2 pairs unsure
+layer 19 checked
+layer 20 checked
+layer 21 checked
+layer 22 checked
+layer 23 checked
+layer 24 checked
+NOTE layer 25: 2 probe tokens have router logits within 1e-05 at the 8th place; 6 pairs unsure
+layer 25 checked
+layer 26 checked
+NOTE layer 27: 1 probe tokens have router logits within 1e-05 at the 8th place; 0 pairs unsure
+layer 27 checked
+NOTE layer 28: 1 probe tokens have router logits within 1e-05 at the 8th place; 1 pairs unsure
+layer 28 checked
+NOTE layer 29: 1 probe tokens have router logits within 1e-05 at the 8th place; 2 pairs unsure
+layer 29 checked
+layer 30 checked
+layer 31 checked
+layer 32 checked
+layer 33 checked
+NOTE layer 34: 1 probe tokens have router logits within 1e-05 at the 8th place; 0 pairs unsure
+layer 34 checked
+layer 35 checked
+NOTE layer 36: 1 probe tokens have router logits within 1e-05 at the 8th place; 0 pairs unsure
+layer 36 checked
+NOTE layer 37: 1 probe tokens have router logits within 1e-05 at the 8th place; 0 pairs unsure
+layer 37 checked
+layer 38 checked
+NOTE layer 39: 3 probe tokens have router logits within 1e-05 at the 8th place; 14 pairs unsure
+layer 39 checked
+      310,52 real       378,58 user        42,04 sys
+          5784092672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              991091  page reclaims
+             3548023  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 306  voluntary context switches
+             3511201  involuntary context switches
+       4193101296357  instructions retired
+       1172575763067  cycles elapsed
+          4898672792  peak memory footprint

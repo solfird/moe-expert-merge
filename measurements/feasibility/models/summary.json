@@ -1,0 +1,656 @@
+{
+  "amendment": "A0.28 summary: one row per model, key measures, reading convention",
+  "centered_reading": [
+    "Qwen full: centered pairs: agrees with Qwen: yes (share at or above 0.5 = 0.0000%, share at or above 0.2 = 0.0043%)",
+    "Qwen 4-bit: centered pairs: agrees with Qwen: yes (share at or above 0.5 = 0.0000%, share at or above 0.2 = 0.0043%)",
+    "gemma4: centered pairs: agrees with Qwen: no (share at or above 0.5 = 0.0160%, share at or above 0.2 = 0.1657%)",
+    "nemotron: centered pairs: agrees with Qwen: yes (share at or above 0.5 = 0.0000%, share at or above 0.2 = 0.0043%)"
+  ],
+  "commit": "1c094b4b66d32b8322c8160411f963ba6ea0b96f",
+  "convention": {
+    "share_at_or_above_0.2_under": 0.005,
+    "share_at_or_above_0.5_under": 0.0001,
+    "text": "A model agrees with Qwen when under 0.01% of its pairs are at or above 0.5 and under 0.5% are at or above 0.2, on all probe tokens (A0.28)"
+  },
+  "dirty": true,
+  "format": 1,
+  "inputs": {
+    "feasibility/level0.json": "0800461b8609b22567b3a05336828e2d22ed8488fa9ecdfdf9e47a53c25d1408",
+    "feasibility/level1.json": "4a54cdf968210ad02490a93eb5541b47259b0a169aeeec2182396b359dd70e20",
+    "feasibility/level2/pairs.json": "2310e7755969be2352a1b8634d5e65ca1708d103e67c949043cf0e2b95f99c8d",
+    "feasibility/level2/selection_share.json": "88a7a55673ae1823a43738da91d8088905ede773ed337327cbf8fd181d015d2a",
+    "feasibility/models/gemma4/shared.json": "4e1011b21b3c6a530cbdf054a0d6dea8e2a7a2c9c24a68d28454f860bc01e774",
+    "feasibility/models/gemma4/tier1.json": "d12af621487f408b8bff09f1f6aeb21c67010757c827f8269908357cfc90529c",
+    "feasibility/models/gemma4/tier2.json": "c8300348dd959e6e982d2483942908e005a4b07f43b383c14854fa8b0d440b1e",
+    "feasibility/models/nemotron/shared.json": "6b1b2abc2378606be1ed3a465cb05403e9cf0a8d8fe66cfc54157d617b512f8d",
+    "feasibility/models/nemotron/tier1.json": "95a4c52421961125ea0d4a5846e18c3aee17560cf929ccd654a3b77de2e76050",
+    "feasibility/models/nemotron/tier2.json": "d57a38970acc7d58cabad93580fcbf9a13db40bfc088553cda65266ecf7ce632",
+    "feasibility/models/qwen-4bit-control.json": "2b622f5723acb6acae59d0c158e356775e2b703fe3d31721ed13e7b0b11a4a0d",
+    "feasibility/models/qwen-4bit/shared.json": "d0e3aff5bdd2dbc91bfe84389f3d81e8bc3260a3c58a51e7e0e10213e1af7ab4",
+    "feasibility/models/qwen-full/shared.json": "73a63e0a0eed64a228041fb9ea6e12a7892ce96b8cb787b1960281edcab5cb9a"
+  },
+  "reading": [
+    "Qwen full: agrees with Qwen: yes (share at or above 0.5 = 0.0001%, share at or above 0.2 = 0.0459%)",
+    "Qwen 4-bit: agrees with Qwen: yes (share at or above 0.5 = 0.0001%, share at or above 0.2 = 0.0429%)",
+    "gemma4: agrees with Qwen: no (share at or above 0.5 = 0.0250%, share at or above 0.2 = 27.2310%)",
+    "nemotron: agrees with Qwen: yes (share at or above 0.5 = 0.0000%, share at or above 0.2 = 0.0000%)"
+  ],
+  "rows": [
+    {
+      "experts": 256,
+      "label": "Qwen3.5-35B-A3B, full precision (vendor bf16)",
+      "layers": 40,
+      "level0": {
+        "difference ratio both": 0.9971314258212896,
+        "difference ratio down": 0.9980537391720065,
+        "difference ratio gate_up": 0.9966941949776356,
+        "mean-expert ratio both": 0.07615248125201636,
+        "sign agreement both": 0.5007708986600241,
+        "sign agreement down": 0.500772225856781,
+        "sign agreement gate_up": 0.5007691085338593,
+        "weight cosine both": 0.001742135931843331
+      },
+      "never_selected": {
+        "layers": {
+          "0": 0,
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "2": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "24": 0,
+          "25": 0,
+          "26": 0,
+          "27": 0,
+          "28": 0,
+          "29": 0,
+          "3": 0,
+          "30": 0,
+          "31": 0,
+          "32": 0,
+          "33": 0,
+          "34": 1,
+          "35": 2,
+          "36": 2,
+          "37": 0,
+          "38": 1,
+          "39": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "layers_with_any": 4,
+        "total": 6
+      },
+      "new_rows": {
+        "S1-avg": {
+          "experts_without_row": 0,
+          "groups_without_row": 0,
+          "layers_with_no_row": [],
+          "rows": 40,
+          "share_members": 0.88304443359375,
+          "share_new": 0.0
+        },
+        "S4-avg": {
+          "experts_without_row": 0,
+          "groups_without_row": 0,
+          "layers_with_no_row": [],
+          "rows": 160,
+          "share_members": 0.330810546875,
+          "share_new": 0.0103912353515625
+        }
+      },
+      "notes": [
+        "removed shares: Level 1 has the rates 25% and 50% only",
+        "new rows: the selection share of A0.24-A0.25 on the 2,048 probe tokens, 50% removed; the committed tool stops on a group whose members were never selected and its files cover all layers, so no group is without a row (A0.29)",
+        "experts never selected: the experts of a layer minus the experts selected at least once, from Level 1"
+      ],
+      "pairs": {
+        "agrees": true,
+        "coselected": {
+          "counts": {
+            "ge_0.1": 911,
+            "ge_0.2": 245,
+            "ge_0.5": 2
+          },
+          "eligible_pairs": 14919
+        },
+        "counts": {
+          "ge_0.1": 5547,
+          "ge_0.2": 599,
+          "ge_0.5": 1
+        },
+        "max": 0.5212334394454956,
+        "p99": 0.05430968485772611,
+        "p99_9": 0.167648546189073,
+        "pairs": 1305600,
+        "shares": {
+          "ge_0.1": 0.004248621323529412,
+          "ge_0.2": 0.00045879289215686273,
+          "ge_0.5": 7.659313725490196e-07
+        }
+      },
+      "removal": {
+        "25": {
+          "gate_calibration": 0.13791455281773218,
+          "gate_probe": 0.1330999605357647,
+          "selection_calibration": 0.16806366444559453,
+          "selection_probe": 0.16201629638671874
+        },
+        "50": {
+          "gate_calibration": 0.2928270923856223,
+          "gate_probe": 0.2874092411249876,
+          "selection_calibration": 0.34194662553370425,
+          "selection_probe": 0.33532867431640623
+        }
+      },
+      "shared": {
+        "expert_cosine": {
+          "mean": 0.08570601322884874,
+          "n": 10240,
+          "q05": 0.04259291576735493,
+          "q50": 0.08137831377446503,
+          "q95": 0.1413860145587058
+        },
+        "layers": 40,
+        "norm_share": {
+          "max": 0.040231896305174535,
+          "mean": 0.007924145075204805,
+          "min": 0.004923960474109858
+        },
+        "pairs": {
+          "agrees": true,
+          "coselected": {
+            "counts": {
+              "ge_0.1": 714,
+              "ge_0.2": 130,
+              "ge_0.5": 7
+            },
+            "eligible_pairs": 14919
+          },
+          "counts": {
+            "ge_0.1": 915,
+            "ge_0.2": 56,
+            "ge_0.5": 0
+          },
+          "max": 0.4857489764690399,
+          "p99": 0.018575731404125696,
+          "p99_9": 0.08995626785606224,
+          "pairs": 1305600,
+          "shares": {
+            "ge_0.1": 0.0007008272058823529,
+            "ge_0.2": 4.28921568627451e-05,
+            "ge_0.5": 0.0
+          }
+        }
+      },
+      "short": "Qwen full",
+      "top_k": 8
+    },
+    {
+      "experts": 256,
+      "label": "Qwen3.5-35B-A3B, dequantized 4-bit weights (control)",
+      "layers": 40,
+      "level0": {
+        "difference ratio both": 0.9971386449242379,
+        "difference ratio down": 0.9980540331114056,
+        "difference ratio gate_up": 0.9967051706489528,
+        "mean-expert ratio both": 0.07605535922826927,
+        "sign agreement both": 0.504990247885386,
+        "sign agreement down": 0.5049772024154663,
+        "sign agreement gate_up": 0.5050017356872558,
+        "weight cosine both": 0.0017293367429306792
+      },
+      "never_selected": {
+        "layers": {
+          "0": 0,
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "2": 0,
+          "20": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "24": 0,
+          "25": 0,
+          "26": 0,
+          "27": 0,
+          "28": 0,
+          "29": 0,
+          "3": 0,
+          "30": 0,
+          "31": 0,
+          "32": 0,
+          "33": 0,
+          "34": 1,
+          "35": 2,
+          "36": 2,
+          "37": 0,
+          "38": 1,
+          "39": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "layers_with_any": 4,
+        "total": 6
+      },
+      "new_rows": null,
+      "notes": [
+        "removed shares and new rows: A0.28 repeats the Level 0 measures and the pair counts only on this row",
+        "experts never selected: those of the calibration run, which is the same as for the full-precision row"
+      ],
+      "pairs": {
+        "agrees": true,
+        "coselected": {
+          "counts": {
+            "ge_0.1": 853,
+            "ge_0.2": 231,
+            "ge_0.5": 2
+          },
+          "eligible_pairs": 14495
+        },
+        "counts": {
+          "ge_0.1": 5396,
+          "ge_0.2": 560,
+          "ge_0.5": 1
+        },
+        "max": 0.5173035860061646,
+        "p99": 0.05315779309719801,
+        "p99_9": 0.16578175663948835,
+        "pairs": 1305600,
+        "shares": {
+          "ge_0.1": 0.00413296568627451,
+          "ge_0.2": 0.000428921568627451,
+          "ge_0.5": 7.659313725490196e-07
+        }
+      },
+      "removal": null,
+      "shared": {
+        "expert_cosine": {
+          "mean": 0.0852820038416903,
+          "n": 10240,
+          "q05": 0.04269884440793187,
+          "q50": 0.08101504663892456,
+          "q95": 0.1407440453747938
+        },
+        "layers": 40,
+        "norm_share": {
+          "max": 0.03996712701348161,
+          "mean": 0.007850946815710639,
+          "min": 0.004898584111747134
+        },
+        "pairs": {
+          "agrees": true,
+          "coselected": {
+            "counts": {
+              "ge_0.1": 692,
+              "ge_0.2": 119,
+              "ge_0.5": 3
+            },
+            "eligible_pairs": 14495
+          },
+          "counts": {
+            "ge_0.1": 874,
+            "ge_0.2": 56,
+            "ge_0.5": 0
+          },
+          "max": 0.4796990156173706,
+          "p99": 0.018172350432723767,
+          "p99_9": 0.08868284795433355,
+          "pairs": 1305600,
+          "shares": {
+            "ge_0.1": 0.0006694240196078432,
+            "ge_0.2": 4.28921568627451e-05,
+            "ge_0.5": 0.0
+          }
+        }
+      },
+      "short": "Qwen 4-bit",
+      "top_k": 8
+    },
+    {
+      "experts": 128,
+      "label": "mlx-community/gemma-4-26b-a4b-it-4bit (dequantized 4-bit weights)",
+      "layers": 30,
+      "level0": {
+        "difference ratio both": 0.994797279872845,
+        "difference ratio down": 0.996064883427162,
+        "difference ratio gate_up": 0.9933881055806435,
+        "mean-expert ratio both": 0.10200308502853123,
+        "sign agreement both": 0.5006457704486269,
+        "sign agreement down": 0.5007993083354856,
+        "sign agreement gate_up": 0.5005762147509363,
+        "weight cosine both": 0.002490771403466664
+      },
+      "never_selected": {
+        "layers": {
+          "0": 2,
+          "1": 3,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 6,
+          "2": 2,
+          "20": 3,
+          "21": 3,
+          "22": 2,
+          "23": 0,
+          "24": 0,
+          "25": 0,
+          "26": 3,
+          "27": 0,
+          "28": 0,
+          "29": 0,
+          "3": 1,
+          "4": 2,
+          "5": 2,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 1
+        },
+        "layers_with_any": 15,
+        "total": 36
+      },
+      "new_rows": {
+        "S1-avg": {
+          "experts_without_row": 0,
+          "groups_without_row": 0,
+          "layers_with_no_row": [],
+          "rows": 30,
+          "share_members": 0.9798665364583333,
+          "share_new": 0.9586588541666666
+        },
+        "S4-avg": {
+          "experts_without_row": 6,
+          "groups_without_row": 6,
+          "layers_with_no_row": [
+            2,
+            4,
+            19,
+            20,
+            21,
+            22
+          ],
+          "rows": 120,
+          "share_members": 0.2672322591145833,
+          "share_new": 0.28876953125
+        }
+      },
+      "notes": [
+        "S4-avg has 6 groups without a row (members never selected) in layers 2, 4, 19, 20, 21, 22, 6 experts in them (A0.29)"
+      ],
+      "pairs": {
+        "agrees": false,
+        "coselected": {
+          "counts": {
+            "ge_0.1": 19419,
+            "ge_0.2": 5670,
+            "ge_0.5": 8
+          },
+          "eligible_pairs": 22653
+        },
+        "counts": {
+          "ge_0.1": 165697,
+          "ge_0.2": 66400,
+          "ge_0.5": 61
+        },
+        "max": 0.5554934144020081,
+        "p99": 0.39126861929893486,
+        "p99_9": 0.46645695903897416,
+        "pairs": 243840,
+        "shares": {
+          "ge_0.1": 0.6795316601049869,
+          "ge_0.2": 0.2723097112860892,
+          "ge_0.5": 0.00025016404199475065
+        }
+      },
+      "removal": {
+        "25": {
+          "gate_calibration": 0.17695543609454148,
+          "gate_probe": 0.17777045542995135,
+          "selection_calibration": 0.1918310307999724,
+          "selection_probe": 0.19341023763020834
+        },
+        "50": {
+          "gate_calibration": 0.43055964873686237,
+          "gate_probe": 0.43142931163311005,
+          "selection_calibration": 0.4571230678242495,
+          "selection_probe": 0.458795166015625
+        },
+        "75": {
+          "gate_calibration": 0.7123772014997912,
+          "gate_probe": 0.7115999857584635,
+          "selection_calibration": 0.7381646340062932,
+          "selection_probe": 0.7379435221354167
+        }
+      },
+      "shared": {
+        "expert_cosine": {
+          "mean": 0.37725578369385876,
+          "n": 3840,
+          "q05": 0.14515811278595336,
+          "q50": 0.3831424820502036,
+          "q95": 0.5878233822618198
+        },
+        "layers": 30,
+        "norm_share": {
+          "max": 0.1986359437123448,
+          "mean": 0.12024218727034466,
+          "min": 0.018372944720615746
+        },
+        "pairs": {
+          "agrees": false,
+          "coselected": {
+            "counts": {
+              "ge_0.1": 1125,
+              "ge_0.2": 375,
+              "ge_0.5": 120
+            },
+            "eligible_pairs": 22653
+          },
+          "counts": {
+            "ge_0.1": 1321,
+            "ge_0.2": 404,
+            "ge_0.5": 39
+          },
+          "max": 0.5747741460800171,
+          "p99": 0.07433670133352263,
+          "p99_9": 0.24790902885794808,
+          "pairs": 243840,
+          "shares": {
+            "ge_0.1": 0.00541748687664042,
+            "ge_0.2": 0.0016568241469816273,
+            "ge_0.5": 0.00015994094488188976
+          }
+        }
+      },
+      "short": "gemma4",
+      "top_k": 8
+    },
+    {
+      "experts": 128,
+      "label": "mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-4bit (dequantized 4-bit weights)",
+      "layers": 23,
+      "level0": {
+        "difference ratio both": 0.989695853229279,
+        "difference ratio fc1": 0.9838741663393142,
+        "difference ratio fc2": 0.9955830215277998,
+        "mean-expert ratio both": 0.14259003686638866,
+        "sign agreement both": 0.5004149100812316,
+        "sign agreement fc1": 0.5001873540071482,
+        "sign agreement fc2": 0.5006508325078532,
+        "weight cosine both": 0.01263615480121436
+      },
+      "never_selected": {
+        "layers": {
+          "1": 0,
+          "10": 0,
+          "13": 0,
+          "15": 0,
+          "17": 0,
+          "20": 0,
+          "22": 0,
+          "24": 0,
+          "27": 0,
+          "29": 0,
+          "3": 0,
+          "31": 0,
+          "34": 0,
+          "36": 0,
+          "38": 0,
+          "40": 0,
+          "43": 0,
+          "45": 0,
+          "47": 0,
+          "49": 0,
+          "51": 0,
+          "6": 0,
+          "8": 0
+        },
+        "layers_with_any": 0,
+        "total": 0
+      },
+      "new_rows": {
+        "S1-avg": {
+          "experts_without_row": 0,
+          "groups_without_row": 0,
+          "layers_with_no_row": [],
+          "rows": 23,
+          "share_members": 0.9724227241847826,
+          "share_new": 0.0002972146739130435
+        },
+        "S4-avg": {
+          "experts_without_row": 0,
+          "groups_without_row": 0,
+          "layers_with_no_row": [],
+          "rows": 92,
+          "share_members": 0.3316703464673913,
+          "share_new": 0.03446097995923913
+        }
+      },
+      "notes": [],
+      "pairs": {
+        "agrees": true,
+        "coselected": {
+          "counts": {
+            "ge_0.1": 565,
+            "ge_0.2": 58,
+            "ge_0.5": 0
+          },
+          "eligible_pairs": 2384
+        },
+        "counts": {
+          "ge_0.1": 11,
+          "ge_0.2": 0,
+          "ge_0.5": 0
+        },
+        "max": 0.16486471891403198,
+        "p99": 0.04487017121165991,
+        "p99_9": 0.062494764775039235,
+        "pairs": 186944,
+        "shares": {
+          "ge_0.1": 5.8841150290996236e-05,
+          "ge_0.2": 0.0,
+          "ge_0.5": 0.0
+        }
+      },
+      "removal": {
+        "25": {
+          "gate_calibration": 0.19077531880564713,
+          "gate_probe": 0.18890480956305628,
+          "selection_calibration": 0.20704421518054533,
+          "selection_probe": 0.2050356670566227
+        },
+        "50": {
+          "gate_calibration": 0.4298012186405319,
+          "gate_probe": 0.42704862356185913,
+          "selection_calibration": 0.4535374600835175,
+          "selection_probe": 0.45094896658607153
+        },
+        "75": {
+          "gate_calibration": 0.6923428421695157,
+          "gate_probe": 0.6899634185044662,
+          "selection_calibration": 0.7146025546548759,
+          "selection_probe": 0.7125580310821533
+        }
+      },
+      "shared": {
+        "expert_cosine": {
+          "mean": 0.13329531856767776,
+          "n": 2944,
+          "q05": 0.07812181613053353,
+          "q50": 0.13190572418761803,
+          "q95": 0.194173713133182
+        },
+        "layers": 23,
+        "norm_share": {
+          "max": 0.03313900156196042,
+          "mean": 0.021845592609433084,
+          "min": 0.011676306018087885
+        },
+        "pairs": {
+          "agrees": true,
+          "coselected": {
+            "counts": {
+              "ge_0.1": 247,
+              "ge_0.2": 46,
+              "ge_0.5": 0
+            },
+            "eligible_pairs": 2384
+          },
+          "counts": {
+            "ge_0.1": 1630,
+            "ge_0.2": 8,
+            "ge_0.5": 0
+          },
+          "max": 0.27384212613105774,
+          "p99": 0.09694705292582517,
+          "p99_9": 0.14464807677269054,
+          "pairs": 186944,
+          "shares": {
+            "ge_0.1": 0.008719188634029443,
+            "ge_0.2": 4.279356384799726e-05,
+            "ge_0.5": 0.0
+          }
+        }
+      },
+      "short": "nemotron",
+      "top_k": 6
+    }
+  ],
+  "tool": "expert_soup.feas_models_summary"
+}

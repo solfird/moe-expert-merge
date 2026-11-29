@@ -1,0 +1,34 @@
+{\footnotesize
+\begin{longtable}{@{}p{0.25\linewidth}p{0.67\linewidth}@{}}
+\caption{Numbers behind statements in the text that no other table or figure carries.}\label{tab:behind}\\
+\toprule
+Statement & Numbers \\
+\midrule
+\endfirsthead
+\toprule
+Statement & Numbers \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Expert weights, section 3 & Qwen3.5-35B-A3B: difference from the mean expert 0.997 of an expert, sign agreement 0.501, mean expert 0.076 of an expert's norm; Gemma: difference from the mean expert 0.995 of an expert, sign agreement 0.501, mean expert 0.102 of an expert's norm; Nemotron: difference from the mean expert 0.990 of an expert, sign agreement 0.500, mean expert 0.143 of an expert's norm. \\
+Pairs of expert outputs, section 3 & Qwen3.5-35B-A3B: 1,305,600 pairs; at 0.1 or more 5,547, at 0.2 or more 599, at 0.5 or more 1; largest 0.52; Gemma: 243,840 pairs; at 0.1 or more 165,697, at 0.2 or more 66,400, at 0.5 or more 61; largest 0.56; Nemotron: 186,944 pairs; at 0.1 or more 11, at 0.2 or more 0, at 0.5 or more 0; largest 0.16. \\
+Pairs with the mean output removed, section 3 & Qwen3.5-35B-A3B: at 0.1 or more 915, at 0.2 or more 56, at 0.5 or more 0; largest 0.49; Gemma: at 0.1 or more 1,321, at 0.2 or more 404, at 0.5 or more 39; largest 0.57; Nemotron: at 0.1 or more 1,630, at 0.2 or more 8, at 0.5 or more 0; largest 0.27. \\
+The shared output component, section 3 & Qwen3.5-35B-A3B: the mean output carries 0.8\% of the output energy (layers from 0.5\% to 4.0\%); cosine of an expert with the mean output 0.09; Gemma: the mean output carries 12.0\% of the output energy (layers from 1.8\% to 19.9\%); cosine of an expert with the mean output 0.38; Nemotron: the mean output carries 2.2\% of the output energy (layers from 1.2\% to 3.3\%); cosine of an expert with the mean output 0.13. \\
+What the removed experts hold, section 2 & Share of gate weight on the calibration tokens, at 25\%, 50\% and 75\% removed. Qwen3.5-35B-A3B: 13.8\%, 29.3\%; Gemma: 17.7\%, 43.1\%, 71.2\%; Nemotron: 19.1\%, 43.0\%, 69.2\%. Share of the selections that go to a removed expert, same order: Qwen3.5-35B-A3B: 16.8\%, 34.2\%; Gemma: 19.2\%, 45.7\%, 73.8\%; Nemotron: 20.7\%, 45.4\%, 71.5\%. \\
+Four soups in the stock format, section 4 & New router rows and their members, share of probe tokens that pick one. Qwen3.5-35B-A3B: rows 1.0\%, members 33.1\%; Gemma: rows 28.9\%, members 26.7\%; Nemotron: rows 3.4\%, members 33.2\%. \\
+Qwen, answers that differ, section 5 & Out of 250 items, the number that differ from answer nothing at 50\% removed: standard pruning 9, one soup 6, four soups 7, four aligned soups 6, TIES 213. At 75\% removed: four soups 12, four aligned soups 11, TIES 176. \\
+Qwen, largest gaps, section 5 & At 50\% removed, the largest gap to the full model, TIES excluded, is 10 points of a family score; at 75\% removed 28. The smallest gap of TIES to answer nothing is 68 points at 50\% and 52 at 75\% removed. \\
+Qwen, standard pruning against answer nothing at 75\% removed, section 5 & 30 items differ, 8 correct only for answer nothing and 22 only for standard pruning. \\
+Gemma, merged soup against its controls, section 6 & Out of 250 items, 21 differ between the merged soup and the zero expert (11 correct only for the soup, 10 only for the zero expert), against 161 between the merged soup and the real expert. The largest gap in a family is 6 points. \\
+Gemma, four aligned soups against answer nothing, section 6 & At 50\% removed, draw 1: 44 items differ, 38 for the soups; draw 2: 37 differ, 22 for the soups. At 75\% removed, draw 1: 28 differ, 26 for the soups. \\
+Gemma, standard pruning against answer nothing, section 6 & At 50\% removed, draw 1: 50 items differ, 35 for standard pruning. At 75\% removed: 28 differ, 26 for standard pruning. \\
+The one-soup arm on Qwen, section 4 & In the stock format the soup merges 129 removed experts; in the redirect format, 128. Tokens that picked at least one member, in the redirect format: 88.1\%. Layers of Qwen: 40; the averaged row is in no token's top choices in any of them. \\
+The cluster of similar pairs on Gemma, section 3 & With the mean output removed, 39 pairs reach 0.5, in 2 of 30 layers. Before the mean is removed, 27\% of pairs reach 0.2; afterwards 0.17\%. \\
+Draws and noise, section 6 & The largest shift between the two calibration draws is 30 points: the four aligned soups on short answers at 50\% removed, 20 to 5 of 50. Answer nothing alone moves by 7 classification items, 14 points, at 50\% removed. \\
+Math at 75\% removed on Gemma, section 6 & Four aligned soups against answer nothing: 11 against 1 correct of 100 on the first draw, 10 against 0 on the second. \\
+Short answers on Gemma, section 6 & Four aligned soups against answer nothing at 50\% removed: 20 against 4 of 50 on the first draw, 5 against 1 on the second. The full model gets 16. \\
+The no-model baseline, section 2 & Correct items of an empty answer: 0 of 100 on math, 0 of 50 on code, 0 of 50 on short QA. Correct items of the majority label on classification: 11 of 50. \\
+Checks, section 2 & Parity on 3 layers of Gemma for 17 specifications, on 3 layers of Nemotron for 8 specifications, and on 4 layers of the Qwen full model, within 1e-05. Rescore of code answers: 850 Qwen records, 800 Gemma records and 450 Nemotron records; on Nemotron, 0 mismatches, and 0 in a second rescore of 2,250 records. \\
+Items and calibration, section 2 & 96 calibration prompts, a probe of 2,048 tokens, 250 design items; resolution 8 points, and a wide margin of 16. \\
+\end{longtable}}

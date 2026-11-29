@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Gemma 4 26B A4B: how much a task score moved when the arm was rebuilt from a second set of calibration prompts, in correct items and, in brackets, in points of the task score.}\label{tab:draw_noise}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Arm & Removed & math & code & short QA & classification \\
+\midrule
+Standard pruning & 50\% & 6 (6) & 0 (0) & 2 (4) & 1 (2) \\
+Standard pruning & 75\% & 14 (14) & 0 (0) & 1 (2) & 12 (24) \\
+Answer nothing & 50\% & 4 (4) & 1 (2) & 3 (6) & 7 (14) \\
+Answer nothing & 75\% & 1 (1) & 0 (0) & 0 (0) & 0 (0) \\
+Four aligned soups & 50\% & 3 (3) & 4 (8) & 15 (30) & 0 (0) \\
+Four aligned soups & 75\% & 1 (1) & 0 (0) & 0 (0) & 14 (28) \\
+\bottomrule
+\end{tabular}
+\end{table}

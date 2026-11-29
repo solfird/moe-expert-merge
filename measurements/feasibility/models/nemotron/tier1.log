@@ -1,0 +1,42 @@
+tier 1, layer 1: 2.0 s
+tier 1, layer 3: 2.0 s
+tier 1, layer 6: 1.9 s
+tier 1, layer 8: 2.0 s
+tier 1, layer 10: 1.9 s
+tier 1, layer 13: 2.0 s
+tier 1, layer 15: 2.0 s
+tier 1, layer 17: 2.0 s
+tier 1, layer 20: 2.2 s
+tier 1, layer 22: 2.1 s
+tier 1, layer 24: 2.1 s
+tier 1, layer 27: 2.1 s
+tier 1, layer 29: 2.0 s
+tier 1, layer 31: 2.0 s
+tier 1, layer 34: 2.0 s
+tier 1, layer 36: 1.9 s
+tier 1, layer 38: 2.0 s
+tier 1, layer 40: 2.0 s
+tier 1, layer 43: 2.1 s
+tier 1, layer 45: 2.2 s
+tier 1, layer 47: 2.1 s
+tier 1, layer 49: 2.0 s
+tier 1, layer 51: 2.0 s
+feasibility/models/nemotron: tier1 written
+       50,12 real       148,21 user        16,00 sys
+         12700090368  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2404814  page reclaims
+                 437  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                 461  voluntary context switches
+              546086  involuntary context switches
+           160137798  instructions retired
+            61876234  cycles elapsed
+            10945016  peak memory footprint

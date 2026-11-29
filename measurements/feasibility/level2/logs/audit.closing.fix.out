@@ -1,0 +1,59 @@
+3750 records checked, 0 summary scores filled from the verdicts, 27 mismatches found, 27 fixed
+cut or repeated answers, B-const r50 D1 code: 6, of which scored as correct: 1
+cut or repeated answers, B-const r50 D1 math: 2, of which scored as correct: 0
+cut or repeated answers, B-soup1 r50 D1 code: 2, of which scored as correct: 0
+cut or repeated answers, B-soup1 r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, B-soup4 r50 D1 code: 3, of which scored as correct: 0
+cut or repeated answers, B-soup4 r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, B-soup4 r75 D1 code: 11, of which scored as correct: 0
+cut or repeated answers, B-soup4 r75 D1 short_qa: 2, of which scored as correct: 0
+cut or repeated answers, B-soup4-TIES r50 D1 classification: 44, of which scored as correct: 0
+cut or repeated answers, B-soup4-TIES r50 D1 short_qa: 37, of which scored as correct: 0
+cut or repeated answers, B-soup4-TIES r75 D1 classification: 45, of which scored as correct: 0
+cut or repeated answers, B-soup4-TIES r75 D1 short_qa: 41, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r50 D1 code: 2, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r75 D1 code: 13, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r75 D1 short_qa: 1, of which scored as correct: 0
+cut or repeated answers, B-zero r50 D1 code: 4, of which scored as correct: 1
+cut or repeated answers, B-zero r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D1 code: 9, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D1 short_qa: 2, of which scored as correct: 0
+cut or repeated answers, Full r0 D0 code: 2, of which scored as correct: 0
+cut or repeated answers, Full r0 D0 math: 1, of which scored as correct: 0
+cut or repeated answers, P-REAP r50 D1 code: 3, of which scored as correct: 0
+cut or repeated answers, P-REAP r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, P-REAP r75 D1 code: 13, of which scored as correct: 0
+cut or repeated answers, P-REAP r75 D1 math: 2, of which scored as correct: 0
+cut or repeated answers, P-REAP r75 D1 short_qa: 2, of which scored as correct: 0
+cut or repeated answers, S1-avg r50 D1 code: 4, of which scored as correct: 0
+cut or repeated answers, S1-avg r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, S1-rep r50 D1 code: 4, of which scored as correct: 0
+cut or repeated answers, S1-rep r50 D1 math: 1, of which scored as correct: 0
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 2: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 10: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 12: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 16: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 27: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 28: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 30: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 33: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 36: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 38: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 40: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 46: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 54: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 58: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 62: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 63: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 66: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 68: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 71: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 74: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 75: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 78: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 79: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 85: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 89: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 95: stored score 0 {}, recomputed 1 {}
+mismatch: design/B-soup4-align/r75/D1/records.code.jsonl item 96: stored score 0 {}, recomputed 1 {}

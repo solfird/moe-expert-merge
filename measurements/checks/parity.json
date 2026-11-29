@@ -1,0 +1,202 @@
+{
+  "arguments": {
+    "check": "parity",
+    "full": "models/full-4bit",
+    "layers": [
+      0,
+      13,
+      26,
+      39
+    ],
+    "prompt": "Explain in two sentences why the sky is blue.",
+    "prompt_ids": null,
+    "seed": 0,
+    "tokens": 64,
+    "tolerance": 1e-05,
+    "vendor": "<hf-cache>/hub/models--Qwen--Qwen3.5-35B-A3B/snapshots/59d61f3ce65a6d9863b86d2e96597125219dc754"
+  },
+  "check": "parity",
+  "details": {
+    "layers": [
+      0,
+      13,
+      26,
+      39
+    ],
+    "prompt_tokens": 23,
+    "rows": [
+      {
+        "gate_sum_deviation": 1.7881393432617188e-07,
+        "inputs": "random",
+        "layer": 0,
+        "limit": {
+          "gates": 3.228799104690552e-06,
+          "output": 6.306540966033936e-06,
+          "routed": 5.621831119060517e-07,
+          "shared": 6.462362408638001e-06
+        },
+        "max_abs_diff": {
+          "gates": 8.046627044677734e-07,
+          "output": 4.76837158203125e-07,
+          "routed": 6.891787052154541e-08,
+          "shared": 4.76837158203125e-07
+        },
+        "selection_mismatches": 0,
+        "tokens": 64,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 1.7881393432617188e-07,
+        "inputs": "prompt",
+        "layer": 0,
+        "limit": {
+          "gates": 4.109131097793579e-06,
+          "output": 2.269735336303711e-06,
+          "routed": 1.7556338012218478e-06,
+          "shared": 1.5648730099201203e-06
+        },
+        "max_abs_diff": {
+          "gates": 7.599592208862305e-07,
+          "output": 1.9371509552001953e-07,
+          "routed": 1.9371509552001953e-07,
+          "shared": 8.195638656616211e-08
+        },
+        "selection_mismatches": 0,
+        "tokens": 23,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 1.1920928955078125e-07,
+        "inputs": "random",
+        "layer": 13,
+        "limit": {
+          "gates": 3.934689462184906e-06,
+          "output": 2.5550350546836856e-06,
+          "routed": 7.386449724435807e-07,
+          "shared": 2.440060079097748e-06
+        },
+        "max_abs_diff": {
+          "gates": 7.450580596923828e-07,
+          "output": 4.76837158203125e-07,
+          "routed": 1.2293457984924316e-07,
+          "shared": 4.470348358154297e-07
+        },
+        "selection_mismatches": 0,
+        "tokens": 64,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 1.7881393432617188e-07,
+        "inputs": "prompt",
+        "layer": 13,
+        "limit": {
+          "gates": 6.277282238006593e-06,
+          "output": 9.268652796745301e-06,
+          "routed": 1.5354274213314059e-06,
+          "shared": 9.333137869834901e-06
+        },
+        "max_abs_diff": {
+          "gates": 6.258487701416016e-07,
+          "output": 6.556510925292969e-07,
+          "routed": 3.5762786865234375e-07,
+          "shared": 5.960464477539062e-07
+        },
+        "selection_mismatches": 0,
+        "tokens": 23,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 2.384185791015625e-07,
+        "inputs": "random",
+        "layer": 26,
+        "limit": {
+          "gates": 3.1556141376495365e-06,
+          "output": 8.775171637535097e-06,
+          "routed": 1.2760969996452332e-06,
+          "shared": 8.309977650642396e-06
+        },
+        "max_abs_diff": {
+          "gates": 7.897615432739258e-07,
+          "output": 5.960464477539062e-07,
+          "routed": 3.511086106300354e-07,
+          "shared": 5.960464477539062e-07
+        },
+        "selection_mismatches": 0,
+        "tokens": 64,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 1.1920928955078125e-07,
+        "inputs": "prompt",
+        "layer": 26,
+        "limit": {
+          "gates": 7.136508822441102e-06,
+          "output": 2.4840476512908937e-05,
+          "routed": 2.1900293231010438e-06,
+          "shared": 2.2837531566619875e-05
+        },
+        "max_abs_diff": {
+          "gates": 9.238719940185547e-07,
+          "output": 1.5497207641601562e-06,
+          "routed": 5.513429641723633e-07,
+          "shared": 1.5497207641601562e-06
+        },
+        "selection_mismatches": 0,
+        "tokens": 23,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 1.7881393432617188e-07,
+        "inputs": "random",
+        "layer": 39,
+        "limit": {
+          "gates": 2.731970250606537e-06,
+          "output": 5.171106457710266e-06,
+          "routed": 3.999846875667572e-06,
+          "shared": 2.830394208431244e-06
+        },
+        "max_abs_diff": {
+          "gates": 4.470348358154297e-07,
+          "output": 9.5367431640625e-07,
+          "routed": 9.834766387939453e-07,
+          "shared": 1.6763806343078613e-07
+        },
+        "selection_mismatches": 0,
+        "tokens": 64,
+        "within": true
+      },
+      {
+        "gate_sum_deviation": 1.1920928955078125e-07,
+        "inputs": "prompt",
+        "layer": 39,
+        "limit": {
+          "gates": 8.771417140960694e-06,
+          "output": 0.0003359020614624024,
+          "routed": 0.0003025909805297852,
+          "shared": 9.114636421203614e-05
+        },
+        "max_abs_diff": {
+          "gates": 6.854534149169922e-07,
+          "output": 5.14984130859375e-05,
+          "routed": 5.14984130859375e-05,
+          "shared": 2.384185791015625e-06
+        },
+        "selection_mismatches": 0,
+        "tokens": 23,
+        "within": true
+      }
+    ],
+    "seed": 0,
+    "tokens": 64,
+    "tolerance": 1e-05
+  },
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "python": "3.12.15",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "passed": true,
+  "summary": "8 comparisons on layers [0, 13, 26, 39]: same experts selected, largest differences {'gates': 9.238719940185547e-07, 'routed': 5.14984130859375e-05, 'shared': 2.384185791015625e-06, 'output': 5.14984130859375e-05} within 1e-05 of the largest magnitude"
+}

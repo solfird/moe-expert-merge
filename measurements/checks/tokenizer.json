@@ -1,0 +1,85 @@
+{
+  "arguments": {
+    "check": "tokenizer",
+    "folder": "<hf-cache>/hub/models--Qwen--Qwen3.5-35B-A3B/snapshots/59d61f3ce65a6d9863b86d2e96597125219dc754"
+  },
+  "check": "tokenizer",
+  "details": {
+    "eos_ids": [
+      248044,
+      248046
+    ],
+    "expected": {
+      "eos_ids": [
+        248044,
+        248046
+      ],
+      "ids": [
+        248045,
+        846,
+        198,
+        3710,
+        369,
+        220,
+        17,
+        478,
+        220,
+        17,
+        30,
+        248046,
+        198,
+        248045,
+        74455,
+        198,
+        248068,
+        271,
+        248069,
+        271
+      ],
+      "rendered": "<|im_start|>user\nWhat is 2 + 2?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    "ids": [
+      248045,
+      846,
+      198,
+      3710,
+      369,
+      220,
+      17,
+      478,
+      220,
+      17,
+      30,
+      248046,
+      198,
+      248045,
+      74455,
+      198,
+      248068,
+      271,
+      248069,
+      271
+    ],
+    "message": "What is 2 + 2?",
+    "pinned": {
+      "mlx": "0.32.4",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.2.0"
+    },
+    "rendered": "<|im_start|>user\nWhat is 2 + 2?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "versions": {
+      "mlx": "0.32.4",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.2.0"
+    }
+  },
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "python": "3.12.15",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "passed": true,
+  "summary": "the tokenizer renders and encodes the fixed message as expected (20 ids, eos [248044, 248046])"
+}

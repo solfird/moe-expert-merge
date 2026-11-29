@@ -1,0 +1,254 @@
+{
+  "runs": [
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 39,
+      "run": "design/B-const/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 6,
+        "failed": 4,
+        "killed": 1,
+        "passed": 39
+      },
+      "stored_correct": 39
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 39,
+      "run": "design/B-soup1/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 6,
+        "failed": 4,
+        "killed": 1,
+        "passed": 39
+      },
+      "stored_correct": 39
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 50,
+      "recomputed_correct": 0,
+      "run": "design/B-soup4-TIES/r50/D1",
+      "sandbox_calls": 0,
+      "statuses": {},
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 50,
+      "recomputed_correct": 0,
+      "run": "design/B-soup4-TIES/r75/D1",
+      "sandbox_calls": 0,
+      "statuses": {},
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 40,
+      "run": "design/B-soup4-align/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 7,
+        "failed": 2,
+        "killed": 1,
+        "passed": 40
+      },
+      "stored_correct": 40
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 6,
+      "recomputed_correct": 27,
+      "run": "design/B-soup4-align/r75/D1",
+      "sandbox_calls": 44,
+      "statuses": {
+        "exec_error": 13,
+        "failed": 3,
+        "killed": 1,
+        "passed": 27
+      },
+      "stored_correct": 27
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 40,
+      "run": "design/B-soup4/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 7,
+        "failed": 2,
+        "killed": 1,
+        "passed": 40
+      },
+      "stored_correct": 40
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 8,
+      "recomputed_correct": 27,
+      "run": "design/B-soup4/r75/D1",
+      "sandbox_calls": 42,
+      "statuses": {
+        "exec_error": 12,
+        "failed": 3,
+        "passed": 27
+      },
+      "stored_correct": 27
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 40,
+      "run": "design/B-zero/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 6,
+        "failed": 3,
+        "killed": 1,
+        "passed": 40
+      },
+      "stored_correct": 40
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 5,
+      "recomputed_correct": 30,
+      "run": "design/B-zero/r75/D1",
+      "sandbox_calls": 45,
+      "statuses": {
+        "exec_error": 11,
+        "failed": 4,
+        "passed": 30
+      },
+      "stored_correct": 30
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 41,
+      "run": "design/Full/r0/D0",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 3,
+        "failed": 5,
+        "killed": 1,
+        "passed": 41
+      },
+      "stored_correct": 41
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 39,
+      "run": "design/P-REAP/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 8,
+        "failed": 2,
+        "killed": 1,
+        "passed": 39
+      },
+      "stored_correct": 39
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 8,
+      "recomputed_correct": 30,
+      "run": "design/P-REAP/r75/D1",
+      "sandbox_calls": 42,
+      "statuses": {
+        "exec_error": 4,
+        "failed": 7,
+        "killed": 1,
+        "passed": 30
+      },
+      "stored_correct": 30
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 39,
+      "run": "design/S1-avg/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 8,
+        "failed": 2,
+        "killed": 1,
+        "passed": 39
+      },
+      "stored_correct": 39
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 39,
+      "run": "design/S1-rep/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 8,
+        "failed": 2,
+        "killed": 1,
+        "passed": 39
+      },
+      "stored_correct": 39
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 38,
+      "run": "limit512/design/Full/r0/D0",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 5,
+        "failed": 6,
+        "killed": 1,
+        "passed": 38
+      },
+      "stored_correct": 38
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 38,
+      "run": "limit512/design/Full/r0/D0/repeat1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 5,
+        "failed": 6,
+        "killed": 1,
+        "passed": 38
+      },
+      "stored_correct": 38
+    }
+  ],
+  "tool": "expert_soup.feas_models_rescore",
+  "totals": {
+    "code_records": 850,
+    "mismatches": 0,
+    "runs": 17,
+    "sandbox_calls": 723
+  }
+}

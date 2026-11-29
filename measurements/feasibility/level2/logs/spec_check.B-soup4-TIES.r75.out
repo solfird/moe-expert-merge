@@ -1,0 +1,11 @@
+B-soup4-TIES layer 20: structure: 192 replaced experts, 4 extra experts
+B-soup4-TIES layer 20: group 0 (179 members) gate_up: 0 entries beyond bf16, 21 of 2097152 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 0 (179 members) down: 0 entries beyond bf16, 4 of 1048576 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 1 (2 members) gate_up: 0 entries beyond bf16, 1373 of 2097152 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 1 (2 members) down: 0 entries beyond bf16, 129 of 1048576 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 2 (7 members) gate_up: 0 entries beyond bf16, 466 of 2097152 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 2 (7 members) down: 0 entries beyond bf16, 198 of 1048576 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 3 (4 members) gate_up: 0 entries beyond bf16, 678 of 2097152 positions open to the tie rule, left out
+B-soup4-TIES layer 20: group 3 (4 members) down: 0 entries beyond bf16, 318 of 1048576 positions open to the tie rule, left out
+B-soup4-TIES layer 20: forward on 48 probe tokens: largest gap 2.384e-07, limit 4.822e-06
+0 problem(s)

@@ -1,0 +1,14 @@
+\begin{table}[H]
+\centering
+\caption{Does the merged expert get used? One-soup arm, stock format, half the experts removed. First column: the share of probe tokens whose router picks the averaged router row. Second column: the share of probe tokens whose router, in the full model, picks at least one of the experts that went into the soup.}\label{tab:row}
+\small
+\begin{tabular}{lrr}
+\toprule
+Model & Pick the averaged row & Pick a member \\
+\midrule
+Qwen & 0.00\% & 88.30\% \\
+Nemotron & 0.03\% & 97.24\% \\
+Gemma 4 & 95.87\% & 97.99\% \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+build B-zero r75: layer 1
+build B-zero r75: layer 3
+build B-zero r75: layer 6
+build B-zero r75: layer 8
+build B-zero r75: layer 10
+build B-zero r75: layer 13
+build B-zero r75: layer 15
+build B-zero r75: layer 17
+build B-zero r75: layer 20
+build B-zero r75: layer 22
+build B-zero r75: layer 24
+build B-zero r75: layer 27
+build B-zero r75: layer 29
+build B-zero r75: layer 31
+build B-zero r75: layer 34
+build B-zero r75: layer 36
+build B-zero r75: layer 38
+build B-zero r75: layer 40
+build B-zero r75: layer 43
+build B-zero r75: layer 45
+build B-zero r75: layer 47
+build B-zero r75: layer 49
+build B-zero r75: layer 51
+feasibility/models/nemotron/tier3/specs/B-zero.r75.json: arm B-zero, 75% removed, 23 layers

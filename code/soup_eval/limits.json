@@ -1,0 +1,11 @@
+{
+  "amendment": "unset",
+  "note": "Fixed by amendment A1 after the timing run on design items. One token limit per family, the same for every arm. A run that reads this file while a value says unset stops.",
+  "max_new_tokens": {
+    "summary": "unset",
+    "math": "unset",
+    "code": "unset",
+    "short_qa": "unset",
+    "classification": "unset"
+  }
+}

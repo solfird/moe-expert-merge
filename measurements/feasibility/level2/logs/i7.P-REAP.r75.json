@@ -1,0 +1,25 @@
+{
+  "arguments": {
+    "assembled": "models/P-REAP-r75-D1",
+    "check": "i7",
+    "full": "models/full-4bit",
+    "plan": "feasibility/level2/plans/P-REAP.r75.D1.plan.json"
+  },
+  "check": "i7",
+  "details": {
+    "arm": "P-REAP",
+    "compared": 30720,
+    "expected": 30720,
+    "layers": 40,
+    "mismatches": []
+  },
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "python": "3.12.15",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "passed": true,
+  "summary": "30720 packed tensors of the kept experts are identical in 40 layers"
+}

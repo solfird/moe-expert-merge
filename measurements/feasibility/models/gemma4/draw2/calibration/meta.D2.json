@@ -1,0 +1,299 @@
+{
+  "category_counts": {
+    "general": {
+      "brainstorming": 23,
+      "classification": 26,
+      "creative_writing": 13,
+      "general_qa": 20,
+      "open_qa": 46
+    }
+  },
+  "choices": [
+    "prompts run in item file order",
+    "the prompt is the raw text in one user turn of the evaluation chat template",
+    "reap handed to a build is float64",
+    "ties are counted on the probabilities of the model's own dtype"
+  ],
+  "completions": {
+    "empty": 0,
+    "generated_tokens": 20745,
+    "stopped_by_eos": 33,
+    "stopped_by_limit": 63
+  },
+  "draw": 2,
+  "files": {
+    "completions.D2.jsonl": "f78f3d81c3a36109a09b9766664f03cbb9ec6df79ed05f90173e2ade639a66ca",
+    "constants.D2.safetensors": "30bb418d90e978e8e6a931ab4dc2e0690f6b9086832bfe5b3f5ac11e92948cb0",
+    "hope.D2.h5": "3ee20eaa28e599efd0b20d0033b353d165e9019bd8935c90e379bb60f10937a9",
+    "layer_stats.D2.safetensors": "1202676e8613721b3e9c6bb5a89438a197397c36808b3d2ef2664f2e5fd46e13",
+    "probe.D2.safetensors": "0b09508769abd934a923f064a07e5708761cfae79c5ab0dfed8cc5b147c59fe3"
+  },
+  "identity": {
+    "adapter": "gemma4",
+    "items_sha256": "45175ba8d925fa5847aad2c5934ab1800ba027db0185d5120cffd7d810146a1d",
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "model": {
+      "config_sha256": "419e13a27ec359654c1ce7dd06d1a87149fd07d0c8af9f770494185e62e1b2ba",
+      "files": {
+        "model-00001-of-00003.safetensors": 5320218487,
+        "model-00002-of-00003.safetensors": 5363328422,
+        "model-00003-of-00003.safetensors": 4657658867
+      },
+      "index_sha256": "bf198c9f5ea6462addca1966e5dd669c407537a876e82cf06db9084c5c850b13",
+      "revision": "0d77464eeb233a2da68ebf9d7dc4edaac7db956d"
+    }
+  },
+  "item_draw": 1,
+  "item_file": {
+    "name": "calibration.D1.json",
+    "sha256": "45175ba8d925fa5847aad2c5934ab1800ba027db0185d5120cffd7d810146a1d"
+  },
+  "layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "probe": {
+    "positions_per_layer": 2048,
+    "seed": 2,
+    "size": 2048
+  },
+  "prompts": {
+    "by_source": {
+      "code": 32,
+      "general": 32,
+      "math": 32
+    },
+    "count": 96,
+    "order": "item file order: code, math, general",
+    "prompt_tokens": 10949,
+    "template": "soup_eval.prompts.chat_prompt_ids: one user turn, thinking off, no system prompt"
+  },
+  "settings": {
+    "checkpoint_every": 8,
+    "draw": 2,
+    "flush_tokens": 256,
+    "max_new_tokens": 256,
+    "probe_size": 2048
+  },
+  "skip": 32,
+  "ties": {
+    "count": 87016,
+    "definition": "the k-th and the (k+1)-th largest router probability of a token at a layer are equal, in the dtype the model computes them in",
+    "examined": 950820,
+    "k": 8,
+    "per_layer": {
+      "0": {
+        "examined": 31694,
+        "ties": 2693
+      },
+      "1": {
+        "examined": 31694,
+        "ties": 2478
+      },
+      "10": {
+        "examined": 31694,
+        "ties": 3689
+      },
+      "11": {
+        "examined": 31694,
+        "ties": 3344
+      },
+      "12": {
+        "examined": 31694,
+        "ties": 3917
+      },
+      "13": {
+        "examined": 31694,
+        "ties": 3966
+      },
+      "14": {
+        "examined": 31694,
+        "ties": 3888
+      },
+      "15": {
+        "examined": 31694,
+        "ties": 3450
+      },
+      "16": {
+        "examined": 31694,
+        "ties": 3297
+      },
+      "17": {
+        "examined": 31694,
+        "ties": 3235
+      },
+      "18": {
+        "examined": 31694,
+        "ties": 2618
+      },
+      "19": {
+        "examined": 31694,
+        "ties": 2854
+      },
+      "2": {
+        "examined": 31694,
+        "ties": 3471
+      },
+      "20": {
+        "examined": 31694,
+        "ties": 2632
+      },
+      "21": {
+        "examined": 31694,
+        "ties": 2601
+      },
+      "22": {
+        "examined": 31694,
+        "ties": 2796
+      },
+      "23": {
+        "examined": 31694,
+        "ties": 2679
+      },
+      "24": {
+        "examined": 31694,
+        "ties": 2603
+      },
+      "25": {
+        "examined": 31694,
+        "ties": 2492
+      },
+      "26": {
+        "examined": 31694,
+        "ties": 2068
+      },
+      "27": {
+        "examined": 31694,
+        "ties": 1877
+      },
+      "28": {
+        "examined": 31694,
+        "ties": 1876
+      },
+      "29": {
+        "examined": 31694,
+        "ties": 1227
+      },
+      "3": {
+        "examined": 31694,
+        "ties": 2861
+      },
+      "4": {
+        "examined": 31694,
+        "ties": 2391
+      },
+      "5": {
+        "examined": 31694,
+        "ties": 3426
+      },
+      "6": {
+        "examined": 31694,
+        "ties": 3281
+      },
+      "7": {
+        "examined": 31694,
+        "ties": 3174
+      },
+      "8": {
+        "examined": 31694,
+        "ties": 3250
+      },
+      "9": {
+        "examined": 31694,
+        "ties": 2882
+      }
+    }
+  },
+  "tokens_per_layer": {
+    "0": 31694,
+    "1": 31694,
+    "10": 31694,
+    "11": 31694,
+    "12": 31694,
+    "13": 31694,
+    "14": 31694,
+    "15": 31694,
+    "16": 31694,
+    "17": 31694,
+    "18": 31694,
+    "19": 31694,
+    "2": 31694,
+    "20": 31694,
+    "21": 31694,
+    "22": 31694,
+    "23": 31694,
+    "24": 31694,
+    "25": 31694,
+    "26": 31694,
+    "27": 31694,
+    "28": 31694,
+    "29": 31694,
+    "3": 31694,
+    "4": 31694,
+    "5": 31694,
+    "6": 31694,
+    "7": 31694,
+    "8": 31694,
+    "9": 31694
+  },
+  "version": 1
+}

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this report, its data or its scripts, please cite the report as below."
+title: "Ugly vegetables don't make good soup: Merging the experts that pruning removes gave no consistent gain without training"
+type: software
+authors:
+  - family-names: Simon
+    given-names: Julien
+    affiliation: Solfird AI
+    email: julien@solfird.ai
+    orcid: "https://orcid.org/0009-0006-6966-4923"
+version: "1.0"
+date-released: "2026-11-29"
+license: CC-BY-4.0
+repository-code: "https://github.com/solfird/moe-expert-merge"
+keywords:
+  - mixture of experts
+  - expert pruning
+  - expert merging
+  - model compression
+  - Qwen3.5
+  - Gemma 4
+  - Nemotron
+preferred-citation:
+  type: report
+  title: "Ugly vegetables don't make good soup: Merging the experts that pruning removes gave no consistent gain without training"
+  authors:
+    - family-names: Simon
+      given-names: Julien
+      affiliation: Solfird AI
+  institution:
+    name: Solfird AI
+  number: "Solfird AI Technical Report 2026-05"
+  year: 2026
+  month: 11

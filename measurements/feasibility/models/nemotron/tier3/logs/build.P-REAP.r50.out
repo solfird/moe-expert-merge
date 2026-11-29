@@ -1,0 +1,24 @@
+build P-REAP r50: layer 1
+build P-REAP r50: layer 3
+build P-REAP r50: layer 6
+build P-REAP r50: layer 8
+build P-REAP r50: layer 10
+build P-REAP r50: layer 13
+build P-REAP r50: layer 15
+build P-REAP r50: layer 17
+build P-REAP r50: layer 20
+build P-REAP r50: layer 22
+build P-REAP r50: layer 24
+build P-REAP r50: layer 27
+build P-REAP r50: layer 29
+build P-REAP r50: layer 31
+build P-REAP r50: layer 34
+build P-REAP r50: layer 36
+build P-REAP r50: layer 38
+build P-REAP r50: layer 40
+build P-REAP r50: layer 43
+build P-REAP r50: layer 45
+build P-REAP r50: layer 47
+build P-REAP r50: layer 49
+build P-REAP r50: layer 51
+feasibility/models/nemotron/tier3/specs/P-REAP.r50.json: arm P-REAP, 50% removed, 23 layers

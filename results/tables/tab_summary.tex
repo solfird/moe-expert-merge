@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{The short answers: each question the report asks, its result, and the kind of evidence behind it. Design items are the 250 items the protocol set aside to choose settings, not held-out items. A draw is a set of 96 calibration prompts from which the arms are built.}\label{tab:summary}
+\footnotesize
+\begin{tabular}{@{}p{0.23\linewidth}p{0.46\linewidth}p{0.14\linewidth}p{0.06\linewidth}@{}}
+\toprule
+Question & Result & Evidence & Section \\
+\midrule
+Are the experts of a layer alike in their weights? & No. The cosine of two experts' weights is 0.002 on Qwen, 0.002 on Gemma and 0.013 on Nemotron. & measured & \ref{sec:alike} \\
+Do the experts compute alike things? & No on Qwen (0.05\% of pairs reach 0.2) and Nemotron (0.00\%). On Gemma 27\% do, 0.17\% once the shared component is removed. & measured & \ref{sec:alike} \\
+Does an averaged router row, the mean of the rows of the experts it replaces, attract tokens? & No on Qwen (0.00\%) and Nemotron (0.03\%). Yes on Gemma (95.9\%). & measured & \ref{sec:row} \\
+Does a soup that receives tokens help on Qwen and Nemotron? & No. At 50\% removed no soup is more than 4 points from answer nothing in any family on Qwen, and 5 on Nemotron. & design items, one build & \ref{sec:qwen} \\
+Does the error layer by layer, how far a layer's output moves from the full model's, predict generated answers? & Not here. At 50\% removed answer nothing has the lower layer error (0.285 against 0.427), yet their answers do not differ by 8 points. Layer error was not measured at 75\%, where standard pruning has the better answers. & design items, one build & \ref{sec:qwen} \\
+Does a merged expert behind its own row beat a zero expert on Gemma? & No. The two are within 6 points in every family. & intervention & \ref{sec:gemma} \\
+Does it matter where the removed experts' gate weight goes, on Gemma? & Yes, on classification. Dropping it (answer nothing) scores 31 of 50; an empty slot and standard pruning score 39 and 39. & design items, one build & \ref{sec:gemma} \\
+Do aligned soups lead answer nothing or standard pruning on Gemma? & Against answer nothing, two leads hold on both draws: short answers at 50\% removed and math at 75\% removed; against standard pruning, none does. Classification does not (40 against 31, then 40 against 38). & design items, two draws & \ref{sec:gemma} \\
+Is one build per method stable? & No. A family score moved by up to 30 points between two calibration draws. & design items, two draws & \ref{sec:gemma} \\
+\bottomrule
+\end{tabular}
+\end{table}

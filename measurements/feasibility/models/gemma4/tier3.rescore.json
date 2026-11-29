@@ -1,0 +1,377 @@
+{
+  "runs": [
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 2,
+      "recomputed_correct": 22,
+      "run": "gemma4/design/B-soup1/r50/D1",
+      "sandbox_calls": 48,
+      "statuses": {
+        "exec_error": 10,
+        "failed": 16,
+        "passed": 22
+      },
+      "stored_correct": 22
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 9,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/B-soup1/r75/D1",
+      "sandbox_calls": 41,
+      "statuses": {
+        "exec_error": 31,
+        "failed": 10
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 26,
+      "run": "gemma4/design/B-soup4-align/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 13,
+        "failed": 11,
+        "passed": 26
+      },
+      "stored_correct": 26
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 4,
+      "recomputed_correct": 22,
+      "run": "gemma4/design/B-soup4-align/r50/D2",
+      "sandbox_calls": 46,
+      "statuses": {
+        "exec_error": 12,
+        "failed": 11,
+        "killed": 1,
+        "passed": 22
+      },
+      "stored_correct": 22
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/B-soup4-align/r75/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 30,
+        "failed": 20
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 2,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/B-soup4-align/r75/D2",
+      "sandbox_calls": 48,
+      "statuses": {
+        "exec_error": 39,
+        "failed": 9
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 6,
+      "recomputed_correct": 23,
+      "run": "gemma4/design/B-zero/r50/D1",
+      "sandbox_calls": 44,
+      "statuses": {
+        "exec_error": 6,
+        "failed": 15,
+        "passed": 23
+      },
+      "stored_correct": 23
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 2,
+      "recomputed_correct": 24,
+      "run": "gemma4/design/B-zero/r50/D2",
+      "sandbox_calls": 48,
+      "statuses": {
+        "exec_error": 7,
+        "failed": 17,
+        "passed": 24
+      },
+      "stored_correct": 24
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 8,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/B-zero/r75/D1",
+      "sandbox_calls": 42,
+      "statuses": {
+        "exec_error": 36,
+        "failed": 6
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 11,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/B-zero/r75/D2",
+      "sandbox_calls": 39,
+      "statuses": {
+        "exec_error": 32,
+        "failed": 7
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 45,
+      "run": "gemma4/design/Full/r0/D0",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 2,
+        "failed": 3,
+        "passed": 45
+      },
+      "stored_correct": 45
+    },
+    {
+      "code_records": 50,
+      "mismatches": [
+        {
+          "item_id": 12,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 16,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 27,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 28,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 30,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 46,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 47,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 53,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 54,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 62,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 66,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 68,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 71,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 74,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 75,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 79,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 81,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 89,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 92,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 96,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        },
+        {
+          "item_id": 97,
+          "kind": "score",
+          "recomputed": 1,
+          "status": "passed",
+          "stored": 0
+        }
+      ],
+      "not_sent": 3,
+      "recomputed_correct": 25,
+      "run": "gemma4/design/P-REAP/r50/D1",
+      "sandbox_calls": 47,
+      "statuses": {
+        "exec_error": 7,
+        "failed": 15,
+        "passed": 25
+      },
+      "stored_correct": 4
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 1,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/P-REAP/r75/D1",
+      "sandbox_calls": 49,
+      "statuses": {
+        "exec_error": 22,
+        "failed": 27
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 5,
+      "recomputed_correct": 25,
+      "run": "gemma4/design/S1-avg/r50/D1",
+      "sandbox_calls": 45,
+      "statuses": {
+        "exec_error": 9,
+        "failed": 11,
+        "passed": 25
+      },
+      "stored_correct": 25
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 34,
+      "recomputed_correct": 0,
+      "run": "gemma4/design/S1-rep/r50/D1",
+      "sandbox_calls": 16,
+      "statuses": {
+        "exec_error": 6,
+        "failed": 10
+      },
+      "stored_correct": 0
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 5,
+      "recomputed_correct": 22,
+      "run": "gemma4/design/S1-zero/r50/D1",
+      "sandbox_calls": 45,
+      "statuses": {
+        "exec_error": 12,
+        "failed": 11,
+        "passed": 22
+      },
+      "stored_correct": 22
+    }
+  ],
+  "tool": "expert_soup.feas_models_rescore",
+  "totals": {
+    "code_records": 800,
+    "mismatches": 21,
+    "runs": 16,
+    "sandbox_calls": 708
+  }
+}

@@ -1,0 +1,71 @@
+# Nemotron 3.5 Lightning, Tier 3 (A0.36): the first design prompt of each family, as the harness sends it
+
+Chat template of the model's tokenizer, options add_generation_prompt=True, enable_thinking=False, one user turn, no system prompt (`soup_eval.prompts.chat_prompt_ids`). The text below is the rendered template, which is what is tokenized.
+
+## math, item 0
+
+99 tokens.
+
+```text
+<|im_start|>system
+<|im_end|>
+<|im_start|>user
+[text of the item omitted: dataset text is not published]
+
+Solve step by step. End with a line 'The answer is N.'<|im_end|>
+<|im_start|>assistant
+<think></think>
+```
+
+## code, item 2
+
+172 tokens.
+
+```text
+<|im_start|>system
+<|im_end|>
+<|im_start|>user
+You are an expert Python programmer, and here is your task: [text of the item omitted: dataset text is not published] Your code should pass these tests:
+
+[text of the item omitted: dataset text is not published]
+
+Reply with the complete code in one Python code block.<|im_end|>
+<|im_start|>assistant
+<think></think>
+```
+
+## short_qa, item 0
+
+160 tokens.
+
+```text
+<|im_start|>system
+<|im_end|>
+<|im_start|>user
+Answer the question with a short span copied from the text.
+
+Text: [text of the item omitted: dataset text is not published]
+
+Question: [text of the item omitted: dataset text is not published]<|im_end|>
+<|im_start|>assistant
+<think></think>
+```
+
+## classification, item 0
+
+103 tokens.
+
+```text
+<|im_start|>system
+<|im_end|>
+<|im_start|>user
+Classify this news item into one of: World, Sports, Business, Sci/Tech. Reply with the label only.
+
+[text of the item omitted: dataset text is not published]<|im_end|>
+<|im_start|>assistant
+<think></think>
+```
+
+## Stop ids
+
+Generation stops before the ids [2, 11].

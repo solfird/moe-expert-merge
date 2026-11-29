@@ -1,0 +1,63 @@
+level 1: calibration of 96 prompts, up to 256 new tokens each; progress in feasibility/calibration/_state/progress.json
+level 1: calibration 96 of 96 prompts
+level 1, layer 0: 10.8 s, resident memory now 8.98 GiB, peak of the process so far 13.97 GiB
+level 1, layer 1: 11.3 s, resident memory now 8.41 GiB, peak of the process so far 14.25 GiB
+level 1, layer 2: 11.2 s, resident memory now 9.02 GiB, peak of the process so far 14.48 GiB
+level 1, layer 3: 11.4 s, resident memory now 8.59 GiB, peak of the process so far 14.48 GiB
+level 1, layer 4: 11.6 s, resident memory now 8.54 GiB, peak of the process so far 14.48 GiB
+level 1, layer 5: 11.8 s, resident memory now 8.54 GiB, peak of the process so far 14.50 GiB
+level 1, layer 6: 11.7 s, resident memory now 8.73 GiB, peak of the process so far 14.50 GiB
+level 1, layer 7: 11.8 s, resident memory now 9.04 GiB, peak of the process so far 14.73 GiB
+level 1, layer 8: 11.7 s, resident memory now 9.17 GiB, peak of the process so far 14.73 GiB
+level 1, layer 9: 11.9 s, resident memory now 9.08 GiB, peak of the process so far 14.73 GiB
+level 1, layer 10: 11.8 s, resident memory now 8.52 GiB, peak of the process so far 14.73 GiB
+level 1, layer 11: 11.8 s, resident memory now 8.64 GiB, peak of the process so far 14.73 GiB
+level 1, layer 12: 11.6 s, resident memory now 8.80 GiB, peak of the process so far 14.73 GiB
+level 1, layer 13: 11.7 s, resident memory now 8.67 GiB, peak of the process so far 14.73 GiB
+level 1, layer 14: 11.5 s, resident memory now 8.71 GiB, peak of the process so far 14.73 GiB
+level 1, layer 15: 11.7 s, resident memory now 8.16 GiB, peak of the process so far 14.73 GiB
+level 1, layer 16: 11.7 s, resident memory now 8.84 GiB, peak of the process so far 14.73 GiB
+level 1, layer 17: 11.9 s, resident memory now 8.37 GiB, peak of the process so far 14.74 GiB
+level 1, layer 18: 11.8 s, resident memory now 9.10 GiB, peak of the process so far 14.74 GiB
+level 1, layer 19: 11.5 s, resident memory now 9.02 GiB, peak of the process so far 14.74 GiB
+level 1, layer 20: 11.4 s, resident memory now 8.96 GiB, peak of the process so far 14.74 GiB
+level 1, layer 21: 11.7 s, resident memory now 9.17 GiB, peak of the process so far 14.74 GiB
+level 1, layer 22: 11.4 s, resident memory now 8.68 GiB, peak of the process so far 14.74 GiB
+level 1, layer 23: 11.7 s, resident memory now 8.54 GiB, peak of the process so far 14.74 GiB
+level 1, layer 24: 11.7 s, resident memory now 8.72 GiB, peak of the process so far 14.74 GiB
+level 1, layer 25: 11.8 s, resident memory now 8.91 GiB, peak of the process so far 14.74 GiB
+level 1, layer 26: 11.7 s, resident memory now 8.54 GiB, peak of the process so far 14.74 GiB
+level 1, layer 27: 12.2 s, resident memory now 8.74 GiB, peak of the process so far 14.74 GiB
+level 1, layer 28: 11.9 s, resident memory now 8.54 GiB, peak of the process so far 14.74 GiB
+level 1, layer 29: 11.9 s, resident memory now 8.75 GiB, peak of the process so far 14.74 GiB
+level 1, layer 30: 11.9 s, resident memory now 9.10 GiB, peak of the process so far 14.77 GiB
+level 1, layer 31: 11.8 s, resident memory now 9.12 GiB, peak of the process so far 14.77 GiB
+level 1, layer 32: 11.9 s, resident memory now 8.92 GiB, peak of the process so far 14.77 GiB
+level 1, layer 33: 11.8 s, resident memory now 8.91 GiB, peak of the process so far 14.77 GiB
+level 1, layer 34: 11.7 s, resident memory now 8.93 GiB, peak of the process so far 14.77 GiB
+level 1, layer 35: 11.9 s, resident memory now 8.91 GiB, peak of the process so far 14.77 GiB
+level 1, layer 36: 12.3 s, resident memory now 8.88 GiB, peak of the process so far 14.77 GiB
+level 1, layer 37: 12.3 s, resident memory now 8.93 GiB, peak of the process so far 14.77 GiB
+level 1, layer 38: 12.3 s, resident memory now 8.88 GiB, peak of the process so far 14.77 GiB
+level 1, layer 39: 12.8 s, resident memory now 8.88 GiB, peak of the process so far 14.77 GiB
+level 1: 40 of 40 layers done, peak resident memory of this run 14.77 GiB
+feasibility: complete, 40 of 40 layers (96 of 96 prompts)
+     1784,51 real      1660,85 user       649,86 sys
+         15856582656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            60979814  page reclaims
+             3976211  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  58  messages sent
+                 150  messages received
+                   0  signals received
+               32671  voluntary context switches
+            30087038  involuntary context switches
+      14767428112512  instructions retired
+       7999481668604  cycles elapsed
+         30550184648  peak memory footprint
+exit=0

@@ -1,0 +1,26 @@
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+      160,29 real        10,44 user         9,54 sys
+           460767232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1687378  page reclaims
+               19328  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                7051  messages sent
+                8306  messages received
+               12619  signals received
+               10484  voluntary context switches
+              361560  involuntary context switches
+         43337588190  instructions retired
+         20714417448  cycles elapsed
+           354583776  peak memory footprint

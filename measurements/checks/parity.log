@@ -1,0 +1,28 @@
+layer 0 random tokens   64 selection mismatches 0 max diff {'gates': 8.046627044677734e-07, 'routed': 6.891787052154541e-08, 'shared': 4.76837158203125e-07, 'output': 4.76837158203125e-07} gate sum deviation 1.79e-07
+layer 0 prompt tokens   23 selection mismatches 0 max diff {'gates': 7.599592208862305e-07, 'routed': 1.9371509552001953e-07, 'shared': 8.195638656616211e-08, 'output': 1.9371509552001953e-07} gate sum deviation 1.79e-07
+layer 13 random tokens   64 selection mismatches 0 max diff {'gates': 7.450580596923828e-07, 'routed': 1.2293457984924316e-07, 'shared': 4.470348358154297e-07, 'output': 4.76837158203125e-07} gate sum deviation 1.19e-07
+layer 13 prompt tokens   23 selection mismatches 0 max diff {'gates': 6.258487701416016e-07, 'routed': 3.5762786865234375e-07, 'shared': 5.960464477539062e-07, 'output': 6.556510925292969e-07} gate sum deviation 1.79e-07
+layer 26 random tokens   64 selection mismatches 0 max diff {'gates': 7.897615432739258e-07, 'routed': 3.511086106300354e-07, 'shared': 5.960464477539062e-07, 'output': 5.960464477539062e-07} gate sum deviation 2.38e-07
+layer 26 prompt tokens   23 selection mismatches 0 max diff {'gates': 9.238719940185547e-07, 'routed': 5.513429641723633e-07, 'shared': 1.5497207641601562e-06, 'output': 1.5497207641601562e-06} gate sum deviation 1.19e-07
+layer 39 random tokens   64 selection mismatches 0 max diff {'gates': 4.470348358154297e-07, 'routed': 9.834766387939453e-07, 'shared': 1.6763806343078613e-07, 'output': 9.5367431640625e-07} gate sum deviation 1.79e-07
+layer 39 prompt tokens   23 selection mismatches 0 max diff {'gates': 6.854534149169922e-07, 'routed': 5.14984130859375e-05, 'shared': 2.384185791015625e-06, 'output': 5.14984130859375e-05} gate sum deviation 1.19e-07
+PASS parity: 8 comparisons on layers [0, 13, 26, 39]: same experts selected, largest differences {'gates': 9.238719940185547e-07, 'routed': 5.14984130859375e-05, 'shared': 2.384185791015625e-06, 'output': 5.14984130859375e-05} within 1e-05 of the largest magnitude
+       15,44 real         6,88 user        12,89 sys
+         12183126016  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2162561  page reclaims
+              395268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 718  voluntary context switches
+              416336  involuntary context switches
+        139047138602  instructions retired
+         68814563694  cycles elapsed
+         20317731912  peak memory footprint
+exit=0

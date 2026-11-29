@@ -1,0 +1,26 @@
+Using the latest cached version of the dataset since theblackcat102/evol-codealpaca-v1 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at <hf-cache>/datasets/theblackcat102___evol-codealpaca-v1/default/0.0.0/c75242318519b5470635e84064baed7c78594020 (last modified on Thu Nov 19 09:49:17 2026).
+Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at <hf-cache>/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Sat Oct 17 16:40:20 2026).
+Using the latest cached version of the dataset since databricks/databricks-dolly-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at <hf-cache>/datasets/databricks___databricks-dolly-15k/default/0.0.0/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a (last modified on Thu Nov 19 09:20:43 2026).
+You are using a model of type `nemotron_h` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+feasibility/models/nemotron/calibration: 96 of 96 prompts
+      835,83 real       327,99 user       109,49 sys
+         16169893888  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4135368  page reclaims
+               18604  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                3849  voluntary context switches
+             6968184  involuntary context switches
+           140887406  instructions retired
+            52707214  cycles elapsed
+            11010552  peak memory footprint

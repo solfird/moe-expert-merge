@@ -1,0 +1,14 @@
+\begin{table}[H]
+\centering
+\caption{Gemma 4 26B A4B, 50\% removed, first calibration draw, correct items per task. The removed experts carry 43.1\% of the gate weight (their share of each token's output) on the calibration tokens. The second column says where that share goes in each treatment.}\label{tab:weight}
+\small
+\begin{tabular}{@{}p{0.2\linewidth}p{0.25\linewidth}rrrr@{}}
+\toprule
+Arm & The removed experts' gate weight is & \begin{tabular}[b]{@{}r@{}}math\\(of 100)\end{tabular} & \begin{tabular}[b]{@{}r@{}}code\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}short QA\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}classification\\(of 50)\end{tabular} \\
+\midrule
+Answer nothing & dropped & 88 & 23 & 4 & 31 \\
+Zero expert behind the new row & sent to an empty slot & 90 & 22 & 10 & 39 \\
+Standard pruning & shared out over the kept experts & 87 & 25 & 15 & 39 \\
+\bottomrule
+\end{tabular}
+\end{table}

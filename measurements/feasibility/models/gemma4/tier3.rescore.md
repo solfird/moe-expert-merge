@@ -1,0 +1,41 @@
+# Rescoring of the code records in the sandbox (A0.32)
+
+16 runs, 800 code records, 708 sent to the sandbox, 21 mismatches. Nothing was corrected: a mismatch is a record whose stored score or format flags differ from what the harness's own rule gives on the same output (`soup_eval.audit` flags, `soup_eval.tasks.score_answer` score, the code run in the sandbox). The author decides what follows.
+
+- gemma4/design/B-soup1/r50/D1: 50 code records, 48 sent to the sandbox (exec_error 10, failed 16, passed 22), 2 not sent (empty or unparseable), correct stored 22, recomputed 22, mismatches: 0
+- gemma4/design/B-soup1/r75/D1: 50 code records, 41 sent to the sandbox (exec_error 31, failed 10), 9 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/B-soup4-align/r50/D1: 50 code records, 50 sent to the sandbox (exec_error 13, failed 11, passed 26), 0 not sent (empty or unparseable), correct stored 26, recomputed 26, mismatches: 0
+- gemma4/design/B-soup4-align/r50/D2: 50 code records, 46 sent to the sandbox (exec_error 12, failed 11, killed 1, passed 22), 4 not sent (empty or unparseable), correct stored 22, recomputed 22, mismatches: 0
+- gemma4/design/B-soup4-align/r75/D1: 50 code records, 50 sent to the sandbox (exec_error 30, failed 20), 0 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/B-soup4-align/r75/D2: 50 code records, 48 sent to the sandbox (exec_error 39, failed 9), 2 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/B-zero/r50/D1: 50 code records, 44 sent to the sandbox (exec_error 6, failed 15, passed 23), 6 not sent (empty or unparseable), correct stored 23, recomputed 23, mismatches: 0
+- gemma4/design/B-zero/r50/D2: 50 code records, 48 sent to the sandbox (exec_error 7, failed 17, passed 24), 2 not sent (empty or unparseable), correct stored 24, recomputed 24, mismatches: 0
+- gemma4/design/B-zero/r75/D1: 50 code records, 42 sent to the sandbox (exec_error 36, failed 6), 8 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/B-zero/r75/D2: 50 code records, 39 sent to the sandbox (exec_error 32, failed 7), 11 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/Full/r0/D0: 50 code records, 50 sent to the sandbox (exec_error 2, failed 3, passed 45), 0 not sent (empty or unparseable), correct stored 45, recomputed 45, mismatches: 0
+- gemma4/design/P-REAP/r50/D1: 50 code records, 47 sent to the sandbox (exec_error 7, failed 15, passed 25), 3 not sent (empty or unparseable), correct stored 4, recomputed 25, mismatches: 21
+  - item 12, score: stored 0, recomputed 1, sandbox status passed
+  - item 16, score: stored 0, recomputed 1, sandbox status passed
+  - item 27, score: stored 0, recomputed 1, sandbox status passed
+  - item 28, score: stored 0, recomputed 1, sandbox status passed
+  - item 30, score: stored 0, recomputed 1, sandbox status passed
+  - item 46, score: stored 0, recomputed 1, sandbox status passed
+  - item 47, score: stored 0, recomputed 1, sandbox status passed
+  - item 53, score: stored 0, recomputed 1, sandbox status passed
+  - item 54, score: stored 0, recomputed 1, sandbox status passed
+  - item 62, score: stored 0, recomputed 1, sandbox status passed
+  - item 66, score: stored 0, recomputed 1, sandbox status passed
+  - item 68, score: stored 0, recomputed 1, sandbox status passed
+  - item 71, score: stored 0, recomputed 1, sandbox status passed
+  - item 74, score: stored 0, recomputed 1, sandbox status passed
+  - item 75, score: stored 0, recomputed 1, sandbox status passed
+  - item 79, score: stored 0, recomputed 1, sandbox status passed
+  - item 81, score: stored 0, recomputed 1, sandbox status passed
+  - item 89, score: stored 0, recomputed 1, sandbox status passed
+  - item 92, score: stored 0, recomputed 1, sandbox status passed
+  - item 96, score: stored 0, recomputed 1, sandbox status passed
+  - item 97, score: stored 0, recomputed 1, sandbox status passed
+- gemma4/design/P-REAP/r75/D1: 50 code records, 49 sent to the sandbox (exec_error 22, failed 27), 1 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/S1-avg/r50/D1: 50 code records, 45 sent to the sandbox (exec_error 9, failed 11, passed 25), 5 not sent (empty or unparseable), correct stored 25, recomputed 25, mismatches: 0
+- gemma4/design/S1-rep/r50/D1: 50 code records, 16 sent to the sandbox (exec_error 6, failed 10), 34 not sent (empty or unparseable), correct stored 0, recomputed 0, mismatches: 0
+- gemma4/design/S1-zero/r50/D1: 50 code records, 45 sent to the sandbox (exec_error 12, failed 11, passed 22), 5 not sent (empty or unparseable), correct stored 22, recomputed 22, mismatches: 0

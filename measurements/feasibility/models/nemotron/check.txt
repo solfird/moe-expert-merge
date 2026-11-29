@@ -1,0 +1,8 @@
+MISMATCH layer 1 pairs top pair 9 experts: json [34, 82], recomputed [39, 102]
+MISMATCH layer 1 pairs top pair 9 probe tokens: json 35, recomputed 18
+MISMATCH layer 1 pairs top pair 9 expert 39 rank: json 11, recomputed 98
+MISMATCH layer 1 pairs top pair 9 expert 39 selections: json 1896, recomputed 1183
+MISMATCH layer 1 pairs top pair 9 expert 102 rank: json 105, recomputed 58
+MISMATCH layer 1 pairs top pair 9 expert 102 selections: json 1145, recomputed 1384
+MISMATCH layer 1 pairs top pair 9 expert 102 reap: json 'kept', recomputed 'removed'
+7 mismatch(es) in 1136 values checked from the raw weights

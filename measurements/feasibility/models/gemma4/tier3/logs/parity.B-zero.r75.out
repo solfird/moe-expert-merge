@@ -1,0 +1,4 @@
+parity B-zero r75 layer 0: within True
+parity B-zero r75 layer 15: within True
+parity B-zero r75 layer 29: within True
+PASS I6 B-zero r75: 3 layers [0, 15, 29]: same experts selected on every token except 0 tokens where the sets differ only at an exact tie (0 tokens have an exact tie at place k), largest differences within 1e-05 of the largest magnitude

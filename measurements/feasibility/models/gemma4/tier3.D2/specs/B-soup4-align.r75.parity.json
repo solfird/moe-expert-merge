@@ -1,0 +1,125 @@
+{
+  "arm": "B-soup4-align",
+  "check": "I6 for an arm (A0.32), tie rule of A0.31",
+  "choices": [
+    "the side under test is the modules of the run built with float32 weights (the spec and the model), not the quantized ones: the parity check says the computation of the arm is the arm's rule, as A0.19 says of the model",
+    "a stock arm is compared with the assembled layer of the same experts (the adapter's slow reference on the kept experts and the soups), a redirect arm with an explicit loop by the rule of A0.13",
+    "the tie rule is A0.31, with the ranking values of the float32 reference routing of the arm",
+    "the first 64 probe tokens go through the slow reference, all 2,048 through the vectorized routing"
+  ],
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "inputs": {
+    "calibration_meta_sha256": "e1e5ec2634714c7ffd395dfedf4c808890332f556317250042e38462db08f2ff",
+    "model": {
+      "config_sha256": "419e13a27ec359654c1ce7dd06d1a87149fd07d0c8af9f770494185e62e1b2ba",
+      "files": {
+        "model-00001-of-00003.safetensors": 5320218487,
+        "model-00002-of-00003.safetensors": 5363328422,
+        "model-00003-of-00003.safetensors": 4657658867
+      },
+      "index_sha256": "bf198c9f5ea6462addca1966e5dd669c407537a876e82cf06db9084c5c850b13",
+      "revision": "0d77464eeb233a2da68ebf9d7dc4edaac7db956d"
+    },
+    "spec_sha256": "6058c203231b0977c30de7c46957bf1e4dbaa267d923680b715ceaddefd3d5c2",
+    "tensors_sha256": "c1dec0d101a9041a1020e2084dcfda5c0b7143089b391aca3485af033be87ae3"
+  },
+  "model": "gemma4",
+  "passed": true,
+  "rate": 75,
+  "rows": [
+    {
+      "exact_tie_tokens_fast": 0,
+      "exact_tie_tokens_slow": 0,
+      "fast_tokens": 2048,
+      "layer": 0,
+      "limit": {
+        "fast_gates": 8.486237525939941e-06,
+        "gates": 6.4943021535873414e-06,
+        "output": 0.01124221923828125,
+        "routed": 4.563560485839844e-05,
+        "shared": 0.010252094726562501
+      },
+      "max_abs_diff": {
+        "fast_gates": 4.112720489501953e-06,
+        "gates": 3.5762786865234375e-07,
+        "output": 0.0010986328125,
+        "routed": 8.106231689453125e-06,
+        "shared": 0.00103759765625
+      },
+      "mismatches_not_at_tie_fast": 0,
+      "mismatches_not_at_tie_slow": 0,
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "tie_mismatches_fast": 0,
+      "tie_mismatches_slow": 0,
+      "within": true
+    },
+    {
+      "exact_tie_tokens_fast": 0,
+      "exact_tie_tokens_slow": 0,
+      "fast_tokens": 2048,
+      "layer": 15,
+      "limit": {
+        "fast_gates": 8.79079043865204e-06,
+        "gates": 6.989393830299378e-06,
+        "output": 0.005038447570800781,
+        "routed": 1.5791442394256592e-05,
+        "shared": 0.004166658935546875
+      },
+      "max_abs_diff": {
+        "fast_gates": 2.86102294921875e-06,
+        "gates": 2.682209014892578e-07,
+        "output": 0.000274658203125,
+        "routed": 1.1920928955078125e-06,
+        "shared": 0.000244140625
+      },
+      "mismatches_not_at_tie_fast": 0,
+      "mismatches_not_at_tie_slow": 0,
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "tie_mismatches_fast": 0,
+      "tie_mismatches_slow": 0,
+      "within": true
+    },
+    {
+      "exact_tie_tokens_fast": 0,
+      "exact_tie_tokens_slow": 0,
+      "fast_tokens": 2048,
+      "layer": 29,
+      "limit": {
+        "fast_gates": 9.033367037773133e-06,
+        "gates": 6.957081556320191e-06,
+        "output": 0.001877744598388672,
+        "routed": 6.019282341003418e-06,
+        "shared": 0.0018071875000000002
+      },
+      "max_abs_diff": {
+        "fast_gates": 2.1457672119140625e-06,
+        "gates": 1.7881393432617188e-07,
+        "output": 0.000244140625,
+        "routed": 4.76837158203125e-07,
+        "shared": 0.000244140625
+      },
+      "mismatches_not_at_tie_fast": 0,
+      "mismatches_not_at_tie_slow": 0,
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "tie_mismatches_fast": 0,
+      "tie_mismatches_slow": 0,
+      "within": true
+    }
+  ],
+  "slow_tokens": 64,
+  "summary": "3 layers [0, 15, 29]: same experts selected on every token except 0 tokens where the sets differ only at an exact tie (0 tokens have an exact tie at place k), largest differences within 1e-05 of the largest magnitude",
+  "tie_rule": "A0.31 (correcting A0.30): I6 passes when, on every probe token, the selected sets are equal or differ only by experts whose ranking values are exactly equal to the value at place k; the gates and the layer output are compared on the tokens where the selected sets are equal, within the tolerance of A0.19, since the gates are normalized over the selected experts and another tied expert changes every gate of the token; per layer, the tokens with an exact tie at place k and the tokens where the sets differ at such a tie are counted",
+  "tolerance": 1e-05
+}

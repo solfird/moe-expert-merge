@@ -1,0 +1,2 @@
+will write 10432667776 bytes (9.72 GiB) to models/S1-rep-r50-D1
+models/S1-rep-r50-D1: arm S1-rep, 128 experts, 9.72 GiB in 2 files; 60960 kept tensors checked against the vendor; peak MLX 5.09 GiB, peak resident 6.59 GiB

@@ -1,0 +1,30 @@
+{
+  "arguments": {
+    "check": "convert-full",
+    "out": "models/full-4bit",
+    "vendor": "<hf-cache>/hub/models--Qwen--Qwen3.5-35B-A3B/snapshots/59d61f3ce65a6d9863b86d2e96597125219dc754"
+  },
+  "check": "convert-full",
+  "details": {
+    "estimated_size": 21571096502,
+    "experts": 256,
+    "layers": 40,
+    "quantization": {
+      "bits": 4,
+      "group_size": 64,
+      "mode": "affine"
+    },
+    "seconds": 41.4,
+    "shards": 4,
+    "total_size": 19498262656
+  },
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "python": "3.12.15",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "passed": true,
+  "summary": "converted 59d61f3ce65a6d9863b86d2e96597125219dc754 to full-4bit: 40 MoE layers of 256 experts, 19.50 GB in 4 files, recipe {'group_size': 64, 'bits': 4, 'mode': 'affine'}"
+}

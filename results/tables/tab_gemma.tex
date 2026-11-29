@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\caption{Gemma 4 26B A4B, correct items per task, 250 design items. Draw 1 and draw 2 are two sets of 96 calibration prompts; only standard pruning, answer nothing and the four aligned soups were rebuilt on draw 2. Answering nothing at all scores as in Table~\ref{tab:tasks}. $\blacktriangle$: at least 8 points above answer nothing on the same task, at the same share removed and the same draw; $\blacktriangledown$: at least 8 points below; no mark: within 8 points. Each arm was built once per draw on the design items. The 8 points are a rule of the protocol, not a confidence interval.}\label{tab:gemma}
+\small
+\begin{tabular}{lllrrrr}
+\toprule
+Removed & Arm & Draw & \begin{tabular}[b]{@{}r@{}}math\\(of 100)\end{tabular} & \begin{tabular}[b]{@{}r@{}}code\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}short QA\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}classification\\(of 50)\end{tabular} \\
+\midrule
+none & Full model & - & 98 & 45 & 16 & 41 \\
+50\% & Standard pruning & 1 & 87 & 25 & \ab{15} & \ab{39} \\
+50\% & Standard pruning & 2 & 93 & 25 & \ab{17} & 38 \\
+50\% & Answer nothing & 1 & 88 & 23 & 4 & 31 \\
+50\% & Answer nothing & 2 & 92 & 24 & 1 & 38 \\
+50\% & One soup & 1 & 86 & 22 & \ub{0} & 28 \\
+50\% & Four aligned soups & 1 & 92 & 26 & \ab{20} & \ab{40} \\
+50\% & Four aligned soups & 2 & 95 & 22 & \ab{5} & 40 \\
+50\% & Merged soup behind its own row & 1 & 89 & 25 & \ab{9} & \ab{39} \\
+50\% & Real expert behind the row & 1 & \ub{1} & \ub{0} & \ub{0} & \ub{0} \\
+50\% & Zero expert behind the row & 1 & 90 & 22 & \ab{10} & \ab{39} \\
+75\% & Standard pruning & 1 & \ab{15} & 0 & 2 & \ab{10} \\
+75\% & Standard pruning & 2 & \ab{29} & 0 & 1 & \ab{22} \\
+75\% & Answer nothing & 1 & 1 & 0 & 0 & 2 \\
+75\% & Answer nothing & 2 & 0 & 0 & 0 & 2 \\
+75\% & One soup & 1 & 1 & 0 & 0 & 2 \\
+75\% & Four aligned soups & 1 & \ab{11} & 0 & 0 & \ab{16} \\
+75\% & Four aligned soups & 2 & \ab{10} & 0 & 0 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}

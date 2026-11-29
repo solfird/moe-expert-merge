@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Check that the kept experts are unchanged. For every built Qwen model, the stored 4-bit weight tensors of each kept expert are compared with the full model's. They must be identical.}\label{tab:kept}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Arm & Removed & Layers & Tensors compared & Differences \\
+\midrule
+Standard pruning & 50\% & 40 & 61,440 & 0 \\
+Standard pruning & 75\% & 40 & 30,720 & 0 \\
+Stock format, one soup & 50\% & 40 & 60,960 & 0 \\
+Stock format, one real expert & 50\% & 40 & 60,960 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

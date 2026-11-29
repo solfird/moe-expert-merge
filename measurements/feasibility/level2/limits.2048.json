@@ -1,0 +1,11 @@
+{
+  "amendment": "A0.22 (provisional, for the Level 2 feasibility look only; amendment A1 fixes the limits of the study)",
+  "note": "A0.22 raises math and code from 512 to 2048 new tokens: at 512 the Full model had 12 of 100 math answers and 6 of 50 code answers cut at the limit, and the limit set the score. short_qa 32 and classification 8 are unchanged (no answer was cut; short.py MAX['qa'] and MAX['classify']). summary 120 is unchanged (short.py MAX['summarize']); the Level 2 look scores no summary item, a value is needed only because the loader requires all five families. limits.json (512 for math and code, A0.21) stays as it is: it is the limits file of the two Full runs kept as the I2 check.",
+  "max_new_tokens": {
+    "summary": 120,
+    "math": 2048,
+    "code": 2048,
+    "short_qa": 32,
+    "classification": 8
+  }
+}

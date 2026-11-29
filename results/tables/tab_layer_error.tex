@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Error of one layer at a time on Qwen3.5-35B-A3B: how far a layer's output moves from the full model's, as a share of the size of the full model's output, averaged over probe tokens and then over layers. Each layer is fed the full model's own input, so errors do not build up from layer to layer. Columns: 25\% and 50\% removed.}\label{tab:layer_error}
+\small
+\begin{tabular}{lrr}
+\toprule
+Arm & 25\% removed & 50\% removed \\
+\midrule
+Standard pruning & 0.207 & 0.427 \\
+Answer nothing & 0.129 & 0.285 \\
+Constant output for a removed expert & 0.127 & 0.277 \\
+Four real experts, one per group & 0.256 & 0.539 \\
+One soup & 0.129 & 0.285 \\
+Four soups & 0.128 & 0.285 \\
+Stock format, one soup & 0.211 & 0.431 \\
+Stock format, one real expert & 0.211 & 0.431 \\
+Stock format, four soups & 0.215 & 0.441 \\
+Stock format, four aligned soups & 0.215 & 0.441 \\
+Stock format, four real experts & 0.215 & 0.442 \\
+\bottomrule
+\end{tabular}
+\end{table}

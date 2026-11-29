@@ -1,0 +1,6202 @@
+{
+  "arguments": {
+    "check": "compare-public",
+    "ours": "models/full-4bit",
+    "public": "<hf-cache>/hub/models--mlx-community--Qwen3.5-35B-A3B-4bit/snapshots/1e20fd8d42056f870933bf98ca6211024744f7ec"
+  },
+  "check": "compare-public",
+  "details": {
+    "differences": [
+      {
+        "differing_bytes": 5994,
+        "kind": "bytes",
+        "name": "language_model.lm_head.scales"
+      },
+      {
+        "differing_bytes": 949343,
+        "kind": "bytes",
+        "name": "language_model.lm_head.weight"
+      },
+      {
+        "differing_bytes": 5171,
+        "kind": "bytes",
+        "name": "language_model.model.embed_tokens.scales"
+      },
+      {
+        "differing_bytes": 967020,
+        "kind": "bytes",
+        "name": "language_model.model.embed_tokens.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 151,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 172,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 163,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31235,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 99,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16469,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 96,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16038,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 936,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1754,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1791,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1845,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 3103,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 344416,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 1671,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 294209,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 1738,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 297002,
+        "kind": "bytes",
+        "name": "language_model.model.layers.0.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 150,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 121,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 192,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31601,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 91,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15673,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16339,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 1036,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1804,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1979,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 2001,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2831,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 478243,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2804,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 480507,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2833,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484334,
+        "kind": "bytes",
+        "name": "language_model.model.layers.1.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 163,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 144,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 178,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30550,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 98,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15945,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 84,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15264,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 817,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2014,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2019,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1996,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2765,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 487189,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2801,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 485370,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2747,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 481582,
+        "kind": "bytes",
+        "name": "language_model.model.layers.10.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 839,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1909,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1977,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1914,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2865,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 491691,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2777,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 484348,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2849,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485941,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 2078,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 80,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15275,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 181,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31412,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 16,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 2110,
+        "kind": "bytes",
+        "name": "language_model.model.layers.11.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 160,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 95,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 183,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31178,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 83,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15770,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 81,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15516,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 838,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1922,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1763,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 19,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 2041,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2822,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 489307,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2802,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 486769,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2815,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484520,
+        "kind": "bytes",
+        "name": "language_model.model.layers.12.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 142,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 87,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 185,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31005,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 89,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15574,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 82,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15420,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 19,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 1128,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1963,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1891,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1890,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2847,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 491562,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2808,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 488198,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2824,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 483603,
+        "kind": "bytes",
+        "name": "language_model.model.layers.13.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 139,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 135,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 201,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31494,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 124,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16659,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 112,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16203,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 853,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 18,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2087,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1950,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1745,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2861,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 492381,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2737,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 484451,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2790,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 483987,
+        "kind": "bytes",
+        "name": "language_model.model.layers.14.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 5,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 729,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1924,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2010,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1921,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2851,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 492549,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2790,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 485909,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2789,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 483105,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1746,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 93,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15892,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 202,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 32180,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 2004,
+        "kind": "bytes",
+        "name": "language_model.model.layers.15.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 119,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 130,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 184,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31655,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 91,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15809,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 91,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15814,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 848,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1966,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1780,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1906,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2897,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 494770,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2821,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 487318,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2844,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 486344,
+        "kind": "bytes",
+        "name": "language_model.model.layers.16.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 92,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 115,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 205,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31764,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16074,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 85,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15681,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 785,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 16,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2018,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1895,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1769,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2806,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 489619,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2759,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 485339,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2818,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485193,
+        "kind": "bytes",
+        "name": "language_model.model.layers.17.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 94,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 120,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 187,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30936,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 94,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16195,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 95,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15718,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 5,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 740,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2053,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1743,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1905,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2817,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 490180,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2924,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 492326,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2880,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 486167,
+        "kind": "bytes",
+        "name": "language_model.model.layers.18.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 1011,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1779,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2009,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1819,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2796,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 490774,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2715,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 485529,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2823,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485566,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1954,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 101,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 16338,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 165,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31183,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 20,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 2223,
+        "kind": "bytes",
+        "name": "language_model.model.layers.19.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 157,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 159,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 180,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31297,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 95,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15759,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 118,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16541,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 946,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1743,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1877,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1775,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2824,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 480887,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2872,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 479649,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2756,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 479097,
+        "kind": "bytes",
+        "name": "language_model.model.layers.2.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 89,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 103,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 210,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30481,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 84,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15317,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 115,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16177,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 933,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1891,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 25,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2156,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1837,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2723,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 485846,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2741,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 487954,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2861,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485992,
+        "kind": "bytes",
+        "name": "language_model.model.layers.20.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 140,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 109,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 208,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30517,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 93,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15808,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 89,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15745,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 855,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2003,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1966,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1764,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2853,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 490626,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2707,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 484932,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2787,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484004,
+        "kind": "bytes",
+        "name": "language_model.model.layers.21.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 153,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 126,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 226,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31076,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 82,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15037,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15830,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 1011,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 5,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1738,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 18,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1977,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1985,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2791,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 488536,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2712,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 484353,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2863,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 489021,
+        "kind": "bytes",
+        "name": "language_model.model.layers.22.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 820,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1865,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1934,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1850,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2877,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 492835,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2708,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 484724,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2757,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484330,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1863,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 98,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15567,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 192,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 30952,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1919,
+        "kind": "bytes",
+        "name": "language_model.model.layers.23.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 145,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 147,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 217,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31123,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 104,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16184,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 99,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15754,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 5,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 748,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2077,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1797,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1973,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2780,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 490830,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2785,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 488659,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2804,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484614,
+        "kind": "bytes",
+        "name": "language_model.model.layers.24.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 134,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 150,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 196,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30646,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 92,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15488,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 92,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15402,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 761,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2063,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1912,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1967,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2770,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 489593,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2721,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 486638,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2774,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484928,
+        "kind": "bytes",
+        "name": "language_model.model.layers.25.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 97,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 162,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 181,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 29449,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 102,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16091,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 84,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15205,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 809,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1851,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 22,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2147,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 2062,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2791,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 490031,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2708,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 485298,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2786,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 486924,
+        "kind": "bytes",
+        "name": "language_model.model.layers.26.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 808,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1890,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1874,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1785,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert_gate.scales"
+      },
+      {
+        "differing_bytes": 35,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2812,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 492045,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2737,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 488603,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2770,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485651,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 2079,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15847,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 176,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31118,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1991,
+        "kind": "bytes",
+        "name": "language_model.model.layers.27.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 128,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 113,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 196,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30730,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 110,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16231,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 111,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16347,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 924,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1986,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 16,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2022,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1913,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2853,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 494754,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2815,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 489224,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2785,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 487109,
+        "kind": "bytes",
+        "name": "language_model.model.layers.28.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 116,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 127,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 215,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30675,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 106,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15905,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 78,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15312,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 951,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1987,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 16,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2014,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1855,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2721,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 487972,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2777,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 490263,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2718,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484858,
+        "kind": "bytes",
+        "name": "language_model.model.layers.29.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 5,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 847,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1783,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2101,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1791,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2894,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 485392,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2679,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 478544,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2900,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 484635,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1997,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 84,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15634,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 177,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31539,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1873,
+        "kind": "bytes",
+        "name": "language_model.model.layers.3.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 127,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 119,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 189,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30120,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 94,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15697,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 82,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15295,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 773,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2060,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 18,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2051,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1810,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2767,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 490734,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2840,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 493146,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2768,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485519,
+        "kind": "bytes",
+        "name": "language_model.model.layers.30.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 916,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1663,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1782,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1686,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2782,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 493302,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2688,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 490225,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2758,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 485831,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1853,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 92,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15586,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 185,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31351,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1999,
+        "kind": "bytes",
+        "name": "language_model.model.layers.31.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 85,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 186,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 188,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30167,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 93,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15555,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 90,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15469,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 938,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1861,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1862,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1995,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2774,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 492221,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2830,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 492852,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2776,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 489055,
+        "kind": "bytes",
+        "name": "language_model.model.layers.32.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 146,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 78,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 211,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31043,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 87,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15411,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 112,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16382,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 780,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1704,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1864,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1852,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2717,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 491132,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2734,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 491914,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2886,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 490535,
+        "kind": "bytes",
+        "name": "language_model.model.layers.33.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 95,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 86,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 205,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30738,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 99,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15633,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 104,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15580,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 821,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1929,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1785,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1843,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2768,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 493566,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2833,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 497938,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2664,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 487311,
+        "kind": "bytes",
+        "name": "language_model.model.layers.34.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 862,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1899,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1767,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1865,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2704,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 497551,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2712,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 498170,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2803,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 490518,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 16,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 2108,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 119,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 16047,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 184,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31141,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1665,
+        "kind": "bytes",
+        "name": "language_model.model.layers.35.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 123,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 106,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 218,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31111,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 112,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16109,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 92,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15201,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 922,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1932,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 17,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2096,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1940,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2787,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 501135,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2720,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 498615,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2638,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 486759,
+        "kind": "bytes",
+        "name": "language_model.model.layers.36.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 128,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 156,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 223,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31070,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 80,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15224,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 86,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 14989,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 865,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1974,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1793,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1982,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2714,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 499499,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2786,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 499153,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2706,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 490886,
+        "kind": "bytes",
+        "name": "language_model.model.layers.37.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 105,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 92,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 204,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 30947,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15727,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 83,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 14945,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 1027,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1908,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2025,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1883,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2695,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 498699,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2729,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 498979,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2804,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 496678,
+        "kind": "bytes",
+        "name": "language_model.model.layers.38.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 11,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 1149,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1701,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1878,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1862,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2726,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 495985,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2759,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 510171,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2685,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 500116,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1841,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 93,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 15213,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 211,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31815,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1731,
+        "kind": "bytes",
+        "name": "language_model.model.layers.39.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 85,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 121,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 200,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 32036,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 93,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15859,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 104,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 16325,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 879,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1889,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1850,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 2012,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 5,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2826,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 486025,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2821,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 482121,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2812,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 481706,
+        "kind": "bytes",
+        "name": "language_model.model.layers.4.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 98,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 117,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 182,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31532,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 96,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16137,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 99,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15985,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 826,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 18,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 2123,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 2013,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 2052,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2802,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 483898,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2716,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 480697,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2745,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 480944,
+        "kind": "bytes",
+        "name": "language_model.model.layers.5.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 2,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 143,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 3,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 185,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 200,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 32472,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 106,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16079,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15869,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 7,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 796,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 16,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1949,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1726,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 6,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1726,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2847,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 487514,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2794,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 483190,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2808,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 483036,
+        "kind": "bytes",
+        "name": "language_model.model.layers.6.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 866,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1903,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 14,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1990,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 20,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 2198,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2841,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 487407,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2760,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 482117,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2832,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 483523,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.k_proj.scales"
+      },
+      {
+        "differing_bytes": 1891,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.k_proj.weight"
+      },
+      {
+        "differing_bytes": 100,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.o_proj.scales"
+      },
+      {
+        "differing_bytes": 16234,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.o_proj.weight"
+      },
+      {
+        "differing_bytes": 179,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.q_proj.scales"
+      },
+      {
+        "differing_bytes": 31924,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.q_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.v_proj.scales"
+      },
+      {
+        "differing_bytes": 1929,
+        "kind": "bytes",
+        "name": "language_model.model.layers.7.self_attn.v_proj.weight"
+      },
+      {
+        "differing_bytes": 81,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 75,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 201,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31780,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 104,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 16214,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 77,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15342,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 8,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 887,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 9,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1857,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1975,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 13,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1874,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2847,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 489566,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2777,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 484062,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2847,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 486556,
+        "kind": "bytes",
+        "name": "language_model.model.layers.8.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_a.scales"
+      },
+      {
+        "differing_bytes": 115,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_a.weight"
+      },
+      {
+        "differing_bytes": 1,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_b.scales"
+      },
+      {
+        "differing_bytes": 111,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_b.weight"
+      },
+      {
+        "differing_bytes": 199,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_qkv.scales"
+      },
+      {
+        "differing_bytes": 31174,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_qkv.weight"
+      },
+      {
+        "differing_bytes": 87,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_z.scales"
+      },
+      {
+        "differing_bytes": 15629,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.in_proj_z.weight"
+      },
+      {
+        "differing_bytes": 89,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.out_proj.scales"
+      },
+      {
+        "differing_bytes": 15479,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.linear_attn.out_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.gate.scales"
+      },
+      {
+        "differing_bytes": 789,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.gate.weight"
+      },
+      {
+        "differing_bytes": 12,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert.down_proj.scales"
+      },
+      {
+        "differing_bytes": 1916,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert.down_proj.weight"
+      },
+      {
+        "differing_bytes": 15,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 1964,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 10,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert.up_proj.scales"
+      },
+      {
+        "differing_bytes": 1878,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert.up_proj.weight"
+      },
+      {
+        "differing_bytes": 4,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.shared_expert_gate.weight"
+      },
+      {
+        "differing_bytes": 2747,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.switch_mlp.down_proj.scales"
+      },
+      {
+        "differing_bytes": 486378,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.switch_mlp.down_proj.weight"
+      },
+      {
+        "differing_bytes": 2828,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.switch_mlp.gate_proj.scales"
+      },
+      {
+        "differing_bytes": 487661,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.switch_mlp.gate_proj.weight"
+      },
+      {
+        "differing_bytes": 2869,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.switch_mlp.up_proj.scales"
+      },
+      {
+        "differing_bytes": 486484,
+        "kind": "bytes",
+        "name": "language_model.model.layers.9.mlp.switch_mlp.up_proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.0.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.1.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.10.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.11.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.12.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.13.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.14.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.15.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.16.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.17.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.18.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.19.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.2.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.20.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.21.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.22.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.23.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.24.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.25.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.26.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.3.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.4.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.5.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.6.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.7.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.8.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.attn.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.attn.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.attn.qkv.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.attn.qkv.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.mlp.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.mlp.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.mlp.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.mlp.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.norm1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.norm1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.norm2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.blocks.9.norm2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.merger.linear_fc1.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.merger.linear_fc1.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.merger.linear_fc2.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.merger.linear_fc2.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.merger.norm.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.merger.norm.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.patch_embed.proj.bias"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.patch_embed.proj.weight"
+      },
+      {
+        "kind": "missing in ours",
+        "name": "vision_tower.pos_embed.weight"
+      }
+    ],
+    "per_layer_quantization": {
+      "ours": {},
+      "public": {}
+    },
+    "quantization": {
+      "ours": {
+        "bits": 4,
+        "group_size": 64,
+        "mode": "affine"
+      },
+      "public": {
+        "bits": 4,
+        "group_size": 64,
+        "mode": "affine"
+      }
+    },
+    "router_bits": {
+      "ours": {
+        "mlp.gate": {
+          "4": 40
+        },
+        "mlp.shared_expert_gate": {
+          "4": 40
+        }
+      },
+      "public": {
+        "mlp.gate": {
+          "4": 40
+        },
+        "mlp.shared_expert_gate": {
+          "4": 40
+        }
+      }
+    },
+    "tensors": {
+      "compared": 1757,
+      "ours": 1757,
+      "public": 2090
+    }
+  },
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "python": "3.12.15",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "passed": false,
+  "summary": "1295 differences (bytes, missing in ours) in 1757 and 2090 tensors"
+}

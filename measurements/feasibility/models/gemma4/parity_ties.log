@@ -1,0 +1,19 @@
+feasibility/models/gemma4/parity_tie_gates.json: 0 differing tokens
+        5,17 real         3,63 user         3,09 sys
+         11310497792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              989650  page reclaims
+                 980  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                6029  voluntary context switches
+               30277  involuntary context switches
+           147946905  instructions retired
+            59356318  cycles elapsed
+            10928632  peak memory footprint

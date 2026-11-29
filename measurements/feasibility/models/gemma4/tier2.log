@@ -1,0 +1,49 @@
+tier 2, layer 0: 6.6 s
+tier 2, layer 1: 6.4 s
+tier 2, layer 2: 6.4 s
+tier 2, layer 3: 6.4 s
+tier 2, layer 4: 6.4 s
+tier 2, layer 5: 6.5 s
+tier 2, layer 6: 6.6 s
+tier 2, layer 7: 6.6 s
+tier 2, layer 8: 6.7 s
+tier 2, layer 9: 6.7 s
+tier 2, layer 10: 6.7 s
+tier 2, layer 11: 6.5 s
+tier 2, layer 12: 6.4 s
+tier 2, layer 13: 6.4 s
+tier 2, layer 14: 6.4 s
+tier 2, layer 15: 7.2 s
+tier 2, layer 16: 6.4 s
+tier 2, layer 17: 6.6 s
+tier 2, layer 18: 6.5 s
+tier 2, layer 19: 6.6 s
+tier 2, layer 20: 6.5 s
+tier 2, layer 21: 6.5 s
+tier 2, layer 22: 6.6 s
+tier 2, layer 23: 6.5 s
+tier 2, layer 24: 6.5 s
+tier 2, layer 25: 6.5 s
+tier 2, layer 26: 6.7 s
+tier 2, layer 27: 6.7 s
+tier 2, layer 28: 6.6 s
+tier 2, layer 29: 6.6 s
+feasibility/models/gemma4: tier2 written
+      200,23 real       368,94 user       203,38 sys
+         12635979776  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            32243353  page reclaims
+               19282  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                 687  voluntary context switches
+            10309283  involuntary context switches
+           137501891  instructions retired
+            49634175  cycles elapsed
+            10961400  peak memory footprint

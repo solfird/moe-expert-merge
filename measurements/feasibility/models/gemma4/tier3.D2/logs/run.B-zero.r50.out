@@ -1,0 +1,5 @@
+run folder: runs/gemma4/design/B-zero/r50/D2
+  math: 100 written, 0 already there
+  code: 50 written, 0 already there
+  short_qa: 50 written, 0 already there
+  classification: 50 written, 0 already there

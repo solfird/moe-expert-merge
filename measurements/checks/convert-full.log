@@ -1,0 +1,20 @@
+PASS convert-full: converted 59d61f3ce65a6d9863b86d2e96597125219dc754 to full-4bit: 40 MoE layers of 256 experts, 19.50 GB in 4 files, recipe {'group_size': 64, 'bits': 4, 'mode': 'affine'}
+       44,05 real         3,09 user        81,09 sys
+         12159139840  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4898828  page reclaims
+                  96  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               12452  voluntary context switches
+              739532  involuntary context switches
+        212274700468  instructions retired
+        294287600675  cycles elapsed
+         22992634728  peak memory footprint
+exit=0

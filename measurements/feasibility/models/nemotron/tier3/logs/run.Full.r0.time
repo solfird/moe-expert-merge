@@ -1,0 +1,58 @@
+Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at <hf-cache>/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Sat Oct 17 16:40:20 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since rajpurkar/squad couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at <hf-cache>/datasets/rajpurkar___squad/plain_text/0.0.0/7b6d24c440a36b6815f21b70d25016731768db1f (last modified on Mon Oct 26 21:15:47 2026).
+Using the latest cached version of the dataset since fancyzhx/ag_news couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at <hf-cache>/datasets/fancyzhx___ag_news/default/0.0.0/eb185aade064a813bc0b7f42de02595523103ca4 (last modified on Mon Nov  2 18:04:52 2026).
+You are using a model of type `nemotron_h` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+math: 10/100 (item 9)
+math: 20/100 (item 19)
+math: 30/100 (item 29)
+math: 40/100 (item 39)
+math: 50/100 (item 49)
+math: 60/100 (item 59)
+math: 70/100 (item 69)
+math: 80/100 (item 79)
+math: 90/100 (item 89)
+math: 100/100 (item 99)
+code: 10/50 (item 27)
+code: 20/50 (item 47)
+code: 30/50 (item 67)
+code: 40/50 (item 80)
+code: 50/50 (item 101)
+short_qa: 10/50 (item 9)
+short_qa: 20/50 (item 19)
+short_qa: 30/50 (item 29)
+short_qa: 40/50 (item 39)
+short_qa: 50/50 (item 49)
+classification: 10/50 (item 9)
+classification: 20/50 (item 19)
+classification: 30/50 (item 29)
+classification: 40/50 (item 39)
+classification: 50/50 (item 49)
+      376,41 real       148,24 user        71,77 sys
+         14170865664  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1464124  page reclaims
+                4563  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 812  messages sent
+                 927  messages received
+                1697  signals received
+                2599  voluntary context switches
+             5185140  involuntary context switches
+       1716811227402  instructions retired
+        690698214418  cycles elapsed
+         19786102944  peak memory footprint

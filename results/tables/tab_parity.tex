@@ -1,0 +1,42 @@
+{\footnotesize
+\begin{longtable}{lllllll}
+\caption{Does each arm compute what a slow reference, written from the model's own code, computes? Checked on probe tokens. Layers: the layers compared. Exact ties: among the tokens where two experts tie exactly for the last selected place, the number where the two implementations picked different experts. Every arm was checked before its answers were scored.}\label{tab:parity}\\
+\toprule
+Model & Arm & Removed & Draw & Layers & Result & Exact ties \\
+\midrule
+\endfirsthead
+\toprule
+Model & Arm & Removed & Draw & Layers & Result & Exact ties \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Qwen & Full model & - & - & 0, 13, 26, 39 & passed & none \\
+Gemma & Full model & - & - & 0, 15, 29 & passed & none \\
+Nemotron & Full model & - & - & 1, 27, 51 & passed & 2 of 3 \\
+Gemma & One soup & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & One soup & 75\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Four aligned soups & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Four aligned soups & 75\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Answer nothing & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Answer nothing & 75\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Standard pruning & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Standard pruning & 75\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Merged soup behind its own row & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Real expert behind the row & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Zero expert behind the row & 50\% & 1 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Four aligned soups & 50\% & 2 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Four aligned soups & 75\% & 2 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Answer nothing & 50\% & 2 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Answer nothing & 75\% & 2 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Standard pruning & 50\% & 2 & 0, 15, 29 & passed & 0 of 0 \\
+Gemma & Standard pruning & 75\% & 2 & 0, 15, 29 & passed & 0 of 0 \\
+Nemotron & One soup & 50\% & 1 & 1, 27, 51 & passed & 2 of 3 \\
+Nemotron & One soup & 75\% & 1 & 1, 27, 51 & passed & 2 of 3 \\
+Nemotron & Four aligned soups & 50\% & 1 & 1, 27, 51 & passed & 2 of 3 \\
+Nemotron & Four aligned soups & 75\% & 1 & 1, 27, 51 & passed & 2 of 3 \\
+Nemotron & Answer nothing & 50\% & 1 & 1, 27, 51 & passed & 2 of 3 \\
+Nemotron & Answer nothing & 75\% & 1 & 1, 27, 51 & passed & 2 of 3 \\
+Nemotron & Standard pruning & 50\% & 1 & 1, 27, 51 & passed & 0 of 1 \\
+Nemotron & Standard pruning & 75\% & 1 & 1, 27, 51 & passed & 3 of 3 \\
+\end{longtable}}

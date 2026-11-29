@@ -1,0 +1,25 @@
+Using the latest cached version of the dataset since theblackcat102/evol-codealpaca-v1 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at <tmp>/scratchpad/hf-cache/datasets/theblackcat102___evol-codealpaca-v1/default/0.0.0/c75242318519b5470635e84064baed7c78594020 (last modified on Thu Nov 19 14:58:43 2026).
+Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at <tmp>/scratchpad/hf-cache/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Thu Nov 19 14:57:54 2026).
+Using the latest cached version of the dataset since databricks/databricks-dolly-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at <tmp>/scratchpad/hf-cache/datasets/databricks___databricks-dolly-15k/default/0.0.0/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a (last modified on Thu Nov 19 14:58:22 2026).
+You are using a model of type `gemma4` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+     1109,36 real       378,77 user       128,24 sys
+         15811461120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4145243  page reclaims
+               16233  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               12943  voluntary context switches
+             7936849  involuntary context switches
+       3432924666996  instructions retired
+       1727520317670  cycles elapsed
+         20649982736  peak memory footprint

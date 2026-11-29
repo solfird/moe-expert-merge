@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Qwen3.5-35B-A3B, full-precision against 4-bit weights: how many expert pairs, out of 1,305,600 in all layers, have output cosines at or above each level, measured on the probe tokens.}\label{tab:qwen4bit}
+\small
+\begin{tabular}{llrr}
+\toprule
+Measure & Level & Full precision & 4-bit \\
+\midrule
+All pairs, outputs & 0.1 or more & 5,547 & 5,396 \\
+All pairs, outputs & 0.2 or more & 599 & 560 \\
+All pairs, outputs & 0.5 or more & 1 & 1 \\
+Mean output removed & 0.1 or more & 915 & 874 \\
+Mean output removed & 0.2 or more & 56 & 56 \\
+Mean output removed & 0.5 or more & 0 & 0 \\
+All pairs, outputs & largest cosine & 0.521 & 0.517 \\
+Expert weights & cosine of two experts & 0.0017 & 0.0017 \\
+\bottomrule
+\end{tabular}
+\end{table}

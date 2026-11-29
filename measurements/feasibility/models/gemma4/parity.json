@@ -1,0 +1,115 @@
+{
+  "check": "I6 (A0.28)",
+  "choices": [
+    "calibration token limit 256, the value of Level 1 (A0.20); A0.28 says 'the same 96 prompts ... greedy completion' and gives no limit",
+    "the chat template options are those of the harness (`soup_eval.prompts.CHAT_OPTIONS`, thinking off); A0.28 says 'the model's own chat template'",
+    "the probe of Gemma 4 stores the residual that enters the router (`h`); the input of the experts is computed from it with the norm weight of the layer; the probe of Nemotron stores the state that the mixer reads",
+    "the gates of the shares of Tier 2 (b) are the gates the model applies (for Gemma 4 the softmax times `per_expert_scale`, for Nemotron the normalized sigmoid scores times the scaling factor); the shares are ratios",
+    "Tier 2 (b) is reported on all calibration tokens (statistics of the run) and on the probe tokens",
+    "Tier 1 reports the raw weights only: A0.28 names four measures and no alignment",
+    "the parity check uses the first 64 probe tokens for the slow reference and all 2,048 probe tokens for the fast routing, on the first, the middle and the last MoE layer, with the tolerance of A0.19 (1e-5 of the largest magnitude)",
+    "calibration snapshots are written every 8 prompts (it changes no result)"
+  ],
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "inputs": {
+    "calibration_meta_sha256": "e98fa39e90b42ecae03339996bc7734b286906dfb33204e9e5acbabcca0d6c61",
+    "model": {
+      "config_sha256": "419e13a27ec359654c1ce7dd06d1a87149fd07d0c8af9f770494185e62e1b2ba",
+      "files": {
+        "model-00001-of-00003.safetensors": 5320218487,
+        "model-00002-of-00003.safetensors": 5363328422,
+        "model-00003-of-00003.safetensors": 4657658867
+      },
+      "index_sha256": "bf198c9f5ea6462addca1966e5dd669c407537a876e82cf06db9084c5c850b13",
+      "revision": "0d77464eeb233a2da68ebf9d7dc4edaac7db956d"
+    }
+  },
+  "model": "gemma4",
+  "passed": true,
+  "rows": [
+    {
+      "fast_tokens": 2048,
+      "layer": 0,
+      "limit": {
+        "expert_outputs": 0.0001299786949157715,
+        "fast_gates": 8.720548748970032e-06,
+        "gates": 6.669592261314393e-06,
+        "output": 0.010397744140625002,
+        "routed": 6.0973515510559086e-05,
+        "shared": 0.007977203369140626
+      },
+      "max_abs_diff": {
+        "expert_outputs": 1.1444091796875e-05,
+        "fast_gates": 4.231929779052734e-06,
+        "gates": 4.470348358154297e-07,
+        "output": 0.000823974609375,
+        "routed": 3.4570693969726562e-06,
+        "shared": 0.00079345703125
+      },
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "smallest_gap_at_kth_place": 0.0001494884490966797,
+      "within": true
+    },
+    {
+      "fast_tokens": 2048,
+      "layer": 15,
+      "limit": {
+        "expert_outputs": 1.8655289411544802e-05,
+        "fast_gates": 8.515167236328126e-06,
+        "gates": 7.332837581634522e-06,
+        "output": 0.0054571295166015625,
+        "routed": 1.0854856967926026e-05,
+        "shared": 0.004863934936523438
+      },
+      "max_abs_diff": {
+        "expert_outputs": 2.7418136596679688e-06,
+        "fast_gates": 2.7418136596679688e-06,
+        "gates": 2.5331974029541016e-07,
+        "output": 0.00042724609375,
+        "routed": 5.364418029785156e-07,
+        "shared": 0.0003814697265625
+      },
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "smallest_gap_at_kth_place": 3.62396240234375e-05,
+      "within": true
+    },
+    {
+      "fast_tokens": 2048,
+      "layer": 29,
+      "limit": {
+        "expert_outputs": 2.4747681617736817e-05,
+        "fast_gates": 8.707105517387391e-06,
+        "gates": 6.109877824783326e-06,
+        "output": 0.0024124267578125003,
+        "routed": 1.4391683340072634e-05,
+        "shared": 0.0022765652465820316
+      },
+      "max_abs_diff": {
+        "expert_outputs": 1.9073486328125e-06,
+        "fast_gates": 2.7418136596679688e-06,
+        "gates": 1.7881393432617188e-07,
+        "output": 0.0003509521484375,
+        "routed": 1.5497207641601562e-06,
+        "shared": 0.00030517578125
+      },
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "smallest_gap_at_kth_place": 8.022785186767578e-05,
+      "within": true
+    }
+  ],
+  "slow_tokens": 64,
+  "summary": "3 layers [0, 15, 29]: same experts selected on every token, largest differences within 1e-05 of the largest magnitude",
+  "tolerance": 1e-05
+}

@@ -1,0 +1,42 @@
+shared, layer 1: 11.5 s
+shared, layer 3: 11.2 s
+shared, layer 6: 11.1 s
+shared, layer 8: 11.1 s
+shared, layer 10: 11.1 s
+shared, layer 13: 11.2 s
+shared, layer 15: 11.1 s
+shared, layer 17: 11.1 s
+shared, layer 20: 11.1 s
+shared, layer 22: 11.2 s
+shared, layer 24: 11.3 s
+shared, layer 27: 11.2 s
+shared, layer 29: 12.0 s
+shared, layer 31: 11.7 s
+shared, layer 34: 12.0 s
+shared, layer 36: 11.8 s
+shared, layer 38: 11.8 s
+shared, layer 40: 11.8 s
+shared, layer 43: 11.7 s
+shared, layer 45: 12.1 s
+shared, layer 47: 11.8 s
+shared, layer 49: 11.7 s
+shared, layer 51: 11.9 s
+feasibility/models/nemotron: shared written
+      268,55 real       569,83 user       152,20 sys
+         17370087424  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            43147111  page reclaims
+               19365  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                 260  voluntary context switches
+             4316839  involuntary context switches
+           162349178  instructions retired
+            73112934  cycles elapsed
+            10912248  peak memory footprint

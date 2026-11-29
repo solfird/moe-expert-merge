@@ -1,0 +1,15 @@
+{
+  "amendment": "unset",
+  "note": "Fixed by amendment A1: three judges of three vendors, none from Alibaba (model under test) and none from the vendor excluded by PROTOCOL section 4, with prices read from the router on the day of the amendment. Prices are USD per million tokens.",
+  "router_url": "https://router.requesty.ai/v1/chat/completions",
+  "api_key_env": "REQUESTY_API_KEY",
+  "spend_cap_usd": "unset",
+  "max_completion_tokens": 1500,
+  "expected_output_tokens": "unset",
+  "bytes_per_input_token": "unset",
+  "judges": [
+    {"name": "unset", "vendor": "unset", "model": "unset", "usd_per_mtok_in": "unset", "usd_per_mtok_out": "unset"},
+    {"name": "unset", "vendor": "unset", "model": "unset", "usd_per_mtok_in": "unset", "usd_per_mtok_out": "unset"},
+    {"name": "unset", "vendor": "unset", "model": "unset", "usd_per_mtok_in": "unset", "usd_per_mtok_out": "unset"}
+  ]
+}

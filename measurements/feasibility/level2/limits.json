@@ -1,0 +1,11 @@
+{
+  "amendment": "A0.21 (provisional, for the Level 2 feasibility look only; amendment A1 fixes the limits of the study)",
+  "note": "math 512: segroute.py gsm8k --max-tokens default 512, and every GSM8K run of the earlier study records max_tokens 512 (29 of 29 meta files). short_qa 32 and classification 8: short.py MAX['qa'] and MAX['classify']. code 512: A0.21. summary 120: short.py MAX['summarize']; the Level 2 look scores no summary item, a value is needed only because the loader requires all five families.",
+  "max_new_tokens": {
+    "summary": 120,
+    "math": 512,
+    "code": 512,
+    "short_qa": 32,
+    "classification": 8
+  }
+}

@@ -1,0 +1,3 @@
+MISMATCH layer 4 centered all p99_9: json 0.5478310379982001, recomputed 0.5478412268893501
+MISMATCH layer 4 centered top pair 9 cosine: json 0.5479799509048462, recomputed 0.5479915176050683
+2 mismatch(es) in 615 values checked from the raw weights

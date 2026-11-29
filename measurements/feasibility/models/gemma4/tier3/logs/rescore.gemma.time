@@ -1,0 +1,27 @@
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <hf-cache>/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Mon Oct 26 19:26:49 2026).
+error: feasibility/models/gemma4/tier3.rescore.json exists and differs from the result of this run: move it away to write it again
+      155,85 real        14,88 user        12,49 sys
+           150454272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2385315  page reclaims
+               17532  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+               12515  messages sent
+               14646  messages received
+               22190  signals received
+               12443  voluntary context switches
+              624202  involuntary context switches
+         26110236925  instructions retired
+         14349603265  cycles elapsed
+           106726144  peak memory footprint

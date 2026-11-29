@@ -1,0 +1,15 @@
+\begin{table}[H]
+\centering
+\caption{How alike the experts of a layer are, per model. Weight cosine: how closely the weights of two experts point the same way (0 is unrelated, 1 is the same). Mean output: the share of the experts' output that is the output all of them share. The last four columns count the expert pairs, among all pairs in all MoE layers (Qwen has 1,305,600), whose outputs have a cosine of at least 0.2 or 0.5, first as measured and then after the shared output is removed.}\label{tab:alike}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.15\linewidth}rr>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+Model & Weight cosine & Mean output & 0.2 or more, raw & 0.2 or more, mean removed & 0.5 or more, raw & 0.5 or more, mean removed \\
+\midrule
+Qwen & 0.002 & 0.8\% & 599 (0.05\%) & 56 (<0.01\%) & 1 (<0.01\%) & 0 (0\%) \\
+Nemotron & 0.013 & 2.2\% & 0 (0\%) & 8 (<0.01\%) & 0 (0\%) & 0 (0\%) \\
+Gemma 4 & 0.002 & 12.0\% & 66,400 (27.23\%) & 404 (0.17\%) & 61 (0.03\%) & 39 (0.02\%) \\
+Qwen, 4-bit weights & 0.002 & 0.8\% & 560 (0.04\%) & 56 (<0.01\%) & 1 (<0.01\%) & 0 (0\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

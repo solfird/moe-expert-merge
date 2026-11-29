@@ -1,0 +1,4 @@
+parity P-REAP r75 layer 1: within True
+parity P-REAP r75 layer 27: within True
+parity P-REAP r75 layer 51: within True
+PASS I6 P-REAP r75: 3 layers [1, 27, 51]: same experts selected on every token except 3 tokens where the sets differ only at an exact tie (3 tokens have an exact tie at place k), largest differences within 1e-05 of the largest magnitude

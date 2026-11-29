@@ -1,0 +1,59 @@
+shared, layer 0: 12.1 s
+shared, layer 1: 11.5 s
+shared, layer 2: 12.3 s
+shared, layer 3: 12.7 s
+shared, layer 4: 12.3 s
+shared, layer 5: 11.9 s
+shared, layer 6: 9.5 s
+shared, layer 7: 9.5 s
+shared, layer 8: 9.9 s
+shared, layer 9: 9.3 s
+shared, layer 10: 9.2 s
+shared, layer 11: 9.3 s
+shared, layer 12: 11.1 s
+shared, layer 13: 12.4 s
+shared, layer 14: 11.7 s
+shared, layer 15: 11.4 s
+shared, layer 16: 11.6 s
+shared, layer 17: 11.3 s
+shared, layer 18: 11.5 s
+shared, layer 19: 13.5 s
+shared, layer 20: 13.7 s
+shared, layer 21: 12.8 s
+shared, layer 22: 14.3 s
+shared, layer 23: 13.8 s
+shared, layer 24: 13.8 s
+shared, layer 25: 12.7 s
+shared, layer 26: 12.6 s
+shared, layer 27: 15.5 s
+shared, layer 28: 13.9 s
+shared, layer 29: 13.4 s
+shared, layer 30: 12.4 s
+shared, layer 31: 11.8 s
+shared, layer 32: 10.9 s
+shared, layer 33: 10.8 s
+shared, layer 34: 11.2 s
+shared, layer 35: 10.9 s
+shared, layer 36: 10.3 s
+shared, layer 37: 10.9 s
+shared, layer 38: 10.6 s
+shared, layer 39: 11.2 s
+feasibility/models/qwen-4bit: shared written
+      477,75 real      1037,11 user       197,47 sys
+         12316557312  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            10620802  page reclaims
+               50554  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                5467  voluntary context switches
+            14878644  involuntary context switches
+           143090321  instructions retired
+            59216210  cycles elapsed
+            10994168  peak memory footprint

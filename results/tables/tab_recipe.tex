@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Check of the two merge recipes on one layer of Qwen3.5-35B-A3B: the layer built by the recipe, run on probe tokens, is compared with the slow reference. Gap: the largest difference found. Limit: the largest difference the check allows.}\label{tab:recipe}
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Recipe & Removed & Layer & Probe tokens & Problems & Largest gap & Limit \\
+\midrule
+Four aligned soups & 50\% & 20 & 48 & 0 & 1.416e-07 & 1.327e-06 \\
+Four aligned soups & 75\% & 20 & 48 & 0 & 1.416e-07 & 1.227e-06 \\
+TIES & 50\% & 20 & 48 & 0 & 1.490e-07 & 4.813e-06 \\
+TIES & 75\% & 20 & 48 & 0 & 2.384e-07 & 4.822e-06 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,718 @@
+Selection share on the probe (A0.24). Shares are shares of the 2,048 probe tokens of the calibration run.
+
+## stock S1-avg.r50
+
+layer 0 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.8 among the kept rows, margin -2.62; members in the Full model: share 95.557%, gate 0.42890, slots 3.801
+layer 1 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 126.6 among the kept rows, margin -2.78; members in the Full model: share 96.875%, gate 0.41094, slots 3.538
+layer 2 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.9 among the kept rows, margin -2.54; members in the Full model: share 93.701%, gate 0.41842, slots 3.647
+layer 3 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.6 among the kept rows, margin -2.26; members in the Full model: share 92.480%, gate 0.38625, slots 3.467
+layer 4 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 124.3 among the kept rows, margin -3.10; members in the Full model: share 93.066%, gate 0.35183, slots 3.296
+layer 5 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 126.7 among the kept rows, margin -3.04; members in the Full model: share 91.211%, gate 0.35096, slots 3.253
+layer 6 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 126.2 among the kept rows, margin -2.92; members in the Full model: share 86.182%, gate 0.34155, slots 3.045
+layer 7 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 125.6 among the kept rows, margin -2.60; members in the Full model: share 89.697%, gate 0.28957, slots 2.795
+layer 8 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.7 among the kept rows, margin -2.47; members in the Full model: share 89.062%, gate 0.26143, slots 2.503
+layer 9 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.9 among the kept rows, margin -2.51; members in the Full model: share 89.648%, gate 0.25710, slots 2.500
+layer 10 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 126.0 among the kept rows, margin -3.10; members in the Full model: share 85.693%, gate 0.28221, slots 2.716
+layer 11 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 124.8 among the kept rows, margin -3.08; members in the Full model: share 87.305%, gate 0.28375, slots 2.744
+layer 12 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.6 among the kept rows, margin -2.83; members in the Full model: share 87.842%, gate 0.30924, slots 2.846
+layer 13 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 122.0 among the kept rows, margin -2.56; members in the Full model: share 88.916%, gate 0.27381, slots 2.568
+layer 14 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 124.2 among the kept rows, margin -2.58; members in the Full model: share 90.576%, gate 0.28573, slots 2.639
+layer 15 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 124.1 among the kept rows, margin -2.68; members in the Full model: share 93.652%, gate 0.27913, slots 2.658
+layer 16 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.8 among the kept rows, margin -2.60; members in the Full model: share 92.188%, gate 0.29094, slots 2.691
+layer 17 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.0 among the kept rows, margin -2.56; members in the Full model: share 86.768%, gate 0.24320, slots 2.287
+layer 18 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.3 among the kept rows, margin -2.37; members in the Full model: share 95.410%, gate 0.30851, slots 2.863
+layer 19 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.0 among the kept rows, margin -1.66; members in the Full model: share 87.158%, gate 0.24727, slots 2.280
+layer 20 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.3 among the kept rows, margin -2.29; members in the Full model: share 89.990%, gate 0.23789, slots 2.378
+layer 21 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.4 among the kept rows, margin -2.48; members in the Full model: share 86.914%, gate 0.23892, slots 2.390
+layer 22 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.4 among the kept rows, margin -2.65; members in the Full model: share 86.816%, gate 0.24196, slots 2.366
+layer 23 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.8 among the kept rows, margin -2.25; members in the Full model: share 89.160%, gate 0.26591, slots 2.577
+layer 24 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.8 among the kept rows, margin -1.96; members in the Full model: share 88.672%, gate 0.26806, slots 2.585
+layer 25 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.3 among the kept rows, margin -2.66; members in the Full model: share 89.404%, gate 0.27073, slots 2.508
+layer 26 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.8 among the kept rows, margin -2.05; members in the Full model: share 89.160%, gate 0.29282, slots 2.692
+layer 27 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.7 among the kept rows, margin -2.22; members in the Full model: share 89.502%, gate 0.31170, slots 2.793
+layer 28 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 113.7 among the kept rows, margin -1.77; members in the Full model: share 90.430%, gate 0.29899, slots 2.772
+layer 29 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 113.8 among the kept rows, margin -1.89; members in the Full model: share 88.867%, gate 0.25296, slots 2.439
+layer 30 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 113.8 among the kept rows, margin -1.85; members in the Full model: share 90.186%, gate 0.33121, slots 2.995
+layer 31 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.3 among the kept rows, margin -1.92; members in the Full model: share 87.646%, gate 0.27058, slots 2.467
+layer 32 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 98.7 among the kept rows, margin -1.63; members in the Full model: share 87.305%, gate 0.27138, slots 2.601
+layer 33 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 100.2 among the kept rows, margin -1.68; members in the Full model: share 85.107%, gate 0.21317, slots 2.180
+layer 34 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 90.2 among the kept rows, margin -1.40; members in the Full model: share 81.885%, gate 0.22766, slots 2.203
+layer 35 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 109.5 among the kept rows, margin -1.26; members in the Full model: share 83.154%, gate 0.24408, slots 2.267
+layer 36 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 90.1 among the kept rows, margin -0.92; members in the Full model: share 81.787%, gate 0.27879, slots 2.563
+layer 37 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 92.4 among the kept rows, margin -0.79; members in the Full model: share 80.518%, gate 0.26064, slots 2.435
+layer 38 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 86.4 among the kept rows, margin -0.66; members in the Full model: share 73.584%, gate 0.26292, slots 2.461
+layer 39 group 0: 129 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 87.6 among the kept rows, margin -1.04; members in the Full model: share 79.102%, gate 0.26173, slots 2.452
+
+mean over layers, group 0: new row share 0.000% (layers 0.000% to 0.000%), gate 0.00000; members in the Full model share 88.304%, gate 0.29007
+
+## stock S4-avg.r50
+
+layer 0 group 0: 89 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.0 among the kept rows, margin -2.55; members in the Full model: share 88.965%, gate 0.28316, slots 2.612
+layer 0 group 1: 23 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 104.3 among the kept rows, margin -1.27; members in the Full model: share 33.203%, gate 0.07064, slots 0.613
+layer 0 group 2: 12 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.2 among the kept rows, margin -1.08; members in the Full model: share 20.117%, gate 0.03845, slots 0.341
+layer 0 group 3: 8 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 114.2 among the kept rows, margin -0.13; members in the Full model: share 13.232%, gate 0.04278, slots 0.290
+layer 1 group 0: 55 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.4 among the kept rows, margin -2.22; members in the Full model: share 65.674%, gate 0.13956, slots 1.239
+layer 1 group 1: 42 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.6 among the kept rows, margin -2.81; members in the Full model: share 63.770%, gate 0.15553, slots 1.261
+layer 1 group 2: 30 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.8 among the kept rows, margin -1.88; members in the Full model: share 53.418%, gate 0.11370, slots 0.985
+layer 1 group 3: 5 members; new row in the top-8 of 0.098% of tokens, gate 0.00013, rank 78.8 among the kept rows, margin +0.25; members in the Full model: share 12.549%, gate 0.01439, slots 0.148
+layer 2 group 0: 118 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.7 among the kept rows, margin -2.56; members in the Full model: share 93.262%, gate 0.38289, slots 3.340
+layer 2 group 1: 8 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.0 among the kept rows, margin -1.25; members in the Full model: share 16.748%, gate 0.02191, slots 0.188
+layer 2 group 2: 4 members; new row in the top-8 of 0.049% of tokens, gate 0.00006, rank 104.5 among the kept rows, margin +0.58; members in the Full model: share 13.867%, gate 0.01858, slots 0.149
+layer 2 group 3: 2 members; new row in the top-8 of 0.391% of tokens, gate 0.00042, rank 77.7 among the kept rows, margin +1.28; members in the Full model: share 5.518%, gate 0.00612, slots 0.056
+layer 3 group 0: 39 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.1 among the kept rows, margin -1.73; members in the Full model: share 61.328%, gate 0.13995, slots 1.209
+layer 3 group 1: 66 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 108.8 among the kept rows, margin -1.59; members in the Full model: share 69.287%, gate 0.16336, slots 1.542
+layer 3 group 2: 17 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.1 among the kept rows, margin -2.21; members in the Full model: share 40.186%, gate 0.06521, slots 0.552
+layer 3 group 3: 10 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 114.9 among the kept rows, margin -1.16; members in the Full model: share 22.754%, gate 0.03185, slots 0.271
+layer 4 group 0: 34 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.1 among the kept rows, margin -2.38; members in the Full model: share 59.912%, gate 0.11438, slots 1.081
+layer 4 group 1: 67 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 122.0 among the kept rows, margin -2.96; members in the Full model: share 72.119%, gate 0.14208, slots 1.350
+layer 4 group 2: 2 members; new row in the top-8 of 4.736% of tokens, gate 0.00499, rank 49.2 among the kept rows, margin +2.01; members in the Full model: share 7.031%, gate 0.00761, slots 0.071
+layer 4 group 3: 29 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.3 among the kept rows, margin -1.75; members in the Full model: share 47.412%, gate 0.10260, slots 0.906
+layer 5 group 0: 95 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 123.4 among the kept rows, margin -3.05; members in the Full model: share 85.840%, gate 0.23770, slots 2.250
+layer 5 group 1: 4 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.4 among the kept rows, margin -0.65; members in the Full model: share 14.014%, gate 0.01818, slots 0.156
+layer 5 group 2: 13 members; new row in the top-8 of 1.367% of tokens, gate 0.00240, rank 109.6 among the kept rows, margin +1.59; members in the Full model: share 14.209%, gate 0.04465, slots 0.386
+layer 5 group 3: 20 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.2 among the kept rows, margin -2.06; members in the Full model: share 35.791%, gate 0.06152, slots 0.565
+layer 6 group 0: 81 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.7 among the kept rows, margin -2.97; members in the Full model: share 77.441%, gate 0.17173, slots 1.620
+layer 6 group 1: 31 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 122.2 among the kept rows, margin -2.23; members in the Full model: share 50.586%, gate 0.11414, slots 0.955
+layer 6 group 2: 12 members; new row in the top-8 of 1.074% of tokens, gate 0.00160, rank 112.8 among the kept rows, margin +1.53; members in the Full model: share 13.184%, gate 0.03924, slots 0.330
+layer 6 group 3: 8 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.6 among the kept rows, margin -1.37; members in the Full model: share 17.529%, gate 0.02325, slots 0.204
+layer 7 group 0: 98 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.3 among the kept rows, margin -2.71; members in the Full model: share 82.520%, gate 0.18509, slots 1.876
+layer 7 group 1: 8 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.5 among the kept rows, margin -1.56; members in the Full model: share 19.385%, gate 0.02628, slots 0.227
+layer 7 group 2: 5 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 115.9 among the kept rows, margin -0.77; members in the Full model: share 13.965%, gate 0.01920, slots 0.160
+layer 7 group 3: 21 members; new row in the top-8 of 0.049% of tokens, gate 0.00003, rank 120.5 among the kept rows, margin +0.17; members in the Full model: share 26.074%, gate 0.06323, slots 0.571
+layer 8 group 0: 115 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.4 among the kept rows, margin -2.34; members in the Full model: share 84.277%, gate 0.20464, slots 2.041
+layer 8 group 1: 13 members; new row in the top-8 of 0.684% of tokens, gate 0.00116, rank 117.8 among the kept rows, margin +1.39; members in the Full model: share 11.963%, gate 0.04921, slots 0.411
+layer 8 group 2: 3 members; new row in the top-8 of 1.025% of tokens, gate 0.00090, rank 108.5 among the kept rows, margin +0.46; members in the Full model: share 10.059%, gate 0.01347, slots 0.110
+layer 8 group 3: 1 members; new row in the top-8 of 1.709% of tokens, gate 0.00175, rank 70.5 among the kept rows, margin +0.75; members in the Full model: share 0.195%, gate 0.00019, slots 0.002
+layer 9 group 0: 100 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 115.5 among the kept rows, margin -2.43; members in the Full model: share 81.738%, gate 0.16895, slots 1.744
+layer 9 group 1: 8 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.6 among the kept rows, margin -1.77; members in the Full model: share 14.990%, gate 0.01863, slots 0.175
+layer 9 group 2: 23 members; new row in the top-8 of 0.146% of tokens, gate 0.00019, rank 119.3 among the kept rows, margin +0.53; members in the Full model: share 21.240%, gate 0.07894, slots 0.669
+layer 9 group 3: 1 members; new row in the top-8 of 3.955% of tokens, gate 0.00334, rank 42.7 among the kept rows, margin +1.34; members in the Full model: share 1.367%, gate 0.00131, slots 0.014
+layer 10 group 0: 54 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.0 among the kept rows, margin -3.05; members in the Full model: share 61.133%, gate 0.09307, slots 0.948
+layer 10 group 1: 60 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.1 among the kept rows, margin -2.10; members in the Full model: share 50.928%, gate 0.13286, slots 1.285
+layer 10 group 2: 14 members; new row in the top-8 of 1.270% of tokens, gate 0.00134, rank 111.1 among the kept rows, margin +1.56; members in the Full model: share 16.162%, gate 0.06041, slots 0.510
+layer 10 group 3: 4 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 95.7 among the kept rows, margin -0.95; members in the Full model: share 5.029%, gate 0.00457, slots 0.051
+layer 11 group 0: 67 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.3 among the kept rows, margin -2.91; members in the Full model: share 73.438%, gate 0.13684, slots 1.351
+layer 11 group 1: 61 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.2 among the kept rows, margin -2.13; members in the Full model: share 51.953%, gate 0.14394, slots 1.367
+layer 11 group 2: 2 members; new row in the top-8 of 2.246% of tokens, gate 0.00267, rank 81.2 among the kept rows, margin +1.53; members in the Full model: share 2.441%, gate 0.00276, slots 0.025
+layer 11 group 3: 2 members; new row in the top-8 of 0.684% of tokens, gate 0.00065, rank 80.5 among the kept rows, margin +1.11; members in the Full model: share 5.420%, gate 0.00576, slots 0.054
+layer 12 group 0: 43 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.3 among the kept rows, margin -1.73; members in the Full model: share 41.260%, gate 0.11114, slots 0.993
+layer 12 group 1: 76 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 115.8 among the kept rows, margin -2.56; members in the Full model: share 79.297%, gate 0.16569, slots 1.594
+layer 12 group 2: 4 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 103.5 among the kept rows, margin -0.26; members in the Full model: share 7.861%, gate 0.01129, slots 0.084
+layer 12 group 3: 9 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.2 among the kept rows, margin -1.31; members in the Full model: share 21.240%, gate 0.03074, slots 0.269
+layer 13 group 0: 3 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 97.5 among the kept rows, margin -0.08; members in the Full model: share 8.838%, gate 0.01038, slots 0.094
+layer 13 group 1: 38 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 119.7 among the kept rows, margin -1.30; members in the Full model: share 37.354%, gate 0.09618, slots 0.859
+layer 13 group 2: 89 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 112.4 among the kept rows, margin -2.33; members in the Full model: share 81.006%, gate 0.17134, slots 1.658
+layer 13 group 3: 2 members; new row in the top-8 of 0.342% of tokens, gate 0.00016, rank 88.9 among the kept rows, margin +1.08; members in the Full model: share 2.490%, gate 0.00293, slots 0.025
+layer 14 group 0: 55 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.8 among the kept rows, margin -1.36; members in the Full model: share 50.391%, gate 0.14015, slots 1.237
+layer 14 group 1: 74 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.9 among the kept rows, margin -2.25; members in the Full model: share 72.363%, gate 0.14065, slots 1.353
+layer 14 group 2: 1 members; new row in the top-8 of 8.252% of tokens, gate 0.00949, rank 63.0 among the kept rows, margin +1.75; members in the Full model: share 2.588%, gate 0.00282, slots 0.026
+layer 14 group 3: 2 members; new row in the top-8 of 1.367% of tokens, gate 0.00145, rank 67.9 among the kept rows, margin +2.44; members in the Full model: share 5.127%, gate 0.00574, slots 0.057
+layer 15 group 0: 5 members; new row in the top-8 of 0.342% of tokens, gate 0.00035, rank 90.3 among the kept rows, margin +0.81; members in the Full model: share 9.375%, gate 0.01088, slots 0.105
+layer 15 group 1: 86 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.7 among the kept rows, margin -2.25; members in the Full model: share 85.986%, gate 0.18807, slots 1.804
+layer 15 group 2: 40 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 121.7 among the kept rows, margin -1.08; members in the Full model: share 38.721%, gate 0.09004, slots 0.824
+layer 15 group 3: 1 members; new row in the top-8 of 4.346% of tokens, gate 0.00589, rank 59.6 among the kept rows, margin +2.03; members in the Full model: share 1.172%, gate 0.00106, slots 0.012
+layer 16 group 0: 83 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.0 among the kept rows, margin -2.02; members in the Full model: share 81.689%, gate 0.19010, slots 1.758
+layer 16 group 1: 31 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 118.7 among the kept rows, margin -0.94; members in the Full model: share 35.059%, gate 0.07081, slots 0.629
+layer 16 group 2: 15 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 112.0 among the kept rows, margin -1.02; members in the Full model: share 29.102%, gate 0.03802, slots 0.365
+layer 16 group 3: 3 members; new row in the top-8 of 4.150% of tokens, gate 0.00519, rank 60.1 among the kept rows, margin +3.12; members in the Full model: share 8.838%, gate 0.01019, slots 0.091
+layer 17 group 0: 97 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.7 among the kept rows, margin -2.63; members in the Full model: share 84.229%, gate 0.17823, slots 1.684
+layer 17 group 1: 31 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.7 among the kept rows, margin -0.90; members in the Full model: share 35.791%, gate 0.06796, slots 0.618
+layer 17 group 2: 2 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 83.5 among the kept rows, margin -0.01; members in the Full model: share 3.418%, gate 0.00342, slots 0.034
+layer 17 group 3: 2 members; new row in the top-8 of 0.049% of tokens, gate 0.00002, rank 83.3 among the kept rows, margin +0.02; members in the Full model: share 6.689%, gate 0.00680, slots 0.067
+layer 18 group 0: 103 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.2 among the kept rows, margin -2.18; members in the Full model: share 92.920%, gate 0.25688, slots 2.391
+layer 18 group 1: 23 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 115.8 among the kept rows, margin -0.15; members in the Full model: share 27.246%, gate 0.04386, slots 0.399
+layer 18 group 2: 4 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 111.9 among the kept rows, margin -0.74; members in the Full model: share 9.033%, gate 0.01084, slots 0.096
+layer 18 group 3: 2 members; new row in the top-8 of 2.100% of tokens, gate 0.00226, rank 68.6 among the kept rows, margin +1.85; members in the Full model: share 2.686%, gate 0.00247, slots 0.027
+layer 19 group 0: 112 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.3 among the kept rows, margin -2.29; members in the Full model: share 85.156%, gate 0.20571, slots 1.919
+layer 19 group 1: 16 members; new row in the top-8 of 1.074% of tokens, gate 0.00081, rank 111.5 among the kept rows, margin +1.20; members in the Full model: share 33.301%, gate 0.06021, slots 0.485
+layer 19 group 2: 3 members; new row in the top-8 of 1.709% of tokens, gate 0.00356, rank 80.5 among the kept rows, margin +2.73; members in the Full model: share 5.225%, gate 0.00510, slots 0.064
+layer 19 group 3: 1 members; new row in the top-8 of 5.713% of tokens, gate 0.00556, rank 47.6 among the kept rows, margin +2.33; members in the Full model: share 2.148%, gate 0.00250, slots 0.021
+layer 20 group 0: 121 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.7 among the kept rows, margin -2.04; members in the Full model: share 89.795%, gate 0.20807, slots 2.132
+layer 20 group 1: 1 members; new row in the top-8 of 7.422% of tokens, gate 0.00856, rank 66.4 among the kept rows, margin +2.21; members in the Full model: share 4.492%, gate 0.00461, slots 0.045
+layer 20 group 2: 6 members; new row in the top-8 of 0.684% of tokens, gate 0.00032, rank 119.6 among the kept rows, margin +0.26; members in the Full model: share 11.768%, gate 0.02354, slots 0.172
+layer 20 group 3: 4 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 114.4 among the kept rows, margin -0.73; members in the Full model: share 9.473%, gate 0.00999, slots 0.111
+layer 21 group 0: 111 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 114.3 among the kept rows, margin -2.07; members in the Full model: share 84.424%, gate 0.18425, slots 1.901
+layer 21 group 1: 13 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 120.9 among the kept rows, margin -0.71; members in the Full model: share 21.631%, gate 0.03903, slots 0.353
+layer 21 group 2: 3 members; new row in the top-8 of 0.977% of tokens, gate 0.00036, rank 111.0 among the kept rows, margin +0.72; members in the Full model: share 5.029%, gate 0.00450, slots 0.055
+layer 21 group 3: 5 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 115.2 among the kept rows, margin -0.03; members in the Full model: share 11.328%, gate 0.01679, slots 0.132
+layer 22 group 0: 70 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 113.7 among the kept rows, margin -2.60; members in the Full model: share 74.561%, gate 0.13179, slots 1.284
+layer 22 group 1: 2 members; new row in the top-8 of 1.025% of tokens, gate 0.00031, rank 75.2 among the kept rows, margin +0.74; members in the Full model: share 1.465%, gate 0.00138, slots 0.015
+layer 22 group 2: 57 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 117.6 among the kept rows, margin -1.02; members in the Full model: share 46.875%, gate 0.11272, slots 1.094
+layer 22 group 3: 3 members; new row in the top-8 of 1.074% of tokens, gate 0.00009, rank 92.3 among the kept rows, margin +1.02; members in the Full model: share 4.639%, gate 0.00392, slots 0.046
+layer 23 group 0: 57 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 110.3 among the kept rows, margin -2.27; members in the Full model: share 64.258%, gate 0.10890, slots 1.068
+layer 23 group 1: 55 members; new row in the top-8 of 0.049% of tokens, gate 0.00002, rank 114.5 among the kept rows, margin +0.06; members in the Full model: share 52.441%, gate 0.11680, slots 1.124
+layer 23 group 2: 16 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 95.3 among the kept rows, margin -1.38; members in the Full model: share 27.979%, gate 0.03484, slots 0.337
+layer 23 group 3: 4 members; new row in the top-8 of 0.244% of tokens, gate 0.00011, rank 90.2 among the kept rows, margin +0.34; members in the Full model: share 14.062%, gate 0.01725, slots 0.150
+layer 24 group 0: 43 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.9 among the kept rows, margin +0.07; members in the Full model: share 45.459%, gate 0.09595, slots 0.871
+layer 24 group 1: 79 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 107.8 among the kept rows, margin -2.21; members in the Full model: share 78.516%, gate 0.15591, slots 1.559
+layer 24 group 2: 2 members; new row in the top-8 of 1.465% of tokens, gate 0.00262, rank 91.0 among the kept rows, margin +2.66; members in the Full model: share 4.102%, gate 0.00361, slots 0.041
+layer 24 group 3: 8 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 112.1 among the kept rows, margin -0.51; members in the Full model: share 13.574%, gate 0.01631, slots 0.148
+layer 25 group 0: 12 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 111.5 among the kept rows, margin -0.62; members in the Full model: share 23.828%, gate 0.03649, slots 0.317
+layer 25 group 1: 26 members; new row in the top-8 of 0.342% of tokens, gate 0.00014, rank 116.6 among the kept rows, margin +0.28; members in the Full model: share 29.688%, gate 0.05863, slots 0.533
+layer 25 group 2: 91 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 110.2 among the kept rows, margin -2.17; members in the Full model: share 81.543%, gate 0.17981, slots 1.682
+layer 25 group 3: 3 members; new row in the top-8 of 1.074% of tokens, gate 0.00054, rank 89.3 among the kept rows, margin +0.86; members in the Full model: share 7.471%, gate 0.00750, slots 0.075
+layer 26 group 0: 84 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 110.2 among the kept rows, margin -2.08; members in the Full model: share 79.443%, gate 0.17194, slots 1.607
+layer 26 group 1: 46 members; new row in the top-8 of 0.293% of tokens, gate 0.00010, rank 116.8 among the kept rows, margin +0.11; members in the Full model: share 47.656%, gate 0.12381, slots 1.099
+layer 26 group 2: 1 members; new row in the top-8 of 7.910% of tokens, gate 0.00911, rank 41.5 among the kept rows, margin +2.02; members in the Full model: share 1.562%, gate 0.00180, slots 0.016
+layer 26 group 3: 1 members; new row in the top-8 of 15.088% of tokens, gate 0.01809, rank 28.0 among the kept rows, margin +2.57; members in the Full model: share 3.369%, gate 0.00324, slots 0.034
+layer 27 group 0: 38 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 116.8 among the kept rows, margin -0.04; members in the Full model: share 38.916%, gate 0.08706, slots 0.791
+layer 27 group 1: 81 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 110.9 among the kept rows, margin -2.09; members in the Full model: share 81.396%, gate 0.19147, slots 1.730
+layer 27 group 2: 9 members; new row in the top-8 of 1.074% of tokens, gate 0.00097, rank 114.0 among the kept rows, margin +1.40; members in the Full model: share 18.359%, gate 0.02996, slots 0.241
+layer 27 group 3: 4 members; new row in the top-8 of 0.049% of tokens, gate 0.00004, rank 95.8 among the kept rows, margin +0.39; members in the Full model: share 8.740%, gate 0.01003, slots 0.091
+layer 28 group 0: 83 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 107.3 among the kept rows, margin -2.18; members in the Full model: share 83.447%, gate 0.18195, slots 1.703
+layer 28 group 1: 44 members; new row in the top-8 of 0.293% of tokens, gate 0.00014, rank 111.0 among the kept rows, margin +0.27; members in the Full model: share 47.607%, gate 0.10097, slots 0.966
+layer 28 group 2: 1 members; new row in the top-8 of 8.398% of tokens, gate 0.01089, rank 56.4 among the kept rows, margin +2.47; members in the Full model: share 2.832%, gate 0.00362, slots 0.028
+layer 28 group 3: 4 members; new row in the top-8 of 1.074% of tokens, gate 0.00544, rank 92.4 among the kept rows, margin +3.48; members in the Full model: share 12.793%, gate 0.01897, slots 0.134
+layer 29 group 0: 86 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 109.1 among the kept rows, margin -1.99; members in the Full model: share 81.787%, gate 0.18032, slots 1.699
+layer 29 group 1: 30 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 107.7 among the kept rows, margin -0.98; members in the Full model: share 36.670%, gate 0.06118, slots 0.581
+layer 29 group 2: 11 members; new row in the top-8 of 0.098% of tokens, gate 0.00003, rank 111.8 among the kept rows, margin +0.28; members in the Full model: share 15.869%, gate 0.02034, slots 0.199
+layer 29 group 3: 5 members; new row in the top-8 of 0.098% of tokens, gate 0.00003, rank 86.4 among the kept rows, margin +0.42; members in the Full model: share 12.500%, gate 0.01314, slots 0.131
+layer 30 group 0: 99 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 108.0 among the kept rows, margin -1.84; members in the Full model: share 88.428%, gate 0.25543, slots 2.301
+layer 30 group 1: 27 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 111.0 among the kept rows, margin -0.37; members in the Full model: share 43.164%, gate 0.08370, slots 0.736
+layer 30 group 2: 3 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 79.3 among the kept rows, margin -0.04; members in the Full model: share 3.809%, gate 0.00350, slots 0.039
+layer 30 group 3: 3 members; new row in the top-8 of 1.074% of tokens, gate 0.00013, rank 91.4 among the kept rows, margin +1.71; members in the Full model: share 5.469%, gate 0.00493, slots 0.056
+layer 31 group 0: 117 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 112.1 among the kept rows, margin -1.80; members in the Full model: share 87.158%, gate 0.25184, slots 2.276
+layer 31 group 1: 12 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 108.8 among the kept rows, margin -0.76; members in the Full model: share 18.555%, gate 0.02418, slots 0.225
+layer 31 group 2: 2 members; new row in the top-8 of 1.270% of tokens, gate 0.00083, rank 89.7 among the kept rows, margin +1.56; members in the Full model: share 5.176%, gate 0.00578, slots 0.052
+layer 31 group 3: 1 members; new row in the top-8 of 7.471% of tokens, gate 0.00772, rank 55.3 among the kept rows, margin +1.68; members in the Full model: share 3.076%, gate 0.00330, slots 0.031
+layer 32 group 0: 124 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 93.9 among the kept rows, margin -1.55; members in the Full model: share 87.793%, gate 0.24725, slots 2.373
+layer 32 group 1: 1 members; new row in the top-8 of 5.225% of tokens, gate 0.00431, rank 34.4 among the kept rows, margin +0.72; members in the Full model: share 0.928%, gate 0.00079, slots 0.009
+layer 32 group 2: 4 members; new row in the top-8 of 0.146% of tokens, gate 0.00007, rank 73.1 among the kept rows, margin +0.32; members in the Full model: share 17.773%, gate 0.02081, slots 0.194
+layer 32 group 3: 3 members; new row in the top-8 of 0.439% of tokens, gate 0.00028, rank 74.0 among the kept rows, margin +0.36; members in the Full model: share 9.814%, gate 0.01248, slots 0.115
+layer 33 group 0: 126 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 96.2 among the kept rows, margin -1.63; members in the Full model: share 85.986%, gate 0.20970, slots 2.122
+layer 33 group 1: 4 members; new row in the top-8 of 0.635% of tokens, gate 0.00028, rank 80.9 among the kept rows, margin +0.43; members in the Full model: share 9.473%, gate 0.01118, slots 0.111
+layer 33 group 2: 1 members; new row in the top-8 of 7.520% of tokens, gate 0.00629, rank 30.6 among the kept rows, margin +1.21; members in the Full model: share 3.613%, gate 0.00340, slots 0.036
+layer 33 group 3: 1 members; new row in the top-8 of 0.684% of tokens, gate 0.00059, rank 55.2 among the kept rows, margin +0.42; members in the Full model: share 0.000%, gate 0.00000, slots 0.000
+layer 34 group 0: 126 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 88.3 among the kept rows, margin -1.36; members in the Full model: share 83.105%, gate 0.22636, slots 2.174
+layer 34 group 1: 2 members; new row in the top-8 of 0.586% of tokens, gate 0.00042, rank 57.2 among the kept rows, margin +0.54; members in the Full model: share 5.518%, gate 0.00568, slots 0.057
+layer 34 group 2: 3 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 70.0 among the kept rows, margin -0.36; members in the Full model: share 3.174%, gate 0.00323, slots 0.034
+layer 34 group 3: 1 members; new row in the top-8 of 5.078% of tokens, gate 0.00383, rank 45.6 among the kept rows, margin +1.29; members in the Full model: share 1.807%, gate 0.00150, slots 0.018
+layer 35 group 0: 125 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 105.1 among the kept rows, margin -1.22; members in the Full model: share 83.838%, gate 0.23882, slots 2.226
+layer 35 group 1: 4 members; new row in the top-8 of 1.025% of tokens, gate 0.00053, rank 103.4 among the kept rows, margin +0.63; members in the Full model: share 7.812%, gate 0.01401, slots 0.104
+layer 35 group 2: 1 members; new row in the top-8 of 1.758% of tokens, gate 0.00106, rank 75.3 among the kept rows, margin +0.77; members in the Full model: share 0.635%, gate 0.00043, slots 0.006
+layer 35 group 3: 2 members; new row in the top-8 of 1.025% of tokens, gate 0.00048, rank 94.0 among the kept rows, margin +0.38; members in the Full model: share 3.906%, gate 0.00440, slots 0.047
+layer 36 group 0: 127 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 85.8 among the kept rows, margin -0.88; members in the Full model: share 83.447%, gate 0.27072, slots 2.499
+layer 36 group 1: 2 members; new row in the top-8 of 0.537% of tokens, gate 0.00046, rank 55.5 among the kept rows, margin +0.33; members in the Full model: share 2.197%, gate 0.00233, slots 0.022
+layer 36 group 2: 2 members; new row in the top-8 of 1.758% of tokens, gate 0.00230, rank 74.1 among the kept rows, margin +1.91; members in the Full model: share 5.859%, gate 0.00839, slots 0.065
+layer 36 group 3: 1 members; new row in the top-8 of 7.324% of tokens, gate 0.00822, rank 52.2 among the kept rows, margin +1.75; members in the Full model: share 4.150%, gate 0.00432, slots 0.042
+layer 37 group 0: 126 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 88.7 among the kept rows, margin -0.71; members in the Full model: share 80.957%, gate 0.25765, slots 2.397
+layer 37 group 1: 2 members; new row in the top-8 of 0.928% of tokens, gate 0.00085, rank 57.3 among the kept rows, margin +0.68; members in the Full model: share 4.541%, gate 0.00482, slots 0.047
+layer 37 group 2: 1 members; new row in the top-8 of 3.906% of tokens, gate 0.00336, rank 42.9 among the kept rows, margin +1.23; members in the Full model: share 1.416%, gate 0.00122, slots 0.014
+layer 37 group 3: 3 members; new row in the top-8 of 0.049% of tokens, gate 0.00003, rank 88.8 among the kept rows, margin +0.02; members in the Full model: share 2.197%, gate 0.00237, slots 0.023
+layer 38 group 0: 2 members; new row in the top-8 of 7.666% of tokens, gate 0.00784, rank 44.7 among the kept rows, margin +0.45; members in the Full model: share 2.100%, gate 0.00206, slots 0.021
+layer 38 group 1: 127 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 84.2 among the kept rows, margin -0.66; members in the Full model: share 76.562%, gate 0.27056, slots 2.518
+layer 38 group 2: 2 members; new row in the top-8 of 0.537% of tokens, gate 0.00054, rank 74.0 among the kept rows, margin +0.36; members in the Full model: share 6.494%, gate 0.00810, slots 0.068
+layer 38 group 3: 1 members; new row in the top-8 of 6.543% of tokens, gate 0.00696, rank 54.8 among the kept rows, margin +0.77; members in the Full model: share 1.074%, gate 0.00118, slots 0.011
+layer 39 group 0: 127 members; new row in the top-8 of 0.000% of tokens, gate 0.00000, rank 86.5 among the kept rows, margin -1.12; members in the Full model: share 82.129%, gate 0.26837, slots 2.510
+layer 39 group 1: 1 members; new row in the top-8 of 5.078% of tokens, gate 0.00495, rank 44.5 among the kept rows, margin +0.58; members in the Full model: share 0.879%, gate 0.00089, slots 0.009
+layer 39 group 2: 2 members; new row in the top-8 of 0.293% of tokens, gate 0.00028, rank 66.0 among the kept rows, margin +0.58; members in the Full model: share 3.857%, gate 0.00438, slots 0.039
+layer 39 group 3: 2 members; new row in the top-8 of 0.049% of tokens, gate 0.00005, rank 73.2 among the kept rows, margin +0.08; members in the Full model: share 2.930%, gate 0.00313, slots 0.030
+
+mean over layers, group 0: new row share 0.200% (layers 0.000% to 7.666%), gate 0.00020; members in the Full model share 70.006%, gate 0.17441
+mean over layers, group 1: new row share 0.630% (layers 0.000% to 7.422%), gate 0.00058; members in the Full model share 36.163%, gate 0.07905
+mean over layers, group 2: new row share 1.492% (layers 0.000% to 8.398%), gate 0.00166; members in the Full model share 16.764%, gate 0.03273
+mean over layers, group 3: new row share 1.835% (layers 0.000% to 15.088%), gate 0.00199; members in the Full model share 9.391%, gate 0.01437
+
+## redirect B-soup1.r50
+
+layer 0 group 0: 128 members; share 95.557%, gate 0.42865, slots 3.798
+layer 0 all removed: share 95.557%, gate 0.42865, slots 3.798
+layer 1 group 0: 128 members; share 96.875%, gate 0.40657, slots 3.499
+layer 1 all removed: share 96.875%, gate 0.40657, slots 3.499
+layer 2 group 0: 128 members; share 93.652%, gate 0.41542, slots 3.621
+layer 2 all removed: share 93.652%, gate 0.41542, slots 3.621
+layer 3 group 0: 128 members; share 92.432%, gate 0.38165, slots 3.430
+layer 3 all removed: share 92.432%, gate 0.38165, slots 3.430
+layer 4 group 0: 128 members; share 93.018%, gate 0.35059, slots 3.285
+layer 4 all removed: share 93.018%, gate 0.35059, slots 3.285
+layer 5 group 0: 128 members; share 91.016%, gate 0.34899, slots 3.235
+layer 5 all removed: share 91.016%, gate 0.34899, slots 3.235
+layer 6 group 0: 128 members; share 86.133%, gate 0.33684, slots 3.010
+layer 6 all removed: share 86.133%, gate 0.33684, slots 3.010
+layer 7 group 0: 128 members; share 89.404%, gate 0.28357, slots 2.740
+layer 7 all removed: share 89.404%, gate 0.28357, slots 2.740
+layer 8 group 0: 128 members; share 88.525%, gate 0.25793, slots 2.467
+layer 8 all removed: share 88.525%, gate 0.25793, slots 2.467
+layer 9 group 0: 128 members; share 89.209%, gate 0.24980, slots 2.432
+layer 9 all removed: share 89.209%, gate 0.24980, slots 2.432
+layer 10 group 0: 128 members; share 85.010%, gate 0.27951, slots 2.690
+layer 10 all removed: share 85.010%, gate 0.27951, slots 2.690
+layer 11 group 0: 128 members; share 87.061%, gate 0.28043, slots 2.713
+layer 11 all removed: share 87.061%, gate 0.28043, slots 2.713
+layer 12 group 0: 128 members; share 87.500%, gate 0.30562, slots 2.813
+layer 12 all removed: share 87.500%, gate 0.30562, slots 2.813
+layer 13 group 0: 128 members; share 88.867%, gate 0.27335, slots 2.562
+layer 13 all removed: share 88.867%, gate 0.27335, slots 2.562
+layer 14 group 0: 128 members; share 90.479%, gate 0.28294, slots 2.613
+layer 14 all removed: share 90.479%, gate 0.28294, slots 2.613
+layer 15 group 0: 128 members; share 93.604%, gate 0.27815, slots 2.649
+layer 15 all removed: share 93.604%, gate 0.27815, slots 2.649
+layer 16 group 0: 128 members; share 92.139%, gate 0.28957, slots 2.679
+layer 16 all removed: share 92.139%, gate 0.28957, slots 2.679
+layer 17 group 0: 128 members; share 86.719%, gate 0.24080, slots 2.272
+layer 17 all removed: share 86.719%, gate 0.24080, slots 2.272
+layer 18 group 0: 128 members; share 95.264%, gate 0.30641, slots 2.843
+layer 18 all removed: share 95.264%, gate 0.30641, slots 2.843
+layer 19 group 0: 128 members; share 87.109%, gate 0.24607, slots 2.268
+layer 19 all removed: share 87.109%, gate 0.24607, slots 2.268
+layer 20 group 0: 128 members; share 89.941%, gate 0.23682, slots 2.367
+layer 20 all removed: share 89.941%, gate 0.23682, slots 2.367
+layer 21 group 0: 128 members; share 86.426%, gate 0.23497, slots 2.351
+layer 21 all removed: share 86.426%, gate 0.23497, slots 2.351
+layer 22 group 0: 128 members; share 86.572%, gate 0.23893, slots 2.342
+layer 22 all removed: share 86.572%, gate 0.23893, slots 2.342
+layer 23 group 0: 128 members; share 88.525%, gate 0.26460, slots 2.563
+layer 23 all removed: share 88.525%, gate 0.26460, slots 2.563
+layer 24 group 0: 128 members; share 88.037%, gate 0.26494, slots 2.557
+layer 24 all removed: share 88.037%, gate 0.26494, slots 2.557
+layer 25 group 0: 128 members; share 89.111%, gate 0.26789, slots 2.483
+layer 25 all removed: share 89.111%, gate 0.26789, slots 2.483
+layer 26 group 0: 128 members; share 88.867%, gate 0.28829, slots 2.655
+layer 26 all removed: share 88.867%, gate 0.28829, slots 2.655
+layer 27 group 0: 128 members; share 89.453%, gate 0.31040, slots 2.781
+layer 27 all removed: share 89.453%, gate 0.31040, slots 2.781
+layer 28 group 0: 128 members; share 90.186%, gate 0.29711, slots 2.755
+layer 28 all removed: share 90.186%, gate 0.29711, slots 2.755
+layer 29 group 0: 128 members; share 88.721%, gate 0.25224, slots 2.432
+layer 29 all removed: share 88.721%, gate 0.25224, slots 2.432
+layer 30 group 0: 128 members; share 90.186%, gate 0.32948, slots 2.981
+layer 30 all removed: share 90.186%, gate 0.32948, slots 2.981
+layer 31 group 0: 128 members; share 87.598%, gate 0.26836, slots 2.446
+layer 31 all removed: share 87.598%, gate 0.26836, slots 2.446
+layer 32 group 0: 128 members; share 86.914%, gate 0.26937, slots 2.580
+layer 32 all removed: share 86.914%, gate 0.26937, slots 2.580
+layer 33 group 0: 128 members; share 84.912%, gate 0.21144, slots 2.165
+layer 33 all removed: share 84.912%, gate 0.21144, slots 2.165
+layer 34 group 0: 128 members; share 81.836%, gate 0.22749, slots 2.201
+layer 34 all removed: share 81.836%, gate 0.22749, slots 2.201
+layer 35 group 0: 128 members; share 82.910%, gate 0.24292, slots 2.256
+layer 35 all removed: share 82.910%, gate 0.24292, slots 2.256
+layer 36 group 0: 128 members; share 81.494%, gate 0.27533, slots 2.531
+layer 36 all removed: share 81.494%, gate 0.27533, slots 2.531
+layer 37 group 0: 128 members; share 79.688%, gate 0.25622, slots 2.393
+layer 37 all removed: share 79.688%, gate 0.25622, slots 2.393
+layer 38 group 0: 128 members; share 73.389%, gate 0.26052, slots 2.440
+layer 38 all removed: share 73.389%, gate 0.26052, slots 2.440
+layer 39 group 0: 128 members; share 78.223%, gate 0.25619, slots 2.404
+layer 39 all removed: share 78.223%, gate 0.25619, slots 2.404
+
+mean over layers, group 0: share 88.064% (layers 73.389% to 96.875%), gate 0.28741, slots 2.683
+mean over layers, all removed: share 88.064%, gate 0.28741
+
+## redirect B-soup4.r50
+
+layer 0 group 0: 86 members; share 88.428%, gate 0.29355, slots 2.635
+layer 0 group 1: 32 members; share 42.480%, gate 0.09900, slots 0.846
+layer 0 group 2: 9 members; share 17.480%, gate 0.03454, slots 0.301
+layer 0 group 3: 1 members; share 1.660%, gate 0.00156, slots 0.017
+layer 0 all removed: share 95.557%, gate 0.42865, slots 3.798
+layer 1 group 0: 56 members; share 65.918%, gate 0.13587, slots 1.221
+layer 1 group 1: 42 members; share 64.990%, gate 0.16056, slots 1.298
+layer 1 group 2: 25 members; share 47.607%, gate 0.09575, slots 0.832
+layer 1 group 3: 5 members; share 12.549%, gate 0.01439, slots 0.148
+layer 1 all removed: share 96.875%, gate 0.40657, slots 3.499
+layer 2 group 0: 106 members; share 91.650%, gate 0.34190, slots 3.005
+layer 2 group 1: 9 members; share 15.137%, gate 0.02208, slots 0.192
+layer 2 group 2: 4 members; share 13.867%, gate 0.01858, slots 0.149
+layer 2 group 3: 9 members; share 20.557%, gate 0.03285, slots 0.275
+layer 2 all removed: share 93.652%, gate 0.41542, slots 3.621
+layer 3 group 0: 37 members; share 60.693%, gate 0.13332, slots 1.169
+layer 3 group 1: 67 members; share 70.117%, gate 0.16555, slots 1.562
+layer 3 group 2: 14 members; share 33.154%, gate 0.05094, slots 0.428
+layer 3 group 3: 10 members; share 22.754%, gate 0.03185, slots 0.271
+layer 3 all removed: share 92.432%, gate 0.38165, slots 3.430
+layer 4 group 0: 73 members; share 78.418%, gate 0.15157, slots 1.524
+layer 4 group 1: 22 members; share 40.869%, gate 0.06567, slots 0.625
+layer 4 group 2: 31 members; share 45.898%, gate 0.12574, slots 1.065
+layer 4 group 3: 2 members; share 7.031%, gate 0.00761, slots 0.071
+layer 4 all removed: share 93.018%, gate 0.35059, slots 3.285
+layer 5 group 0: 25 members; share 53.174%, gate 0.09700, slots 0.887
+layer 5 group 1: 66 members; share 67.529%, gate 0.13237, slots 1.261
+layer 5 group 2: 13 members; share 14.209%, gate 0.04465, slots 0.386
+layer 5 group 3: 24 members; share 41.113%, gate 0.07496, slots 0.701
+layer 5 all removed: share 91.016%, gate 0.34899, slots 3.235
+layer 6 group 0: 75 members; share 71.875%, gate 0.15777, slots 1.491
+layer 6 group 1: 36 members; share 54.883%, gate 0.12801, slots 1.092
+layer 6 group 2: 12 members; share 13.184%, gate 0.03924, slots 0.330
+layer 6 group 3: 5 members; share 7.666%, gate 0.01183, slots 0.098
+layer 6 all removed: share 86.133%, gate 0.33684, slots 3.010
+layer 7 group 0: 105 members; share 85.010%, gate 0.20832, slots 2.083
+layer 7 group 1: 5 members; share 13.965%, gate 0.01920, slots 0.160
+layer 7 group 2: 16 members; share 19.727%, gate 0.05043, slots 0.451
+layer 7 group 3: 2 members; share 4.492%, gate 0.00563, slots 0.046
+layer 7 all removed: share 89.404%, gate 0.28357, slots 2.740
+layer 8 group 0: 110 members; share 82.422%, gate 0.18999, slots 1.897
+layer 8 group 1: 13 members; share 11.963%, gate 0.04921, slots 0.411
+layer 8 group 2: 2 members; share 4.736%, gate 0.00598, slots 0.050
+layer 8 group 3: 3 members; share 10.693%, gate 0.01275, slots 0.108
+layer 8 all removed: share 88.525%, gate 0.25793, slots 2.467
+layer 9 group 0: 98 members; share 80.127%, gate 0.15442, slots 1.614
+layer 9 group 1: 23 members; share 21.240%, gate 0.07894, slots 0.669
+layer 9 group 2: 6 members; share 11.475%, gate 0.01513, slots 0.135
+layer 9 group 3: 1 members; share 1.367%, gate 0.00131, slots 0.014
+layer 9 all removed: share 89.209%, gate 0.24980, slots 2.432
+layer 10 group 0: 54 members; share 60.107%, gate 0.09207, slots 0.935
+layer 10 group 1: 58 members; share 49.219%, gate 0.12840, slots 1.241
+layer 10 group 2: 14 members; share 15.283%, gate 0.05722, slots 0.491
+layer 10 group 3: 2 members; share 2.295%, gate 0.00181, slots 0.023
+layer 10 all removed: share 85.010%, gate 0.27951, slots 2.690
+layer 11 group 0: 60 members; share 69.727%, gate 0.11979, slots 1.198
+layer 11 group 1: 64 members; share 53.271%, gate 0.15140, slots 1.438
+layer 11 group 2: 2 members; share 5.029%, gate 0.00647, slots 0.052
+layer 11 group 3: 2 members; share 2.441%, gate 0.00276, slots 0.025
+layer 11 all removed: share 87.061%, gate 0.28043, slots 2.713
+layer 12 group 0: 47 members; share 45.508%, gate 0.12410, slots 1.107
+layer 12 group 1: 73 members; share 75.977%, gate 0.15576, slots 1.492
+layer 12 group 2: 2 members; share 3.320%, gate 0.00598, slots 0.034
+layer 12 group 3: 6 members; share 14.258%, gate 0.01978, slots 0.181
+layer 12 all removed: share 87.500%, gate 0.30562, slots 2.813
+layer 13 group 0: 3 members; share 8.838%, gate 0.01038, slots 0.094
+layer 13 group 1: 38 members; share 37.354%, gate 0.09618, slots 0.859
+layer 13 group 2: 85 members; share 79.932%, gate 0.16386, slots 1.584
+layer 13 group 3: 2 members; share 2.490%, gate 0.00293, slots 0.025
+layer 13 all removed: share 88.867%, gate 0.27335, slots 2.562
+layer 14 group 0: 53 members; share 49.658%, gate 0.13487, slots 1.192
+layer 14 group 1: 72 members; share 72.705%, gate 0.13951, slots 1.337
+layer 14 group 2: 1 members; share 2.588%, gate 0.00282, slots 0.026
+layer 14 group 3: 2 members; share 5.127%, gate 0.00574, slots 0.057
+layer 14 all removed: share 90.479%, gate 0.28294, slots 2.613
+layer 15 group 0: 5 members; share 9.375%, gate 0.01088, slots 0.105
+layer 15 group 1: 83 members; share 84.717%, gate 0.18028, slots 1.735
+layer 15 group 2: 39 members; share 37.793%, gate 0.08593, slots 0.796
+layer 15 group 3: 1 members; share 1.172%, gate 0.00106, slots 0.012
+layer 15 all removed: share 93.604%, gate 0.27815, slots 2.649
+layer 16 group 0: 74 members; share 77.148%, gate 0.16097, slots 1.498
+layer 16 group 1: 4 members; share 7.178%, gate 0.00747, slots 0.075
+layer 16 group 2: 47 members; share 48.779%, gate 0.11094, slots 1.015
+layer 16 group 3: 3 members; share 8.838%, gate 0.01019, slots 0.091
+layer 16 all removed: share 92.139%, gate 0.28957, slots 2.679
+layer 17 group 0: 87 members; share 78.369%, gate 0.15300, slots 1.462
+layer 17 group 1: 5 members; share 5.518%, gate 0.00547, slots 0.056
+layer 17 group 2: 34 members; share 40.625%, gate 0.07965, slots 0.724
+layer 17 group 3: 2 members; share 2.881%, gate 0.00268, slots 0.030
+layer 17 all removed: share 86.719%, gate 0.24080, slots 2.272
+layer 18 group 0: 97 members; share 92.041%, gate 0.24425, slots 2.268
+layer 18 group 1: 26 members; share 31.299%, gate 0.05111, slots 0.464
+layer 18 group 2: 3 members; share 8.008%, gate 0.00857, slots 0.084
+layer 18 group 3: 2 members; share 2.686%, gate 0.00247, slots 0.027
+layer 18 all removed: share 95.264%, gate 0.30641, slots 2.843
+layer 19 group 0: 119 members; share 80.811%, gate 0.21408, slots 1.958
+layer 19 group 1: 5 members; share 15.479%, gate 0.02439, slots 0.224
+layer 19 group 2: 3 members; share 5.225%, gate 0.00510, slots 0.064
+layer 19 group 3: 1 members; share 2.148%, gate 0.00250, slots 0.021
+layer 19 all removed: share 87.109%, gate 0.24607, slots 2.268
+layer 20 group 0: 116 members; share 87.012%, gate 0.19269, slots 1.989
+layer 20 group 1: 1 members; share 4.492%, gate 0.00461, slots 0.045
+layer 20 group 2: 7 members; share 11.279%, gate 0.02548, slots 0.194
+layer 20 group 3: 4 members; share 12.305%, gate 0.01403, slots 0.139
+layer 20 all removed: share 89.941%, gate 0.23682, slots 2.367
+layer 21 group 0: 107 members; share 82.959%, gate 0.17465, slots 1.811
+layer 21 group 1: 13 members; share 21.631%, gate 0.03903, slots 0.353
+layer 21 group 2: 3 members; share 5.029%, gate 0.00450, slots 0.055
+layer 21 group 3: 5 members; share 11.328%, gate 0.01679, slots 0.132
+layer 21 all removed: share 86.426%, gate 0.23497, slots 2.351
+layer 22 group 0: 66 members; share 70.947%, gate 0.12091, slots 1.187
+layer 22 group 1: 2 members; share 1.465%, gate 0.00138, slots 0.015
+layer 22 group 2: 57 members; share 46.875%, gate 0.11272, slots 1.094
+layer 22 group 3: 3 members; share 4.639%, gate 0.00392, slots 0.046
+layer 22 all removed: share 86.572%, gate 0.23893, slots 2.342
+layer 23 group 0: 67 members; share 73.779%, gate 0.12805, slots 1.265
+layer 23 group 1: 55 members; share 52.441%, gate 0.11680, slots 1.124
+layer 23 group 2: 2 members; share 2.393%, gate 0.00250, slots 0.024
+layer 23 group 3: 4 members; share 14.062%, gate 0.01725, slots 0.150
+layer 23 all removed: share 88.525%, gate 0.26460, slots 2.563
+layer 24 group 0: 40 members; share 44.336%, gate 0.08930, slots 0.806
+layer 24 group 1: 76 members; share 77.783%, gate 0.15033, slots 1.514
+layer 24 group 2: 10 members; share 16.797%, gate 0.02170, slots 0.196
+layer 24 group 3: 2 members; share 4.102%, gate 0.00361, slots 0.041
+layer 24 all removed: share 88.037%, gate 0.26494, slots 2.557
+layer 25 group 0: 12 members; share 23.828%, gate 0.03649, slots 0.317
+layer 25 group 1: 26 members; share 29.688%, gate 0.05863, slots 0.533
+layer 25 group 2: 87 members; share 79.883%, gate 0.16527, slots 1.558
+layer 25 group 3: 3 members; share 7.471%, gate 0.00750, slots 0.075
+layer 25 all removed: share 89.111%, gate 0.26789, slots 2.483
+layer 26 group 0: 80 members; share 77.686%, gate 0.15944, slots 1.507
+layer 26 group 1: 46 members; share 47.656%, gate 0.12381, slots 1.099
+layer 26 group 2: 1 members; share 1.562%, gate 0.00180, slots 0.016
+layer 26 group 3: 1 members; share 3.369%, gate 0.00324, slots 0.034
+layer 26 all removed: share 88.867%, gate 0.28829, slots 2.655
+layer 27 group 0: 38 members; share 38.916%, gate 0.08706, slots 0.791
+layer 27 group 1: 77 members; share 80.078%, gate 0.18335, slots 1.658
+layer 27 group 2: 9 members; share 18.359%, gate 0.02996, slots 0.241
+layer 27 group 3: 4 members; share 8.740%, gate 0.01003, slots 0.091
+layer 27 all removed: share 89.453%, gate 0.31040, slots 2.781
+layer 28 group 0: 76 members; share 82.080%, gate 0.17369, slots 1.622
+layer 28 group 1: 47 members; share 50.098%, gate 0.11705, slots 1.076
+layer 28 group 2: 1 members; share 2.832%, gate 0.00362, slots 0.028
+layer 28 group 3: 4 members; share 2.930%, gate 0.00275, slots 0.029
+layer 28 all removed: share 90.186%, gate 0.29711, slots 2.755
+layer 29 group 0: 115 members; share 85.352%, gate 0.21842, slots 2.130
+layer 29 group 1: 6 members; share 11.572%, gate 0.01616, slots 0.125
+layer 29 group 2: 2 members; share 4.443%, gate 0.00452, slots 0.045
+layer 29 group 3: 5 members; share 12.500%, gate 0.01314, slots 0.131
+layer 29 all removed: share 88.721%, gate 0.25224, slots 2.432
+layer 30 group 0: 95 members; share 85.156%, gate 0.23734, slots 2.150
+layer 30 group 1: 27 members; share 43.164%, gate 0.08370, slots 0.736
+layer 30 group 2: 3 members; share 3.809%, gate 0.00350, slots 0.039
+layer 30 group 3: 3 members; share 5.469%, gate 0.00493, slots 0.056
+layer 30 all removed: share 90.186%, gate 0.32948, slots 2.981
+layer 31 group 0: 114 members; share 86.084%, gate 0.23881, slots 2.173
+layer 31 group 1: 5 members; share 7.812%, gate 0.01018, slots 0.087
+layer 31 group 2: 8 members; share 13.672%, gate 0.01607, slots 0.155
+layer 31 group 3: 1 members; share 3.076%, gate 0.00330, slots 0.031
+layer 31 all removed: share 87.598%, gate 0.26836, slots 2.446
+layer 32 group 0: 120 members; share 85.840%, gate 0.23529, slots 2.262
+layer 32 group 1: 1 members; share 0.928%, gate 0.00079, slots 0.009
+layer 32 group 2: 4 members; share 17.773%, gate 0.02081, slots 0.194
+layer 32 group 3: 3 members; share 9.814%, gate 0.01248, slots 0.115
+layer 32 all removed: share 86.914%, gate 0.26937, slots 2.580
+layer 33 group 0: 122 members; share 83.594%, gate 0.19686, slots 2.018
+layer 33 group 1: 4 members; share 9.473%, gate 0.01118, slots 0.111
+layer 33 group 2: 1 members; share 3.613%, gate 0.00340, slots 0.036
+layer 33 group 3: 1 members; share 0.000%, gate 0.00000, slots 0.000
+layer 33 all removed: share 84.912%, gate 0.21144, slots 2.165
+layer 34 group 0: 122 members; share 80.225%, gate 0.21491, slots 2.071
+layer 34 group 1: 3 members; share 4.395%, gate 0.00454, slots 0.046
+layer 34 group 2: 2 members; share 6.494%, gate 0.00654, slots 0.065
+layer 34 group 3: 1 members; share 1.807%, gate 0.00150, slots 0.018
+layer 34 all removed: share 81.836%, gate 0.22749, slots 2.201
+layer 35 group 0: 119 members; share 81.055%, gate 0.21706, slots 2.032
+layer 35 group 1: 6 members; share 12.549%, gate 0.02104, slots 0.171
+layer 35 group 2: 1 members; share 0.635%, gate 0.00043, slots 0.006
+layer 35 group 3: 2 members; share 3.906%, gate 0.00440, slots 0.047
+layer 35 all removed: share 82.910%, gate 0.24292, slots 2.256
+layer 36 group 0: 123 members; share 80.859%, gate 0.26029, slots 2.402
+layer 36 group 1: 2 members; share 2.197%, gate 0.00233, slots 0.022
+layer 36 group 2: 2 members; share 5.859%, gate 0.00839, slots 0.065
+layer 36 group 3: 1 members; share 4.150%, gate 0.00432, slots 0.042
+layer 36 all removed: share 81.494%, gate 0.27533, slots 2.531
+layer 37 group 0: 122 members; share 78.809%, gate 0.24781, slots 2.309
+layer 37 group 1: 2 members; share 4.541%, gate 0.00482, slots 0.047
+layer 37 group 2: 1 members; share 1.416%, gate 0.00122, slots 0.014
+layer 37 group 3: 3 members; share 2.197%, gate 0.00237, slots 0.023
+layer 37 all removed: share 79.688%, gate 0.25622, slots 2.393
+layer 38 group 0: 2 members; share 2.100%, gate 0.00206, slots 0.021
+layer 38 group 1: 123 members; share 72.705%, gate 0.24919, slots 2.341
+layer 38 group 2: 2 members; share 6.494%, gate 0.00810, slots 0.068
+layer 38 group 3: 1 members; share 1.074%, gate 0.00118, slots 0.011
+layer 38 all removed: share 73.389%, gate 0.26052, slots 2.440
+layer 39 group 0: 123 members; share 77.783%, gate 0.24779, slots 2.326
+layer 39 group 1: 1 members; share 0.879%, gate 0.00089, slots 0.009
+layer 39 group 2: 2 members; share 3.857%, gate 0.00438, slots 0.039
+layer 39 group 3: 2 members; share 2.930%, gate 0.00313, slots 0.030
+layer 39 all removed: share 78.223%, gate 0.25619, slots 2.404
+
+mean over layers, group 0: share 68.442% (layers 2.100% to 92.041%), gate 0.16518, slots 1.563
+mean over layers, group 1: share 34.286% (layers 0.879% to 84.717%), gate 0.07651, slots 0.704
+mean over layers, group 2: share 18.025% (layers 0.635% to 79.932%), gate 0.03631, slots 0.328
+mean over layers, group 3: share 7.252% (layers 0.000% to 41.113%), gate 0.00941, slots 0.087
+mean over layers, all removed: share 88.064%, gate 0.28741
+
+## redirect B-soup4.r75
+
+layer 0 group 0: 43 members; share 52.881%, gate 0.13110, slots 1.106
+layer 0 group 1: 125 members; share 97.949%, gate 0.47971, slots 4.064
+layer 0 group 2: 23 members; share 30.322%, gate 0.07382, slots 0.611
+layer 0 group 3: 1 members; share 4.492%, gate 0.00500, slots 0.045
+layer 0 all removed: share 99.951%, gate 0.68962, slots 5.827
+layer 1 group 0: 80 members; share 82.861%, gate 0.25671, slots 2.185
+layer 1 group 1: 73 members; share 84.082%, gate 0.25973, slots 2.155
+layer 1 group 2: 28 members; share 52.393%, gate 0.11566, slots 0.971
+layer 1 group 3: 11 members; share 24.072%, gate 0.04335, slots 0.338
+layer 1 all removed: share 100.000%, gate 0.67546, slots 5.648
+layer 2 group 0: 151 members; share 98.145%, gate 0.50065, slots 4.269
+layer 2 group 1: 14 members; share 33.594%, gate 0.05475, slots 0.469
+layer 2 group 2: 13 members; share 33.252%, gate 0.04803, slots 0.417
+layer 2 group 3: 14 members; share 28.711%, gate 0.06294, slots 0.470
+layer 2 all removed: share 99.707%, gate 0.66637, slots 5.624
+layer 3 group 0: 25 members; share 43.018%, gate 0.08777, slots 0.736
+layer 3 group 1: 110 members; share 94.141%, gate 0.32626, slots 2.877
+layer 3 group 2: 50 members; share 73.486%, gate 0.18445, slots 1.535
+layer 3 group 3: 7 members; share 20.459%, gate 0.03019, slots 0.246
+layer 3 all removed: share 99.756%, gate 0.62868, slots 5.394
+layer 4 group 0: 4 members; share 11.816%, gate 0.01226, slots 0.129
+layer 4 group 1: 147 members; share 99.316%, gate 0.44168, slots 3.891
+layer 4 group 2: 8 members; share 26.660%, gate 0.04068, slots 0.330
+layer 4 group 3: 33 members; share 48.584%, gate 0.08926, slots 0.853
+layer 4 all removed: share 99.756%, gate 0.58389, slots 5.202
+layer 5 group 0: 152 members; share 97.461%, gate 0.48326, slots 4.208
+layer 5 group 1: 8 members; share 18.848%, gate 0.02408, slots 0.222
+layer 5 group 2: 14 members; share 16.504%, gate 0.04915, slots 0.430
+layer 5 group 3: 18 members; share 31.738%, gate 0.05662, slots 0.514
+layer 5 all removed: share 99.902%, gate 0.61311, slots 5.374
+layer 6 group 0: 149 members; share 97.656%, gate 0.46244, slots 4.030
+layer 6 group 1: 27 members; share 42.773%, gate 0.09207, slots 0.782
+layer 6 group 2: 4 members; share 8.936%, gate 0.01088, slots 0.099
+layer 6 group 3: 12 members; share 13.184%, gate 0.03924, slots 0.330
+layer 6 all removed: share 99.658%, gate 0.60464, slots 5.240
+layer 7 group 0: 156 members; share 97.217%, gate 0.40791, slots 3.766
+layer 7 group 1: 10 members; share 25.635%, gate 0.03530, slots 0.315
+layer 7 group 2: 6 members; share 15.918%, gate 0.02377, slots 0.186
+layer 7 group 3: 20 members; share 24.658%, gate 0.06140, slots 0.552
+layer 7 all removed: share 99.854%, gate 0.52839, slots 4.819
+layer 8 group 0: 172 members; share 96.631%, gate 0.41905, slots 3.885
+layer 8 group 1: 12 members; share 11.230%, gate 0.04680, slots 0.391
+layer 8 group 2: 5 members; share 16.455%, gate 0.02663, slots 0.233
+layer 8 group 3: 3 members; share 10.693%, gate 0.01275, slots 0.108
+layer 8 all removed: share 99.854%, gate 0.50524, slots 4.617
+layer 9 group 0: 160 members; share 94.189%, gate 0.42643, slots 3.861
+layer 9 group 1: 8 members; share 15.332%, gate 0.02007, slots 0.179
+layer 9 group 2: 23 members; share 21.240%, gate 0.07894, slots 0.669
+layer 9 group 3: 1 members; share 1.367%, gate 0.00131, slots 0.014
+layer 9 all removed: share 99.609%, gate 0.52676, slots 4.722
+layer 10 group 0: 113 members; share 91.895%, gate 0.37726, slots 3.172
+layer 10 group 1: 61 members; share 51.221%, gate 0.13477, slots 1.301
+layer 10 group 2: 14 members; share 15.283%, gate 0.05722, slots 0.491
+layer 10 group 3: 4 members; share 5.029%, gate 0.00457, slots 0.051
+layer 10 all removed: share 100.000%, gate 0.57382, slots 5.016
+layer 11 group 0: 117 members; share 93.750%, gate 0.41473, slots 3.542
+layer 11 group 1: 72 members; share 57.129%, gate 0.17071, slots 1.629
+layer 11 group 2: 1 members; share 1.270%, gate 0.00125, slots 0.013
+layer 11 group 3: 2 members; share 2.441%, gate 0.00276, slots 0.025
+layer 11 all removed: share 99.707%, gate 0.58945, slots 5.208
+layer 12 group 0: 53 members; share 47.559%, gate 0.14283, slots 1.278
+layer 12 group 1: 130 members; share 94.238%, gate 0.40859, slots 3.574
+layer 12 group 2: 4 members; share 7.666%, gate 0.01198, slots 0.086
+layer 12 group 3: 5 members; share 11.377%, gate 0.01444, slots 0.126
+layer 12 all removed: share 99.756%, gate 0.57784, slots 5.064
+layer 13 group 0: 5 members; share 10.547%, gate 0.01445, slots 0.124
+layer 13 group 1: 37 members; share 36.865%, gate 0.09404, slots 0.839
+layer 13 group 2: 148 members; share 96.240%, gate 0.44391, slots 3.869
+layer 13 group 3: 2 members; share 5.225%, gate 0.00613, slots 0.053
+layer 13 all removed: share 99.805%, gate 0.55853, slots 4.884
+layer 14 group 0: 53 members; share 49.658%, gate 0.13487, slots 1.192
+layer 14 group 1: 136 members; share 95.312%, gate 0.40015, slots 3.494
+layer 14 group 2: 1 members; share 2.588%, gate 0.00282, slots 0.026
+layer 14 group 3: 2 members; share 5.127%, gate 0.00574, slots 0.057
+layer 14 all removed: share 99.854%, gate 0.54359, slots 4.770
+layer 15 group 0: 5 members; share 9.375%, gate 0.01088, slots 0.105
+layer 15 group 1: 144 members; share 98.633%, gate 0.42981, slots 3.738
+layer 15 group 2: 42 members; share 39.795%, gate 0.09519, slots 0.857
+layer 15 group 3: 1 members; share 1.172%, gate 0.00106, slots 0.012
+layer 15 all removed: share 99.951%, gate 0.53694, slots 4.712
+layer 16 group 0: 139 members; share 96.973%, gate 0.42359, slots 3.646
+layer 16 group 1: 49 members; share 48.193%, gate 0.11596, slots 1.031
+layer 16 group 2: 1 members; share 5.762%, gate 0.00607, slots 0.058
+layer 16 group 3: 3 members; share 11.572%, gate 0.01307, slots 0.123
+layer 16 all removed: share 99.951%, gate 0.55869, slots 4.857
+layer 17 group 0: 148 members; share 97.998%, gate 0.41660, slots 3.639
+layer 17 group 1: 8 members; share 15.186%, gate 0.01934, slots 0.177
+layer 17 group 2: 30 members; share 36.572%, gate 0.06661, slots 0.615
+layer 17 group 3: 6 members; share 13.525%, gate 0.01728, slots 0.153
+layer 17 all removed: share 99.902%, gate 0.51983, slots 4.583
+layer 18 group 0: 158 members; share 99.561%, gate 0.50217, slots 4.363
+layer 18 group 1: 28 members; share 33.936%, gate 0.05774, slots 0.517
+layer 18 group 2: 3 members; share 8.008%, gate 0.00857, slots 0.084
+layer 18 group 3: 3 members; share 3.320%, gate 0.00312, slots 0.034
+layer 18 all removed: share 99.951%, gate 0.57160, slots 4.998
+layer 19 group 0: 168 members; share 99.609%, gate 0.50246, slots 4.271
+layer 19 group 1: 20 members; share 34.766%, gate 0.06348, slots 0.524
+layer 19 group 2: 3 members; share 5.225%, gate 0.00510, slots 0.064
+layer 19 group 3: 1 members; share 2.148%, gate 0.00250, slots 0.021
+layer 19 all removed: share 99.805%, gate 0.57354, slots 4.881
+layer 20 group 0: 179 members; share 98.584%, gate 0.46140, slots 4.283
+layer 20 group 1: 2 members; share 5.859%, gate 0.00695, slots 0.068
+layer 20 group 2: 7 members; share 11.279%, gate 0.02548, slots 0.194
+layer 20 group 3: 4 members; share 12.305%, gate 0.01403, slots 0.139
+layer 20 all removed: share 99.658%, gate 0.50787, slots 4.683
+layer 21 group 0: 168 members; share 99.072%, gate 0.44301, slots 4.095
+layer 21 group 1: 8 members; share 14.648%, gate 0.02151, slots 0.192
+layer 21 group 2: 10 members; share 16.699%, gate 0.03249, slots 0.275
+layer 21 group 3: 6 members; share 10.205%, gate 0.01074, slots 0.113
+layer 21 all removed: share 99.854%, gate 0.50774, slots 4.675
+layer 22 group 0: 122 members; share 94.678%, gate 0.37700, slots 3.288
+layer 22 group 1: 12 members; share 19.629%, gate 0.02180, slots 0.225
+layer 22 group 2: 54 members; share 46.729%, gate 0.10827, slots 1.044
+layer 22 group 3: 4 members; share 5.664%, gate 0.00552, slots 0.059
+layer 22 all removed: share 99.951%, gate 0.51259, slots 4.616
+layer 23 group 0: 72 members; share 80.273%, gate 0.20450, slots 1.804
+layer 23 group 1: 60 members; share 74.414%, gate 0.22181, slots 1.886
+layer 23 group 2: 57 members; share 52.881%, gate 0.12054, slots 1.154
+layer 23 group 3: 3 members; share 5.420%, gate 0.00575, slots 0.058
+layer 23 all removed: share 99.854%, gate 0.55261, slots 4.902
+layer 24 group 0: 46 members; share 45.996%, gate 0.10231, slots 0.931
+layer 24 group 1: 141 members; share 98.096%, gate 0.45202, slots 3.924
+layer 24 group 2: 3 members; share 3.760%, gate 0.00373, slots 0.039
+layer 24 group 3: 2 members; share 3.662%, gate 0.00454, slots 0.038
+layer 24 all removed: share 99.707%, gate 0.56259, slots 4.932
+layer 25 group 0: 1 members; share 4.639%, gate 0.00432, slots 0.046
+layer 25 group 1: 40 members; share 43.945%, gate 0.10583, slots 0.910
+layer 25 group 2: 148 members; share 97.656%, gate 0.41551, slots 3.619
+layer 25 group 3: 3 members; share 8.057%, gate 0.00904, slots 0.087
+layer 25 all removed: share 99.756%, gate 0.53470, slots 4.662
+layer 26 group 0: 48 members; share 50.146%, gate 0.13234, slots 1.160
+layer 26 group 1: 142 members; share 95.801%, gate 0.39859, slots 3.492
+layer 26 group 2: 1 members; share 1.562%, gate 0.00180, slots 0.016
+layer 26 group 3: 1 members; share 3.369%, gate 0.00324, slots 0.034
+layer 26 all removed: share 99.561%, gate 0.53596, slots 4.701
+layer 27 group 0: 50 members; share 49.707%, gate 0.13071, slots 1.130
+layer 27 group 1: 138 members; share 97.217%, gate 0.43815, slots 3.702
+layer 27 group 2: 2 members; share 3.760%, gate 0.00472, slots 0.042
+layer 27 group 3: 2 members; share 6.396%, gate 0.00726, slots 0.064
+layer 27 all removed: share 99.561%, gate 0.58084, slots 4.938
+layer 28 group 0: 111 members; share 92.188%, gate 0.37852, slots 3.227
+layer 28 group 1: 76 members; share 68.604%, gate 0.21085, slots 1.888
+layer 28 group 2: 3 members; share 6.641%, gate 0.01011, slots 0.069
+layer 28 group 3: 2 members; share 2.881%, gate 0.00268, slots 0.029
+layer 28 all removed: share 99.951%, gate 0.60216, slots 5.212
+layer 29 group 0: 167 members; share 98.926%, gate 0.46151, slots 4.063
+layer 29 group 1: 8 members; share 20.068%, gate 0.02360, slots 0.228
+layer 29 group 2: 11 members; share 22.852%, gate 0.03658, slots 0.288
+layer 29 group 3: 6 members; share 6.104%, gate 0.00623, slots 0.070
+layer 29 all removed: share 99.658%, gate 0.52791, slots 4.649
+layer 30 group 0: 174 members; share 99.951%, gate 0.57368, slots 4.907
+layer 30 group 1: 14 members; share 23.193%, gate 0.03641, slots 0.323
+layer 30 group 2: 2 members; share 1.709%, gate 0.00156, slots 0.017
+layer 30 group 3: 2 members; share 9.082%, gate 0.01125, slots 0.091
+layer 30 all removed: share 100.000%, gate 0.62290, slots 5.338
+layer 31 group 0: 180 members; share 99.756%, gate 0.54057, slots 4.599
+layer 31 group 1: 5 members; share 7.520%, gate 0.00876, slots 0.082
+layer 31 group 2: 5 members; share 12.256%, gate 0.01444, slots 0.131
+layer 31 group 3: 2 members; share 5.176%, gate 0.00578, slots 0.052
+layer 31 all removed: share 99.854%, gate 0.56955, slots 4.863
+layer 32 group 0: 163 members; share 98.340%, gate 0.49127, slots 4.312
+layer 32 group 1: 23 members; share 35.693%, gate 0.06709, slots 0.641
+layer 32 group 2: 5 members; share 12.402%, gate 0.01529, slots 0.142
+layer 32 group 3: 1 members; share 4.688%, gate 0.00509, slots 0.047
+layer 32 all removed: share 100.000%, gate 0.57874, slots 5.141
+layer 33 group 0: 2 members; share 4.834%, gate 0.00561, slots 0.059
+layer 33 group 1: 187 members; share 99.902%, gate 0.51582, slots 4.617
+layer 33 group 2: 1 members; share 3.613%, gate 0.00340, slots 0.036
+layer 33 group 3: 2 members; share 2.588%, gate 0.00285, slots 0.026
+layer 33 all removed: share 99.902%, gate 0.52768, slots 4.738
+layer 34 group 0: 185 members; share 98.779%, gate 0.58243, slots 5.116
+layer 34 group 1: 4 members; share 8.350%, gate 0.00869, slots 0.087
+layer 34 group 2: 2 members; share 2.441%, gate 0.00254, slots 0.024
+layer 34 group 3: 1 members; share 1.807%, gate 0.00150, slots 0.018
+layer 34 all removed: share 99.072%, gate 0.59516, slots 5.246
+layer 35 group 0: 183 members; share 98.828%, gate 0.52123, slots 4.463
+layer 35 group 1: 3 members; share 6.836%, gate 0.00773, slots 0.075
+layer 35 group 2: 5 members; share 12.354%, gate 0.01518, slots 0.134
+layer 35 group 3: 1 members; share 0.635%, gate 0.00043, slots 0.006
+layer 35 all removed: share 98.926%, gate 0.54458, slots 4.678
+layer 36 group 0: 182 members; share 99.707%, gate 0.51917, slots 4.510
+layer 36 group 1: 4 members; share 8.545%, gate 0.01119, slots 0.090
+layer 36 group 2: 3 members; share 6.934%, gate 0.01046, slots 0.084
+layer 36 group 3: 3 members; share 7.275%, gate 0.01009, slots 0.088
+layer 36 all removed: share 99.707%, gate 0.55092, slots 4.772
+layer 37 group 0: 188 members; share 99.561%, gate 0.52176, slots 4.594
+layer 37 group 1: 1 members; share 7.861%, gate 0.00997, slots 0.079
+layer 37 group 2: 2 members; share 3.564%, gate 0.00427, slots 0.036
+layer 37 group 3: 1 members; share 8.252%, gate 0.01016, slots 0.083
+layer 37 all removed: share 99.902%, gate 0.54616, slots 4.791
+layer 38 group 0: 188 members; share 99.365%, gate 0.50927, slots 4.574
+layer 38 group 1: 2 members; share 7.910%, gate 0.01095, slots 0.089
+layer 38 group 2: 1 members; share 1.074%, gate 0.00118, slots 0.011
+layer 38 group 3: 1 members; share 4.004%, gate 0.00463, slots 0.040
+layer 38 all removed: share 99.512%, gate 0.52603, slots 4.714
+layer 39 group 0: 185 members; share 99.756%, gate 0.57114, slots 5.047
+layer 39 group 1: 2 members; share 4.102%, gate 0.00443, slots 0.042
+layer 39 group 2: 3 members; share 4.492%, gate 0.00528, slots 0.047
+layer 39 group 3: 2 members; share 2.930%, gate 0.00313, slots 0.030
+layer 39 all removed: share 99.805%, gate 0.58398, slots 5.167
+
+mean over layers, group 0: share 77.047% (layers 4.639% to 99.951%), gate 0.34148, slots 2.993
+mean over layers, group 1: share 45.914% (layers 4.102% to 99.902%), gate 0.15643, slots 1.370
+mean over layers, group 2: share 20.956% (layers 1.074% to 97.656%), gate 0.05459, slots 0.476
+mean over layers, group 3: share 9.485% (layers 0.635% to 48.584%), gate 0.01492, slots 0.132
+mean over layers, all removed: share 99.773%, gate 0.56742

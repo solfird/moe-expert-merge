@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\caption{The four task families: items per family and how an answer is scored. All items are design items. The last column is the score of an answer that uses no model: an empty answer for math, code and short QA, and, for classification, the most common label among the items the protocol set aside for validation (World), given to every design item.}\label{tab:tasks}
+\small
+\begin{tabular}{@{}lrp{0.45\linewidth}r@{}}
+\toprule
+Family & Items & Scoring & No-model baseline \\
+\midrule
+Grade-school math problems & 100 & exact final answer & 0 \\
+Python tasks & 50 & the code runs against tests in a sandbox & 0 \\
+Short-answer questions & 50 & exact match & 0 \\
+Classification items & 50 & accuracy & 11 \\
+All four & 250 &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

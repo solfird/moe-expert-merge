@@ -1,0 +1,205 @@
+{
+  "layers": {
+    "0": {
+      "peak_rss_bytes": 8070234112,
+      "rss_bytes": 8070250496,
+      "seconds": 5.194
+    },
+    "1": {
+      "peak_rss_bytes": 8137392128,
+      "rss_bytes": 8070414336,
+      "seconds": 6.132
+    },
+    "10": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996342272,
+      "seconds": 5.828
+    },
+    "11": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996342272,
+      "seconds": 6.103
+    },
+    "12": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996375040,
+      "seconds": 6.508
+    },
+    "13": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996440576,
+      "seconds": 6.312
+    },
+    "14": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996456960,
+      "seconds": 5.78
+    },
+    "15": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996489728,
+      "seconds": 5.981
+    },
+    "16": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998619648,
+      "seconds": 6.102
+    },
+    "17": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998668800,
+      "seconds": 6.095
+    },
+    "18": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998783488,
+      "seconds": 5.858
+    },
+    "19": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998783488,
+      "seconds": 5.797
+    },
+    "2": {
+      "peak_rss_bytes": 8137555968,
+      "rss_bytes": 8070430720,
+      "seconds": 5.954
+    },
+    "20": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998783488,
+      "seconds": 6.147
+    },
+    "21": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998799872,
+      "seconds": 5.977
+    },
+    "22": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 5.746
+    },
+    "23": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 5.943
+    },
+    "24": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 6.019
+    },
+    "25": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 6.122
+    },
+    "26": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 5.892
+    },
+    "27": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 6.451
+    },
+    "28": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998832640,
+      "seconds": 5.93
+    },
+    "29": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998865408,
+      "seconds": 5.851
+    },
+    "3": {
+      "peak_rss_bytes": 8137572352,
+      "rss_bytes": 8070447104,
+      "seconds": 5.99
+    },
+    "30": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998865408,
+      "seconds": 5.828
+    },
+    "31": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998865408,
+      "seconds": 6.597
+    },
+    "32": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998881792,
+      "seconds": 6.125
+    },
+    "33": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998914560,
+      "seconds": 6.304
+    },
+    "34": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998914560,
+      "seconds": 6.053
+    },
+    "35": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998914560,
+      "seconds": 6.021
+    },
+    "36": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998914560,
+      "seconds": 5.863
+    },
+    "37": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998947328,
+      "seconds": 6.315
+    },
+    "38": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998947328,
+      "seconds": 6.085
+    },
+    "39": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7998947328,
+      "seconds": 6.594
+    },
+    "4": {
+      "peak_rss_bytes": 8137588736,
+      "rss_bytes": 8072544256,
+      "seconds": 6.087
+    },
+    "5": {
+      "peak_rss_bytes": 8139685888,
+      "rss_bytes": 8072577024,
+      "seconds": 6.249
+    },
+    "6": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7995965440,
+      "seconds": 6.439
+    },
+    "7": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996211200,
+      "seconds": 6.321
+    },
+    "8": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996276736,
+      "seconds": 6.049
+    },
+    "9": {
+      "peak_rss_bytes": 8139718656,
+      "rss_bytes": 7996325888,
+      "seconds": 5.982
+    }
+  },
+  "note": "not deterministic: wall time and peak resident memory of one run on one machine; not part of the result"
+}

@@ -1,0 +1,144 @@
+{
+  "runs": [
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 1,
+      "recomputed_correct": 30,
+      "run": "nemotron/design/B-soup1/r50/D1",
+      "sandbox_calls": 49,
+      "statuses": {
+        "exec_error": 15,
+        "failed": 3,
+        "killed": 1,
+        "passed": 30
+      },
+      "stored_correct": 30
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 10,
+      "run": "nemotron/design/B-soup1/r75/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 27,
+        "failed": 11,
+        "killed": 2,
+        "passed": 10
+      },
+      "stored_correct": 10
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 28,
+      "run": "nemotron/design/B-soup4-align/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 10,
+        "failed": 11,
+        "killed": 1,
+        "passed": 28
+      },
+      "stored_correct": 28
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 11,
+      "run": "nemotron/design/B-soup4-align/r75/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 25,
+        "failed": 13,
+        "killed": 1,
+        "passed": 11
+      },
+      "stored_correct": 11
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 1,
+      "recomputed_correct": 29,
+      "run": "nemotron/design/B-zero/r50/D1",
+      "sandbox_calls": 49,
+      "statuses": {
+        "exec_error": 14,
+        "failed": 5,
+        "killed": 1,
+        "passed": 29
+      },
+      "stored_correct": 29
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 11,
+      "run": "nemotron/design/B-zero/r75/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 26,
+        "failed": 11,
+        "killed": 2,
+        "passed": 11
+      },
+      "stored_correct": 11
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 40,
+      "run": "nemotron/design/Full/r0/D0",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 5,
+        "failed": 5,
+        "passed": 40
+      },
+      "stored_correct": 40
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 27,
+      "run": "nemotron/design/P-REAP/r50/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 9,
+        "failed": 13,
+        "killed": 1,
+        "passed": 27
+      },
+      "stored_correct": 27
+    },
+    {
+      "code_records": 50,
+      "mismatches": [],
+      "not_sent": 0,
+      "recomputed_correct": 9,
+      "run": "nemotron/design/P-REAP/r75/D1",
+      "sandbox_calls": 50,
+      "statuses": {
+        "exec_error": 28,
+        "failed": 13,
+        "passed": 9
+      },
+      "stored_correct": 9
+    }
+  ],
+  "tool": "expert_soup.feas_models_rescore",
+  "totals": {
+    "code_records": 450,
+    "mismatches": 0,
+    "runs": 9,
+    "sandbox_calls": 448
+  }
+}

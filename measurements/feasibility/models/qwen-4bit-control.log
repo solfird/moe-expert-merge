@@ -1,0 +1,59 @@
+control, layer 0: 7.4 s
+control, layer 1: 7.3 s
+control, layer 2: 7.2 s
+control, layer 3: 7.3 s
+control, layer 4: 7.5 s
+control, layer 5: 7.2 s
+control, layer 6: 7.3 s
+control, layer 7: 7.2 s
+control, layer 8: 7.4 s
+control, layer 9: 7.5 s
+control, layer 10: 7.4 s
+control, layer 11: 7.5 s
+control, layer 12: 7.3 s
+control, layer 13: 7.9 s
+control, layer 14: 7.5 s
+control, layer 15: 7.4 s
+control, layer 16: 7.5 s
+control, layer 17: 7.5 s
+control, layer 18: 7.5 s
+control, layer 19: 7.3 s
+control, layer 20: 7.4 s
+control, layer 21: 7.4 s
+control, layer 22: 7.6 s
+control, layer 23: 7.3 s
+control, layer 24: 7.4 s
+control, layer 25: 7.7 s
+control, layer 26: 7.5 s
+control, layer 27: 7.3 s
+control, layer 28: 7.4 s
+control, layer 29: 7.7 s
+control, layer 30: 7.7 s
+control, layer 31: 7.9 s
+control, layer 32: 7.7 s
+control, layer 33: 8.0 s
+control, layer 34: 8.4 s
+control, layer 35: 7.6 s
+control, layer 36: 7.9 s
+control, layer 37: 7.7 s
+control, layer 38: 7.7 s
+control, layer 39: 8.2 s
+feasibility/models: qwen-4bit-control written
+      306,61 real       729,51 user       117,45 sys
+         13887160320  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             5690925  page reclaims
+               34444  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                1564  voluntary context switches
+             9160687  involuntary context switches
+           138995048  instructions retired
+            53090611  cycles elapsed
+            10994168  peak memory footprint

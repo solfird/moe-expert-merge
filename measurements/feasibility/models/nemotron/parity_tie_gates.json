@@ -1,0 +1,144 @@
+{
+  "check": "diagnostic next to I6 (A0.28): selections that differ at an exact tie, no pass rule",
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "inputs": {
+    "calibration_meta_sha256": "ee62d30ae8f7723c0979bc8184b7c04c75d5a0e93d407b0d54c7cae6b1bbabab",
+    "model": {
+      "config_sha256": "2d4bdc543efd8ccd68fccbf1231b1d1216ab2a0482229ea5638d448127973b27",
+      "files": {
+        "model-00001-of-00004.safetensors": 5118631442,
+        "model-00002-of-00004.safetensors": 5291568433,
+        "model-00003-of-00004.safetensors": 5291568429,
+        "model-00004-of-00004.safetensors": 2073657055
+      },
+      "index_sha256": "4c12ae32746441ec65e94d8cf312462ac10ab0d3c80513bba3d1c1ca3f2ed9ca",
+      "revision": "55ac8c89261109b36c04371cd3f479a4594208c8"
+    }
+  },
+  "layers": [
+    {
+      "exact_tie_tokens": 0,
+      "layer": 1,
+      "mismatch_tokens": 0,
+      "mismatches": [],
+      "mismatches_not_at_an_exact_tie": 0,
+      "tokens": 2048
+    },
+    {
+      "exact_tie_tokens": 1,
+      "layer": 27,
+      "mismatch_tokens": 1,
+      "mismatches": [
+        {
+          "common_gate_difference": 0.0035556554794311523,
+          "exact_tie": true,
+          "module_gates": {
+            "2": 0.34292662143707275,
+            "31": 0.5595556497573853,
+            "33": 0.32397839426994324,
+            "40": 0.2968154847621918,
+            "53": 0.5259243249893188,
+            "90": 0.4507996141910553
+          },
+          "module_selects": [
+            2,
+            31,
+            33,
+            40,
+            53,
+            90
+          ],
+          "ranking_values": [
+            36.14079284667969,
+            36.14079284667969
+          ],
+          "reference_gates": {
+            "124": 0.31081610918045044,
+            "2": 0.3407473564147949,
+            "31": 0.5559999942779541,
+            "33": 0.32191967964172363,
+            "53": 0.5225821733474731,
+            "90": 0.4479348659515381
+          },
+          "reference_selects": [
+            2,
+            31,
+            33,
+            53,
+            90,
+            124
+          ],
+          "tied_experts": [
+            40,
+            124
+          ],
+          "token": 1597
+        }
+      ],
+      "mismatches_not_at_an_exact_tie": 0,
+      "tokens": 2048
+    },
+    {
+      "exact_tie_tokens": 2,
+      "layer": 51,
+      "mismatch_tokens": 1,
+      "mismatches": [
+        {
+          "common_gate_difference": 0.009598374366760254,
+          "exact_tie": true,
+          "module_gates": {
+            "1": 0.4979957938194275,
+            "109": 0.6161201596260071,
+            "35": 0.2100101262331009,
+            "58": 0.3019227981567383,
+            "62": 0.41874322295188904,
+            "74": 0.45520779490470886
+          },
+          "module_selects": [
+            1,
+            35,
+            58,
+            62,
+            74,
+            109
+          ],
+          "ranking_values": [
+            37.379730224609375,
+            37.379730224609375
+          ],
+          "reference_gates": {
+            "1": 0.5057540535926819,
+            "109": 0.6257185339927673,
+            "58": 0.3066263496875763,
+            "62": 0.42526668310165405,
+            "64": 0.17433500289916992,
+            "74": 0.46229928731918335
+          },
+          "reference_selects": [
+            1,
+            58,
+            62,
+            64,
+            74,
+            109
+          ],
+          "tied_experts": [
+            35,
+            64
+          ],
+          "token": 1989
+        }
+      ],
+      "mismatches_not_at_an_exact_tie": 0,
+      "tokens": 2048
+    }
+  ],
+  "model": "nemotron",
+  "top_k": 6
+}

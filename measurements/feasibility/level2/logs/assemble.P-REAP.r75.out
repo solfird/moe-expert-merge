@@ -1,0 +1,2 @@
+will write 5899870336 bytes (5.49 GiB) to models/P-REAP-r75-D1
+models/P-REAP-r75-D1: arm P-REAP, 64 experts, 5.49 GiB in 2 files; 30720 kept tensors checked against the vendor; peak MLX 5.11 GiB, peak resident 3.82 GiB

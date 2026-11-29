@@ -1,0 +1,49 @@
+shared, layer 0: 10.0 s
+shared, layer 1: 9.8 s
+shared, layer 2: 9.8 s
+shared, layer 3: 9.9 s
+shared, layer 4: 9.6 s
+shared, layer 5: 9.5 s
+shared, layer 6: 9.5 s
+shared, layer 7: 9.5 s
+shared, layer 8: 9.6 s
+shared, layer 9: 9.6 s
+shared, layer 10: 9.6 s
+shared, layer 11: 9.7 s
+shared, layer 12: 9.7 s
+shared, layer 13: 9.7 s
+shared, layer 14: 9.6 s
+shared, layer 15: 9.7 s
+shared, layer 16: 10.0 s
+shared, layer 17: 9.9 s
+shared, layer 18: 10.1 s
+shared, layer 19: 9.9 s
+shared, layer 20: 9.8 s
+shared, layer 21: 10.0 s
+shared, layer 22: 10.2 s
+shared, layer 23: 10.3 s
+shared, layer 24: 10.8 s
+shared, layer 25: 10.4 s
+shared, layer 26: 10.3 s
+shared, layer 27: 10.1 s
+shared, layer 28: 10.0 s
+shared, layer 29: 10.0 s
+feasibility/models/gemma4: shared written
+      300,15 real       622,12 user       311,07 sys
+         13558300672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            57639746  page reclaims
+               25709  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                 745  voluntary context switches
+            15535184  involuntary context switches
+           139918151  instructions retired
+            51667185  cycles elapsed
+            10928632  peak memory footprint

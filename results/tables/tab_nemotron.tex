@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\caption{Nemotron 3.5 Lightning 30B A3B, correct items per task, one build per arm, 250 design items. Answering nothing at all scores as in Table~\ref{tab:tasks}. $\blacktriangle$: at least 8 points above answer nothing on the same task, at the same share removed; $\blacktriangledown$: at least 8 points below; no mark: within 8 points. Each arm was built once per draw on the design items. The 8 points are a rule of the protocol, not a confidence interval.}\label{tab:nemotron}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Removed & Arm & \begin{tabular}[b]{@{}r@{}}math\\(of 100)\end{tabular} & \begin{tabular}[b]{@{}r@{}}code\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}short QA\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}classification\\(of 50)\end{tabular} \\
+\midrule
+50\% & Full model & 99 & 40 & 43 & 38 \\
+50\% & Standard pruning & 91 & 27 & 39 & 39 \\
+50\% & Answer nothing & 87 & 29 & 36 & 40 \\
+50\% & One soup & 86 & 30 & 36 & 40 \\
+50\% & Four aligned soups & 92 & 28 & 37 & 39 \\
+75\% & Full model & 99 & 40 & 43 & 38 \\
+75\% & Standard pruning & 64 & 9 & \ab{28} & 27 \\
+75\% & Answer nothing & 59 & 11 & 24 & 24 \\
+75\% & One soup & 58 & 10 & 24 & 24 \\
+75\% & Four aligned soups & 66 & 11 & 27 & 26 \\
+\bottomrule
+\end{tabular}
+\end{table}

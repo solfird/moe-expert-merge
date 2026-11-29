@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering
+\caption{Qwen3.5-35B-A3B, correct items per task, one build per arm, 250 design items. Answering nothing at all scores as in Table~\ref{tab:tasks}. $\blacktriangle$: at least 8 points above answer nothing on the same task, at the same share removed; $\blacktriangledown$: at least 8 points below; no mark: within 8 points. Each arm was built once per draw on the design items. The 8 points are a rule of the protocol, not a confidence interval.}\label{tab:qwen}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Removed & Arm & \begin{tabular}[b]{@{}r@{}}math\\(of 100)\end{tabular} & \begin{tabular}[b]{@{}r@{}}code\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}short QA\\(of 50)\end{tabular} & \begin{tabular}[b]{@{}r@{}}classification\\(of 50)\end{tabular} \\
+\midrule
+50\% & Full model & 98 & 41 & 37 & 41 \\
+50\% & Standard pruning & 97 & 39 & 32 & 40 \\
+50\% & Answer nothing & 97 & 40 & 34 & 42 \\
+50\% & One soup & 96 & 39 & 35 & 43 \\
+50\% & Four soups & 95 & 40 & 32 & 41 \\
+50\% & Four aligned soups & 95 & 40 & 33 & 41 \\
+50\% & TIES & \ub{0} & \ub{0} & \ub{0} & \ub{0} \\
+75\% & Full model & 98 & 41 & 37 & 41 \\
+75\% & Standard pruning & 94 & 30 & 28 & \ab{40} \\
+75\% & Answer nothing & 91 & 30 & 26 & 31 \\
+75\% & One soup & not run & not run & not run & not run \\
+75\% & Four soups & 92 & 27 & 26 & 31 \\
+75\% & Four aligned soups & 93 & 27 & 26 & 33 \\
+75\% & TIES & \ub{2} & \ub{0} & \ub{0} & \ub{0} \\
+\bottomrule
+\end{tabular}
+\end{table}

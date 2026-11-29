@@ -1,0 +1,22 @@
+parity layer 0: within True
+parity layer 15: within True
+parity layer 29: within True
+PASS I6 gemma4: 3 layers [0, 15, 29]: same experts selected on every token, largest differences within 1e-05 of the largest magnitude
+        5,84 real         5,14 user         3,70 sys
+          8405860352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              999333  page reclaims
+                   7  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                 180  voluntary context switches
+              100519  involuntary context switches
+           137756602  instructions retired
+            53336036  cycles elapsed
+            10977784  peak memory footprint

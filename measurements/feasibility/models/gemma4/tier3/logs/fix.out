@@ -1,0 +1,92 @@
+Using the latest cached version of the dataset since fancyzhx/ag_news couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at <tmp>/scratchpad/hf/datasets/fancyzhx___ag_news/default/0.0.0/eb185aade064a813bc0b7f42de02595523103ca4 (last modified on Thu Nov 19 13:21:45 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <tmp>/scratchpad/hf/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Thu Nov 19 12:44:38 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <tmp>/scratchpad/hf/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Thu Nov 19 12:44:38 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <tmp>/scratchpad/hf/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Thu Nov 19 12:44:38 2026).
+Using the latest cached version of the dataset since google-research-datasets/mbpp couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'full' at <tmp>/scratchpad/hf/datasets/google-research-datasets___mbpp/full/0.0.0/4bb6404fdc6cacfda99d4ac4205087b89d32030c (last modified on Thu Nov 19 12:44:38 2026).
+Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at <tmp>/scratchpad/hf/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Thu Nov 19 13:21:33 2026).
+Using the latest cached version of the dataset since rajpurkar/squad couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at <tmp>/scratchpad/hf/datasets/rajpurkar___squad/plain_text/0.0.0/7b6d24c440a36b6815f21b70d25016731768db1f (last modified on Thu Nov 19 13:21:40 2026).
+4000 records checked, 0 summary scores filled from the verdicts, 21 mismatches found, 21 fixed
+cut or repeated answers, B-soup1 r50 D1 classification: 10, of which scored as correct: 0
+cut or repeated answers, B-soup1 r50 D1 code: 41, of which scored as correct: 17
+cut or repeated answers, B-soup1 r50 D1 math: 4, of which scored as correct: 0
+cut or repeated answers, B-soup1 r50 D1 short_qa: 39, of which scored as correct: 0
+cut or repeated answers, B-soup1 r75 D1 classification: 49, of which scored as correct: 2
+cut or repeated answers, B-soup1 r75 D1 code: 50, of which scored as correct: 0
+cut or repeated answers, B-soup1 r75 D1 math: 100, of which scored as correct: 1
+cut or repeated answers, B-soup1 r75 D1 short_qa: 49, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r50 D1 code: 26, of which scored as correct: 5
+cut or repeated answers, B-soup4-align r50 D1 math: 1, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r50 D1 short_qa: 6, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r50 D2 code: 20, of which scored as correct: 2
+cut or repeated answers, B-soup4-align r50 D2 short_qa: 10, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r75 D1 classification: 30, of which scored as correct: 7
+cut or repeated answers, B-soup4-align r75 D1 code: 50, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r75 D1 math: 90, of which scored as correct: 8
+cut or repeated answers, B-soup4-align r75 D1 short_qa: 43, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r75 D2 classification: 49, of which scored as correct: 1
+cut or repeated answers, B-soup4-align r75 D2 code: 50, of which scored as correct: 0
+cut or repeated answers, B-soup4-align r75 D2 math: 92, of which scored as correct: 8
+cut or repeated answers, B-soup4-align r75 D2 short_qa: 43, of which scored as correct: 0
+cut or repeated answers, B-zero r50 D1 classification: 1, of which scored as correct: 0
+cut or repeated answers, B-zero r50 D1 code: 44, of which scored as correct: 17
+cut or repeated answers, B-zero r50 D1 math: 6, of which scored as correct: 3
+cut or repeated answers, B-zero r50 D1 short_qa: 38, of which scored as correct: 0
+cut or repeated answers, B-zero r50 D2 classification: 1, of which scored as correct: 0
+cut or repeated answers, B-zero r50 D2 code: 38, of which scored as correct: 15
+cut or repeated answers, B-zero r50 D2 math: 1, of which scored as correct: 0
+cut or repeated answers, B-zero r50 D2 short_qa: 34, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D1 classification: 48, of which scored as correct: 2
+cut or repeated answers, B-zero r75 D1 code: 46, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D1 math: 85, of which scored as correct: 1
+cut or repeated answers, B-zero r75 D1 short_qa: 49, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D2 classification: 50, of which scored as correct: 2
+cut or repeated answers, B-zero r75 D2 code: 50, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D2 math: 92, of which scored as correct: 0
+cut or repeated answers, B-zero r75 D2 short_qa: 50, of which scored as correct: 0
+cut or repeated answers, Full r0 D0 code: 4, of which scored as correct: 2
+cut or repeated answers, Full r0 D0 short_qa: 1, of which scored as correct: 0
+cut or repeated answers, P-REAP r50 D1 code: 20, of which scored as correct: 2
+cut or repeated answers, P-REAP r50 D1 math: 2, of which scored as correct: 0
+cut or repeated answers, P-REAP r50 D1 short_qa: 3, of which scored as correct: 0
+cut or repeated answers, P-REAP r75 D1 classification: 35, of which scored as correct: 4
+cut or repeated answers, P-REAP r75 D1 code: 50, of which scored as correct: 0
+cut or repeated answers, P-REAP r75 D1 math: 39, of which scored as correct: 1
+cut or repeated answers, P-REAP r75 D1 short_qa: 27, of which scored as correct: 0
+cut or repeated answers, S1-avg r50 D1 code: 28, of which scored as correct: 9
+cut or repeated answers, S1-avg r50 D1 math: 3, of which scored as correct: 0
+cut or repeated answers, S1-avg r50 D1 short_qa: 8, of which scored as correct: 0
+cut or repeated answers, S1-rep r50 D1 classification: 50, of which scored as correct: 0
+cut or repeated answers, S1-rep r50 D1 code: 50, of which scored as correct: 0
+cut or repeated answers, S1-rep r50 D1 math: 100, of which scored as correct: 1
+cut or repeated answers, S1-rep r50 D1 short_qa: 50, of which scored as correct: 0
+cut or repeated answers, S1-zero r50 D1 code: 27, of which scored as correct: 5
+cut or repeated answers, S1-zero r50 D1 math: 4, of which scored as correct: 0
+cut or repeated answers, S1-zero r50 D1 short_qa: 9, of which scored as correct: 0
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 12: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 16: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 27: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 28: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 30: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 46: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 47: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 53: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 54: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 62: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 66: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 68: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 71: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 74: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 75: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 79: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 81: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 89: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 92: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 96: stored score 0 {}, recomputed 1 {}
+mismatch: design/P-REAP/r50/D1/records.code.jsonl item 97: stored score 0 {}, recomputed 1 {}

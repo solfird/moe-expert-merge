@@ -1,0 +1,22 @@
+layer 0 checked
+layer 9 checked
+NOTE layer 27 centered: 1 probe tokens have ranking values within 1e-05 at place 8
+layer 27 checked
+       39,56 real        44,63 user         3,01 sys
+         13346996224  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              915202  page reclaims
+              298290  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  76  voluntary context switches
+              303277  involuntary context switches
+        564468601357  instructions retired
+        167882993661  cycles elapsed
+         12260583288  peak memory footprint

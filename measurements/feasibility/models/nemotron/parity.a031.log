@@ -1,0 +1,22 @@
+parity layer 1: within True
+parity layer 27: within True
+parity layer 51: within True
+PASS I6 nemotron: 3 layers [1, 27, 51]: same experts selected on every token except 2 tokens where the sets differ only at an exact tie (3 tokens have an exact tie at place k), largest differences within 1e-05 of the largest magnitude
+        7,27 real         5,98 user         4,35 sys
+         13642121216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1624880  page reclaims
+                   6  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                  76  voluntary context switches
+               72771  involuntary context switches
+           158406266  instructions retired
+            65438787  cycles elapsed
+            11026936  peak memory footprint

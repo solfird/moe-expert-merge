@@ -1,0 +1,137 @@
+{
+  "check": "I6 (A0.28), tie rule of A0.31",
+  "choices": [
+    "calibration token limit 256, the value of Level 1 (A0.20); A0.28 says 'the same 96 prompts ... greedy completion' and gives no limit",
+    "the chat template options are those of the harness (`soup_eval.prompts.CHAT_OPTIONS`, thinking off); A0.28 says 'the model's own chat template'",
+    "the probe of Gemma 4 stores the residual that enters the router (`h`); the input of the experts is computed from it with the norm weight of the layer; the probe of Nemotron stores the state that the mixer reads",
+    "the gates of the shares of Tier 2 (b) are the gates the model applies (for Gemma 4 the softmax times `per_expert_scale`, for Nemotron the normalized sigmoid scores times the scaling factor); the shares are ratios",
+    "Tier 2 (b) is reported on all calibration tokens (statistics of the run) and on the probe tokens",
+    "Tier 1 reports the raw weights only: A0.28 names four measures and no alignment",
+    "the parity check uses the first 64 probe tokens for the slow reference and all 2,048 probe tokens for the fast routing, on the first, the middle and the last MoE layer, with the tolerance of A0.19 (1e-5 of the largest magnitude)",
+    "calibration snapshots are written every 8 prompts (it changes no result)",
+    "the tie rule of I6 (A0.30, corrected by A0.31) reads the ranking values of the float32 reference gate (`adapter.route`); the gates and the layer output are compared on the tokens where the two selected sets are equal, the shared branch on every token",
+    "A0.29 is applied to (c): a group of removed experts none of whose members a calibration token selected gets no new row, is reported as \"no row: members never selected\", counts as a new-row share of 0, and keeps the share of its members in the full model; the groups, layers and experts concerned and the experts never selected per layer are reported, at the one rate of (c), 50%, and the never-selected experts the REAP set removes at each rate"
+  ],
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.2.0"
+  },
+  "inputs": {
+    "calibration_meta_sha256": "ee62d30ae8f7723c0979bc8184b7c04c75d5a0e93d407b0d54c7cae6b1bbabab",
+    "model": {
+      "config_sha256": "2d4bdc543efd8ccd68fccbf1231b1d1216ab2a0482229ea5638d448127973b27",
+      "files": {
+        "model-00001-of-00004.safetensors": 5118631442,
+        "model-00002-of-00004.safetensors": 5291568433,
+        "model-00003-of-00004.safetensors": 5291568429,
+        "model-00004-of-00004.safetensors": 2073657055
+      },
+      "index_sha256": "4c12ae32746441ec65e94d8cf312462ac10ab0d3c80513bba3d1c1ca3f2ed9ca",
+      "revision": "55ac8c89261109b36c04371cd3f479a4594208c8"
+    }
+  },
+  "model": "nemotron",
+  "passed": true,
+  "rows": [
+    {
+      "exact_tie_tokens_fast": 0,
+      "exact_tie_tokens_slow": 0,
+      "fast_tokens": 2048,
+      "layer": 1,
+      "limit": {
+        "expert_outputs": 4.882153272628784e-06,
+        "fast_gates": 1.5411716699600223e-05,
+        "gates": 9.373576641082765e-06,
+        "output": 8.719268441200257e-06,
+        "routed": 3.650748729705811e-06,
+        "shared": 5.068519711494446e-06
+      },
+      "max_abs_diff": {
+        "expert_outputs": 3.725290298461914e-07,
+        "fast_gates": 8.940696716308594e-07,
+        "gates": 1.1920928955078125e-07,
+        "output": 3.501772880554199e-07,
+        "routed": 3.129243850708008e-07,
+        "shared": 3.4086406230926514e-07
+      },
+      "mismatches_not_at_tie_fast": 0,
+      "mismatches_not_at_tie_slow": 0,
+      "selection_mismatches_fast": 0,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "smallest_gap_at_kth_place": 3.814697265625e-06,
+      "tie_mismatches_fast": 0,
+      "tie_mismatches_slow": 0,
+      "within": true
+    },
+    {
+      "exact_tie_tokens_fast": 1,
+      "exact_tie_tokens_slow": 0,
+      "fast_tokens": 2048,
+      "layer": 27,
+      "limit": {
+        "expert_outputs": 8.881966590881349e-05,
+        "fast_gates": 1.4940232038497926e-05,
+        "gates": 1.3215773105621338e-05,
+        "output": 0.00044051292419433597,
+        "routed": 0.0001094413185119629,
+        "shared": 0.00039556350708007816
+      },
+      "max_abs_diff": {
+        "expert_outputs": 5.7220458984375e-06,
+        "fast_gates": 2.1457672119140625e-06,
+        "gates": 1.7881393432617188e-07,
+        "output": 2.288818359375e-05,
+        "routed": 3.814697265625e-06,
+        "shared": 2.288818359375e-05
+      },
+      "mismatches_not_at_tie_fast": 0,
+      "mismatches_not_at_tie_slow": 0,
+      "selection_mismatches_fast": 1,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "smallest_gap_at_kth_place": 0.0,
+      "tie_mismatches_fast": 1,
+      "tie_mismatches_slow": 0,
+      "within": true
+    },
+    {
+      "exact_tie_tokens_fast": 2,
+      "exact_tie_tokens_slow": 0,
+      "fast_tokens": 2048,
+      "layer": 51,
+      "limit": {
+        "expert_outputs": 0.000891964569091797,
+        "fast_gates": 1.8639228343963623e-05,
+        "gates": 1.4948787689208986e-05,
+        "output": 0.003058996276855469,
+        "routed": 0.0004806426620483399,
+        "shared": 0.0030124832153320315
+      },
+      "max_abs_diff": {
+        "expert_outputs": 2.86102294921875e-05,
+        "fast_gates": 6.556510925292969e-07,
+        "gates": 1.7881393432617188e-07,
+        "output": 0.0001983642578125,
+        "routed": 1.9848346710205078e-05,
+        "shared": 0.000213623046875
+      },
+      "mismatches_not_at_tie_fast": 0,
+      "mismatches_not_at_tie_slow": 0,
+      "selection_mismatches_fast": 1,
+      "selection_mismatches_slow": 0,
+      "slow_tokens": 64,
+      "smallest_gap_at_kth_place": 0.0,
+      "tie_mismatches_fast": 1,
+      "tie_mismatches_slow": 0,
+      "within": true
+    }
+  ],
+  "slow_tokens": 64,
+  "summary": "3 layers [1, 27, 51]: same experts selected on every token except 2 tokens where the sets differ only at an exact tie (3 tokens have an exact tie at place k), largest differences within 1e-05 of the largest magnitude",
+  "tie_rule": "A0.31 (correcting A0.30): I6 passes when, on every probe token, the selected sets are equal or differ only by experts whose ranking values are exactly equal to the value at place k; the gates and the layer output are compared on the tokens where the selected sets are equal, within the tolerance of A0.19, since the gates are normalized over the selected experts and another tied expert changes every gate of the token; per layer, the tokens with an exact tie at place k and the tokens where the sets differ at such a tie are counted",
+  "tolerance": 1e-05
+}

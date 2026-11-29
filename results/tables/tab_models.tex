@@ -1,0 +1,14 @@
+\begin{table}[H]
+\centering
+\caption{The three models: how many layers are MoE layers, how many routed experts each holds, how many a token uses, and how the router scores the experts.}\label{tab:models}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.2\linewidth}>{\raggedleft\arraybackslash}p{0.1\linewidth}>{\raggedleft\arraybackslash}p{0.09\linewidth}>{\raggedleft\arraybackslash}p{0.09\linewidth}p{0.17\linewidth}p{0.17\linewidth}@{}}
+\toprule
+Model & MoE layers & Experts per layer & Used per token & Shared expert & Router score \\
+\midrule
+Qwen3.5-35B-A3B & 40 & 256 & 8 & one & softmax over all experts \\
+Gemma 4 26B A4B & 30 & 128 & 8 & none, a dense block beside the experts & softmax over the selected experts \\
+Nemotron 3.5 Lightning 30B A3B & 23 of 52 layers & 128 & 6 & one & sigmoid plus a bias \\
+\bottomrule
+\end{tabular}
+\end{table}

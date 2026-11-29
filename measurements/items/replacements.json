@@ -1,0 +1,353 @@
+{
+  "rule": "PROTOCOL.md A0.12",
+  "replacements": [
+    {
+      "round": 1,
+      "family": "code",
+      "role": "validation",
+      "draw": null,
+      "removed": 137,
+      "replacement": 592,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.validation#137 against code.test#442",
+            "against": "code.test#442",
+            "against_role": "test",
+            "similarity": 0.405797,
+            "shared_windows": 28,
+            "shared_windows_clean": 28,
+            "overlap": "similarity and shared windows"
+          },
+          {
+            "pair": "code.validation#137 against code.test#530",
+            "against": "code.test#530",
+            "against_role": "test",
+            "similarity": 0.405797,
+            "shared_windows": 28,
+            "shared_windows_clean": 28,
+            "overlap": "similarity and shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "validation",
+      "draw": null,
+      "removed": 235,
+      "replacement": 960,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.design#48 against code.validation#235",
+            "against": "code.design#48",
+            "against_role": "design",
+            "similarity": 0.2,
+            "shared_windows": 8,
+            "shared_windows_clean": 8,
+            "overlap": "similarity"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "validation",
+      "draw": null,
+      "removed": 393,
+      "replacement": 64,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.validation#393 against code.test#50",
+            "against": "code.test#50",
+            "against_role": "test",
+            "similarity": 0.137255,
+            "shared_windows": 14,
+            "shared_windows_clean": 13,
+            "overlap": "shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "validation",
+      "draw": null,
+      "removed": 538,
+      "replacement": 907,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.validation#538 against code.test#310",
+            "against": "code.test#310",
+            "against_role": "test",
+            "similarity": 0.289474,
+            "shared_windows": 11,
+            "shared_windows_clean": 11,
+            "overlap": "similarity and shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "validation",
+      "draw": null,
+      "removed": 729,
+      "replacement": 337,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.validation#729 against code.test#282",
+            "against": "code.test#282",
+            "against_role": "test",
+            "similarity": 0.272727,
+            "shared_windows": 6,
+            "shared_windows_clean": 0,
+            "overlap": "similarity"
+          },
+          {
+            "pair": "code.validation#729 against code.test#682",
+            "against": "code.test#682",
+            "against_role": "test",
+            "similarity": 0.272727,
+            "shared_windows": 6,
+            "shared_windows_clean": 0,
+            "overlap": "similarity"
+          },
+          {
+            "pair": "code.validation#729 against code.test#358",
+            "against": "code.test#358",
+            "against_role": "test",
+            "similarity": 0.24,
+            "shared_windows": 6,
+            "shared_windows_clean": 0,
+            "overlap": "similarity"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "validation",
+      "draw": null,
+      "removed": 784,
+      "replacement": 767,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.design#38 against code.validation#784",
+            "against": "code.design#38",
+            "against_role": "design",
+            "similarity": 0.517241,
+            "shared_windows": 30,
+            "shared_windows_clean": 28,
+            "overlap": "similarity and shared windows"
+          },
+          {
+            "pair": "code.validation#784 against code.test#594",
+            "against": "code.test#594",
+            "against_role": "test",
+            "similarity": 0.466667,
+            "shared_windows": 28,
+            "shared_windows_clean": 27,
+            "overlap": "similarity and shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "summary",
+      "role": "validation",
+      "draw": null,
+      "removed": 2764,
+      "replacement": 7955,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "summary.validation#2764 against summary.test#8103",
+            "against": "summary.test#8103",
+            "against_role": "test",
+            "similarity": 0.131923,
+            "shared_windows": 131,
+            "shared_windows_clean": 130,
+            "overlap": "shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "summary",
+      "role": "validation",
+      "draw": null,
+      "removed": 7218,
+      "replacement": 10119,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "summary.validation#7218 against summary.test#6590",
+            "against": "summary.test#6590",
+            "against_role": "test",
+            "similarity": 0.006547,
+            "shared_windows": 15,
+            "shared_windows_clean": 15,
+            "overlap": "shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "test",
+      "draw": null,
+      "removed": 43,
+      "replacement": 722,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.design#16 against code.test#43",
+            "against": "code.design#16",
+            "against_role": "design",
+            "similarity": 0.518519,
+            "shared_windows": 14,
+            "shared_windows_clean": 10,
+            "overlap": "similarity and shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "test",
+      "draw": null,
+      "removed": 338,
+      "replacement": 430,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.design#30 against code.test#338",
+            "against": "code.design#30",
+            "against_role": "design",
+            "similarity": 0.754717,
+            "shared_windows": 40,
+            "shared_windows_clean": 40,
+            "overlap": "similarity and shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "test",
+      "draw": null,
+      "removed": 594,
+      "replacement": 889,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.design#38 against code.test#594",
+            "against": "code.design#38",
+            "against_role": "design",
+            "similarity": 0.466667,
+            "shared_windows": 28,
+            "shared_windows_clean": 27,
+            "overlap": "similarity and shared windows"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "family": "code",
+      "role": "test",
+      "draw": null,
+      "removed": 917,
+      "replacement": 140,
+      "reason": {
+        "rule": "PROTOCOL.md A0.12. An overlapping pair is a pair of items of two roles with a Jaccard similarity of the window sets of at least 0.2 (all windows, all texts of an item), or with at least 10 shared windows that are not boilerplate. Calibration against any evaluation role: the calibration prompt is replaced. Design against validation or test: the validation or test item is replaced. Validation against test: the validation item is replaced.",
+        "audit": {
+          "date": "2026-11-19",
+          "round": 1
+        },
+        "pairs": [
+          {
+            "pair": "code.design#16 against code.test#917",
+            "against": "code.design#16",
+            "against_role": "design",
+            "similarity": 0.294118,
+            "shared_windows": 10,
+            "shared_windows_clean": 6,
+            "overlap": "similarity"
+          }
+        ]
+      }
+    }
+  ]
+}

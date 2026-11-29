@@ -1,0 +1,11 @@
+B-soup4-align layer 20: structure: 192 replaced experts, 4 extra experts
+B-soup4-align layer 20: group 0 (179 members) gate_up: 0 entries beyond bf16, reference member 88, units moved 90968, units without variance in float32: 8 (in 1 members), assignment shortfall against the float64 optimum 6.3e-01 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 0 (179 members) down: 0 entries beyond bf16, reference member 88, units moved 90968, units without variance in float32: 8 (in 1 members), assignment shortfall against the float64 optimum 6.3e-01 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 1 (2 members) gate_up: 0 entries beyond bf16, reference member 217, units moved 510, units without variance in float32: 0 (in 0 members), assignment shortfall against the float64 optimum 0.0e+00 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 1 (2 members) down: 0 entries beyond bf16, reference member 217, units moved 510, units without variance in float32: 0 (in 0 members), assignment shortfall against the float64 optimum 0.0e+00 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 2 (7 members) gate_up: 0 entries beyond bf16, reference member 175, units moved 3064, units without variance in float32: 0 (in 0 members), assignment shortfall against the float64 optimum 0.0e+00 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 2 (7 members) down: 0 entries beyond bf16, reference member 175, units moved 3064, units without variance in float32: 0 (in 0 members), assignment shortfall against the float64 optimum 0.0e+00 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 3 (4 members) gate_up: 0 entries beyond bf16, reference member 243, units moved 1533, units without variance in float32: 0 (in 0 members), assignment shortfall against the float64 optimum 0.0e+00 (members without such units: 0.0e+00)
+B-soup4-align layer 20: group 3 (4 members) down: 0 entries beyond bf16, reference member 243, units moved 1533, units without variance in float32: 0 (in 0 members), assignment shortfall against the float64 optimum 0.0e+00 (members without such units: 0.0e+00)
+B-soup4-align layer 20: forward on 48 probe tokens: largest gap 1.416e-07, limit 1.227e-06
+0 problem(s)
